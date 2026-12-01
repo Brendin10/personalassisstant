@@ -1,76 +1,76 @@
 {
- "updated": "Nov 27, 2026 10:33 PM ET",
+ "updated": "Dec 01, 2026 05:13 AM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
-   "symbol": "WST",
-   "name": "West Pharmaceutical Services, I",
-   "close": 366.1700134277344,
-   "lower_band": 374.5453079381012,
-   "pct_below_band": 2.236123196008892,
-   "market_cap": 25507784704.0,
-   "chg_1d": -1.8153024533042794,
-   "chg_5d": -7.693662261674938,
-   "chg_1mo": -9.283024442791865,
-   "off_52w_high": -12.357581587776023,
-   "rsi": 33.16863720011449,
+   "symbol": "EBAY",
+   "name": "eBay Inc.",
+   "close": 109.38999938964844,
+   "lower_band": 111.3068663503001,
+   "pct_below_band": 1.7221461923283155,
+   "market_cap": 48022208512.0,
+   "chg_1d": -3.476574938452537,
+   "chg_5d": -5.363783324396398,
+   "chg_1mo": -9.736779283805163,
+   "off_52w_high": -12.592890087157983,
+   "rsi": 36.035431415316395,
    "rsi_divergence": false,
-   "macd_histogram": -5.949266601322703,
+   "macd_histogram": -1.3992243723074878,
    "macd_turning_up": false,
-   "volume_ratio": 0.6837542023710219,
+   "volume_ratio": 2.521560113968279,
    "valuation": {
-    "forward_pe": 35.230778,
-    "trailing_pe": 41.096523,
-    "peg_ratio": 22.41,
-    "analyst_target": 471.0,
-    "analyst_upside_pct": 28.62877426552417
+    "forward_pe": 15.897906,
+    "trailing_pe": 23.029474,
+    "peg_ratio": 2.44,
+    "analyst_target": 127.11111,
+    "analyst_upside_pct": 16.19993665712416
    },
    "short_interest": {
-    "pct_of_float": 2.96,
-    "days_to_cover": 2.47
+    "pct_of_float": 3.1,
+    "days_to_cover": 3.27
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 44.7,
-    "valuation": 14.0,
-    "technical": 5.9,
-    "catalyst": 1.8,
-    "sentiment": 23.0
+    "total": 45.6,
+    "valuation": 12.4,
+    "technical": 5.0,
+    "catalyst": 14.4,
+    "sentiment": 13.8
    },
    "reasons": [
     "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
     {
-     "title": "BTSG Stock Climbs 71.6% Year to Date: What's Driving the Rally?",
-     "link": "https://finance.yahoo.com/healthcare/articles/btsg-stock-climbs-71-6-154800644.html",
+     "title": "The Zacks Analyst Blog Highlights Target, eBay, Kohl's and Abercrombie & Fitch",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-target-081900215.html",
      "publisher": "Zacks"
     },
     {
-     "title": "Philips Advances AI Imaging Workflows With New Cloud-Based Solution",
-     "link": "https://finance.yahoo.com/healthcare/articles/philips-advances-ai-imaging-workflows-154700407.html",
+     "title": "4 Retail Stocks to Grab as Consumer Confidence Hits 2-Year High",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/4-retail-stocks-grab-consumer-161500213.html",
      "publisher": "Zacks"
     },
     {
-     "title": "Smith+Nephew's TENDON SEAM Shows Superior Rotator Cuff Repair Strength",
-     "link": "https://finance.yahoo.com/healthcare/articles/smith-nephews-tendon-seam-shows-161700766.html",
-     "publisher": "Zacks"
+     "title": "What Could Lift eBay Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/could-lift-ebay-stock-131017621.html",
+     "publisher": "Trefis"
     }
    ],
    "sentiment": {
-    "label": "Bullish",
-    "bullish_pct": 100.0,
-    "sample_size": 3
+    "label": "Mixed",
+    "bullish_pct": 50.0,
+    "sample_size": 8
    },
    "earnings_surprise": {
-    "date": "2026-10-29",
-    "actual_eps": 2.66,
-    "estimate_eps": 2.2,
-    "surprise_pct": 20.909090909090907
+    "date": "2026-10-28",
+    "actual_eps": 1.51,
+    "estimate_eps": 1.42,
+    "surprise_pct": 6.33802816901409
    }
   }
  ]
