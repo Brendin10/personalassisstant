@@ -1,76 +1,148 @@
 {
- "updated": "Dec 01, 2026 05:13 AM ET",
+ "updated": "Dec 02, 2026 12:02 PM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
-   "symbol": "EBAY",
-   "name": "eBay Inc.",
-   "close": 109.38999938964844,
-   "lower_band": 111.3068663503001,
-   "pct_below_band": 1.7221461923283155,
-   "market_cap": 48022208512.0,
-   "chg_1d": -3.476574938452537,
-   "chg_5d": -5.363783324396398,
-   "chg_1mo": -9.736779283805163,
-   "off_52w_high": -12.592890087157983,
-   "rsi": 36.035431415316395,
+   "symbol": "LVS",
+   "name": "Las Vegas Sands Corp.",
+   "close": 37.06999969482422,
+   "lower_band": 37.6257408946535,
+   "pct_below_band": 1.477023937908016,
+   "market_cap": 23242524672.0,
+   "chg_1d": -2.0866373554979445,
+   "chg_5d": -6.412524302924516,
+   "chg_1mo": -2.958117920279024,
+   "off_52w_high": -45.89111291937865,
+   "rsi": 39.5146058358034,
    "rsi_divergence": false,
-   "macd_histogram": -1.3992243723074878,
+   "macd_histogram": -0.26614070398762035,
    "macd_turning_up": false,
-   "volume_ratio": 2.521560113968279,
+   "volume_ratio": 0.2848982641901348,
    "valuation": {
-    "forward_pe": 15.897906,
-    "trailing_pe": 23.029474,
-    "peg_ratio": 2.44,
-    "analyst_target": 127.11111,
-    "analyst_upside_pct": 16.19993665712416
+    "forward_pe": 12.090712,
+    "trailing_pe": 15.192622,
+    "peg_ratio": 0.41,
+    "analyst_target": 49.14737,
+    "analyst_upside_pct": 32.57990397788444
    },
    "short_interest": {
-    "pct_of_float": 3.1,
-    "days_to_cover": 3.27
+    "pct_of_float": 19.0,
+    "days_to_cover": 3.05
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 45.6,
-    "valuation": 12.4,
-    "technical": 5.0,
-    "catalyst": 14.4,
-    "sentiment": 13.8
+    "total": 51.0,
+    "valuation": 22.7,
+    "technical": 3.8,
+    "catalyst": 11.9,
+    "sentiment": 12.6
    },
    "reasons": [
-    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+    "Sharp one-day drop of -5.8% on Nov 30 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling.",
+    "Trading 46% below its 52-week high \u2014 deep drawdown territory, often reflecting a broken growth story or re-rating."
    ],
    "news": [
     {
-     "title": "The Zacks Analyst Blog Highlights Target, eBay, Kohl's and Abercrombie & Fitch",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-target-081900215.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "4 Retail Stocks to Grab as Consumer Confidence Hits 2-Year High",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/4-retail-stocks-grab-consumer-161500213.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "What Could Lift eBay Stock?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/could-lift-ebay-stock-131017621.html",
+     "title": "Why Did Las Vegas Sands Stock Fall?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-las-vegas-sands-172025740.html",
      "publisher": "Trefis"
+    },
+    {
+     "title": "Lululemon Was the S&P 500\u2019s Worst Stock Monday. Buy the Dip Before Dec. 8 Earnings?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/lululemon-p-500-worst-stock-170351022.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Bally's (BALY) Stock Is Down 11.3% Today Without Company News",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ballys-baly-stock-down-11-204526653.html",
+     "publisher": "GuruFocus.com"
     }
    ],
    "sentiment": {
-    "label": "Mixed",
-    "bullish_pct": 50.0,
-    "sample_size": 8
+    "label": "Bullish",
+    "bullish_pct": 66.7,
+    "sample_size": 3
    },
    "earnings_surprise": {
-    "date": "2026-10-28",
-    "actual_eps": 1.51,
-    "estimate_eps": 1.42,
-    "surprise_pct": 6.33802816901409
+    "date": "2026-10-21",
+    "actual_eps": 0.54,
+    "estimate_eps": 0.68,
+    "surprise_pct": -20.58823529411765
+   }
+  },
+  {
+   "symbol": "CPRT",
+   "name": "Copart, Inc.",
+   "close": 29.985000610351562,
+   "lower_band": 30.21375275545766,
+   "pct_below_band": 0.757112653160159,
+   "market_cap": 27777443840.0,
+   "chg_1d": -0.8104496711700659,
+   "chg_5d": -7.310658347206567,
+   "chg_1mo": -6.091449032992768,
+   "off_52w_high": -27.816562471130347,
+   "rsi": 42.5533994668762,
+   "rsi_divergence": false,
+   "macd_histogram": -0.28103862700459825,
+   "macd_turning_up": false,
+   "volume_ratio": 0.4281656358887208,
+   "valuation": {
+    "forward_pe": 17.011993,
+    "trailing_pe": 20.397959,
+    "peg_ratio": 2.1,
+    "analyst_target": 38.36364,
+    "analyst_upside_pct": 27.942768781388395
+   },
+   "short_interest": {
+    "pct_of_float": 5.34,
+    "days_to_cover": 3.33
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 40.2,
+    "valuation": 16.8,
+    "technical": 3.7,
+    "catalyst": 3.3,
+    "sentiment": 16.5
+   },
+   "reasons": [
+    "CPRT reported earnings on Dec 01 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
+    "Sharp one-day drop of -5.4% on Dec 01 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "Company News for Dec 2, 2026",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-2-2026-103100724.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Copart, Inc. Q1 2027 Earnings Call Summary",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-inc-q1-2027-earnings-011914114.html",
+     "publisher": "Moby"
+    },
+    {
+     "title": "Copart (CPRT) Q1 2027 Earnings Call Transcript",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-cprt-q1-2027-earnings-231334207.html",
+     "publisher": "Motley Fool"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-12-01",
+    "actual_eps": 0.37,
+    "estimate_eps": 0.39,
+    "surprise_pct": -5.128205128205133
    }
   }
  ]
