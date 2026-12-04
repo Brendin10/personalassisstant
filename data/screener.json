@@ -1,5 +1,5 @@
 {
- "updated": "Dec 03, 2026 04:12 PM ET",
+ "updated": "Dec 04, 2026 05:49 AM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
@@ -18,13 +18,13 @@
    "rsi_divergence": false,
    "macd_histogram": -0.41448726733795466,
    "macd_turning_up": false,
-   "volume_ratio": 4.514527914902245,
+   "volume_ratio": 4.588067701793926,
    "valuation": {
-    "forward_pe": 22.780321,
-    "trailing_pe": 28.165356,
+    "forward_pe": 22.780466,
+    "trailing_pe": 33.429905,
     "peg_ratio": 2.81,
-    "analyst_target": 99.15385,
-    "analyst_upside_pct": 38.599173512841304
+    "analyst_target": 97.73077,
+    "analyst_upside_pct": 36.609964704079424
    },
    "short_interest": {
     "pct_of_float": 5.32,
@@ -46,25 +46,25 @@
    ],
    "news": [
     {
-     "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage \u2014 For Some.",
-     "link": "https://www.investors.com/news/technology/abbott-stock-dexcom-stock-cgm-medicare-type-2-diabetes/?src=A00220&yptr=yahoo",
-     "publisher": "Investor's Business Daily"
+     "title": "Millions Manage Diabetes With DexCom\u2014Why Is Wall Street Ignoring It?",
+     "link": "https://finance.yahoo.com/healthcare/articles/millions-manage-diabetes-dexcom-why-071547091.html",
+     "publisher": "Investing.com"
     },
     {
-     "title": "DexCom\u2019s Proposed Medicare Expansion Looks Like a Win\u2014Until You Read the Fine Print",
-     "link": "https://www.barrons.com/articles/dexcom-stock-medicare-glucose-monitor-coverage-80990bd1?siteid=yhoof2&yptr=yahoo",
-     "publisher": "Barrons.com"
+     "title": "Why Investors Are Suddenly Dumping DexCom (DXCM)",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-suddenly-dumping-dexcom-024311381.html",
+     "publisher": "Insider Monkey"
     },
     {
-     "title": "DexCom Sinks 15% as Medicare Proposes Narrower-Than-Expected Glucose Monitor Coverage",
-     "link": "https://finance.yahoo.com/healthcare/articles/dexcom-sinks-15-medicare-proposes-155337019.html",
-     "publisher": "TIKR"
+     "title": "A \"Yes\" From Medicare Cost Dexcom More Than 15%. Read The Fine Print.",
+     "link": "https://finance.yahoo.com/healthcare/articles/yes-medicare-cost-dexcom-more-224702436.html",
+     "publisher": "Motley Fool"
     }
    ],
    "sentiment": {
     "label": "Bullish",
-    "bullish_pct": 88.9,
-    "sample_size": 9
+    "bullish_pct": 90.9,
+    "sample_size": 11
    },
    "earnings_surprise": {
     "date": "2026-10-29",
@@ -76,25 +76,25 @@
   {
    "symbol": "LVS",
    "name": "Las Vegas Sands Corp.",
-   "close": 35.599998474121094,
-   "lower_band": 36.59799656535599,
-   "pct_below_band": 2.72692000900293,
-   "market_cap": 22320848896.0,
-   "chg_1d": -2.1440422514933943,
-   "chg_5d": -10.46277671787309,
-   "chg_1mo": -6.952430643247121,
-   "off_52w_high": -47.118243262769745,
-   "rsi": 34.24772790986657,
+   "close": 35.59000015258789,
+   "lower_band": 36.594775740340125,
+   "pct_below_band": 2.7456804077217614,
+   "market_cap": 22314579968.0,
+   "chg_1d": -2.171525267545227,
+   "chg_5d": -10.48792340287129,
+   "chg_1mo": -6.9785632150501264,
+   "off_52w_high": -47.13309519619002,
+   "rsi": 34.21563270681965,
    "rsi_divergence": false,
-   "macd_histogram": -0.44876251796718775,
+   "macd_histogram": -0.4494005874895404,
    "macd_turning_up": false,
-   "volume_ratio": 0.9854048604436773,
+   "volume_ratio": 1.2570464664692151,
    "valuation": {
-    "forward_pe": 11.611258,
-    "trailing_pe": 15.545851,
+    "forward_pe": 11.607996,
+    "trailing_pe": 14.891212,
     "peg_ratio": 0.39,
     "analyst_target": 49.14737,
-    "analyst_upside_pct": 38.054416029615766
+    "analyst_upside_pct": 38.0931997451152
    },
    "short_interest": {
     "pct_of_float": 19.0,
@@ -105,10 +105,10 @@
     "shares": null
    },
    "hot_score": {
-    "total": 54.1,
+    "total": 56.1,
     "valuation": 22.7,
     "technical": 5.6,
-    "catalyst": 13.2,
+    "catalyst": 15.2,
     "sentiment": 12.6
    },
    "reasons": [
@@ -145,147 +145,6 @@
    }
   },
   {
-   "symbol": "CPRT",
-   "name": "Copart, Inc.",
-   "close": 27.770000457763672,
-   "lower_band": 29.164367070208,
-   "pct_below_band": 4.7810624831584425,
-   "market_cap": 25725517824.0,
-   "chg_1d": -6.372216451017088,
-   "chg_5d": -16.27976487571009,
-   "chg_1mo": -10.592398791848757,
-   "off_52w_high": -33.14877263908905,
-   "rsi": 32.88060092130489,
-   "rsi_divergence": false,
-   "macd_histogram": -0.4926729474421547,
-   "macd_turning_up": false,
-   "volume_ratio": 1.2938832741125887,
-   "valuation": {
-    "forward_pe": 15.860596,
-    "trailing_pe": 18.637585,
-    "peg_ratio": 2.62,
-    "analyst_target": 38.36364,
-    "analyst_upside_pct": 38.147783102663425
-   },
-   "short_interest": {
-    "pct_of_float": 5.34,
-    "days_to_cover": 3.33
-   },
-   "insider": {
-    "recent_buys": 0,
-    "shares": null
-   },
-   "hot_score": {
-    "total": 45.1,
-    "valuation": 15.6,
-    "technical": 6.0,
-    "catalyst": 7.0,
-    "sentiment": 16.5
-   },
-   "reasons": [
-    "CPRT reported earnings on Dec 01 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
-    "Sharp one-day drop of -6.4% on Dec 03 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
-   ],
-   "news": [
-    {
-     "title": "Copart: 3 Key Takeaways for Long-Term Investors",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-3-key-takeaways-long-210444042.html",
-     "publisher": "Motley Fool"
-    },
-    {
-     "title": "Copart (CPRT) Appoints Sumedh Deo To Lead FP&A And Corporate Development",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-cprt-appoints-sumedh-deo-021707648.html",
-     "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Copart (CPRT) Could Be 40% Undervalued Following Its Earnings Miss",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-cprt-could-40-undervalued-011513281.html",
-     "publisher": "Simply Wall St."
-    }
-   ],
-   "sentiment": {
-    "label": "Bullish",
-    "bullish_pct": 66.7,
-    "sample_size": 3
-   },
-   "earnings_surprise": {
-    "date": "2026-12-01",
-    "actual_eps": 0.37,
-    "estimate_eps": 0.39,
-    "surprise_pct": -5.128205128205133
-   }
-  },
-  {
-   "symbol": "SCHW",
-   "name": "Charles Schwab Corporation (The",
-   "close": 90.51000213623047,
-   "lower_band": 90.51808478837737,
-   "pct_below_band": 0.00892932298091909,
-   "market_cap": 156220964864.0,
-   "chg_1d": -2.003029950081825,
-   "chg_5d": -3.146061966850622,
-   "chg_1mo": 1.3776919508861063,
-   "off_52w_high": -20.360755898783943,
-   "rsi": 41.44402861591097,
-   "rsi_divergence": false,
-   "macd_histogram": 0.09534753102150606,
-   "macd_turning_up": false,
-   "volume_ratio": 0.8268091936785777,
-   "valuation": {
-    "forward_pe": 11.60907,
-    "trailing_pe": 15.471795,
-    "peg_ratio": 0.92,
-    "analyst_target": 116.54545,
-    "analyst_upside_pct": 28.765271516160684
-   },
-   "short_interest": {
-    "pct_of_float": null,
-    "days_to_cover": 0.01
-   },
-   "insider": {
-    "recent_buys": 0,
-    "shares": null
-   },
-   "hot_score": {
-    "total": 43.2,
-    "valuation": 20.9,
-    "technical": 3.7,
-    "catalyst": 0.4,
-    "sentiment": 18.2
-   },
-   "reasons": [
-    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
-   ],
-   "news": [
-    {
-     "title": "IBKR Sees 21% Y/Y Rise in November 2026 Client DARTs: What Drove It?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ibkr-sees-21-y-y-144700760.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "Why Recent Retirees Should Fear A Steep Stock Market Decline",
-     "link": "https://www.investors.com/etfs-and-funds/retirement/retirement-recent-retirees-should-fear-a-steep-stock-market-decline/?src=A00220&yptr=yahoo",
-     "publisher": "Investor's Business Daily"
-    },
-    {
-     "title": "Can Prediction Markets Become Interactive Brokers' Next Growth Engine?",
-     "link": "https://finance.yahoo.com/markets/options/articles/prediction-markets-become-interactive-brokers-164000063.html",
-     "publisher": "Zacks"
-    }
-   ],
-   "sentiment": {
-    "label": "Bullish",
-    "bullish_pct": 100.0,
-    "sample_size": 1
-   },
-   "earnings_surprise": {
-    "date": "2026-10-15",
-    "actual_eps": 1.69,
-    "estimate_eps": 1.66,
-    "surprise_pct": 1.8072289156626522
-   }
-  },
-  {
    "symbol": "ACGL",
    "name": "Arch Capital Group Ltd.",
    "close": 104.36000061035156,
@@ -300,10 +159,10 @@
    "rsi_divergence": false,
    "macd_histogram": -0.8979546315597886,
    "macd_turning_up": false,
-   "volume_ratio": 0.7405668207562299,
+   "volume_ratio": 0.8048483347916977,
    "valuation": {
     "forward_pe": 10.457364,
-    "trailing_pe": 8.533115,
+    "trailing_pe": 8.689425,
     "peg_ratio": 0.44,
     "analyst_target": 114.26316,
     "analyst_upside_pct": 9.489420593838261
@@ -320,7 +179,7 @@
     "total": 41.0,
     "valuation": 13.6,
     "technical": 3.7,
-    "catalyst": 1.9,
+    "catalyst": 2.0,
     "sentiment": 21.8
    },
    "reasons": [
@@ -356,6 +215,77 @@
    }
   },
   {
+   "symbol": "CPRT",
+   "name": "Copart, Inc.",
+   "close": 27.770000457763672,
+   "lower_band": 29.164367070208,
+   "pct_below_band": 4.7810624831584425,
+   "market_cap": 25725517824.0,
+   "chg_1d": -6.372216451017088,
+   "chg_5d": -16.27976487571009,
+   "chg_1mo": -10.592398791848757,
+   "off_52w_high": -33.14877263908905,
+   "rsi": 32.88060092130489,
+   "rsi_divergence": false,
+   "macd_histogram": -0.4926729474421547,
+   "macd_turning_up": false,
+   "volume_ratio": 1.316351159260342,
+   "valuation": {
+    "forward_pe": 15.779574,
+    "trailing_pe": 19.835714,
+    "peg_ratio": 2.62,
+    "analyst_target": 38.45455,
+    "analyst_upside_pct": 38.475150760212685
+   },
+   "short_interest": {
+    "pct_of_float": 5.34,
+    "days_to_cover": 3.33
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 39.7,
+    "valuation": 15.6,
+    "technical": 6.0,
+    "catalyst": 7.1,
+    "sentiment": 11.0
+   },
+   "reasons": [
+    "CPRT reported earnings on Dec 01 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
+    "Sharp one-day drop of -6.4% on Dec 03 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "Copart: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-3-key-takeaways-long-210444042.html",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "Copart (CPRT) Appoints Sumedh Deo To Lead FP&A And Corporate Development",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-cprt-appoints-sumedh-deo-021707648.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Copart (CPRT) Could Be 40% Undervalued Following Its Earnings Miss",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-cprt-could-40-undervalued-011513281.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 50.0,
+    "sample_size": 2
+   },
+   "earnings_surprise": {
+    "date": "2026-12-01",
+    "actual_eps": 0.37,
+    "estimate_eps": 0.39,
+    "surprise_pct": -5.128205128205133
+   }
+  },
+  {
    "symbol": "VRSK",
    "name": "Verisk Analytics, Inc.",
    "close": 196.75999450683594,
@@ -370,10 +300,10 @@
    "rsi_divergence": false,
    "macd_histogram": -1.3249890686003023,
    "macd_turning_up": false,
-   "volume_ratio": 1.0633525184381438,
+   "volume_ratio": 1.0785331257567894,
    "valuation": {
     "forward_pe": 22.597235,
-    "trailing_pe": 29.81212,
+    "trailing_pe": 31.083727,
     "peg_ratio": 2.83,
     "analyst_target": 234.24667,
     "analyst_upside_pct": 19.051980351555486
@@ -387,10 +317,10 @@
     "shares": null
    },
    "hot_score": {
-    "total": 38.0,
+    "total": 38.2,
     "valuation": 11.9,
     "technical": 3.7,
-    "catalyst": 4.2,
+    "catalyst": 4.4,
     "sentiment": 18.3
    },
    "reasons": [
@@ -440,7 +370,7 @@
    "rsi_divergence": false,
    "macd_histogram": -1.0173270438163318,
    "macd_turning_up": false,
-   "volume_ratio": 1.833197305594738,
+   "volume_ratio": 1.8546539841544027,
    "valuation": {
     "forward_pe": 35.447395,
     "trailing_pe": 43.417492,
@@ -457,16 +387,21 @@
     "shares": null
    },
    "hot_score": {
-    "total": 37.5,
+    "total": 37.6,
     "valuation": 6.0,
     "technical": 3.7,
-    "catalyst": 10.1,
+    "catalyst": 10.2,
     "sentiment": 17.8
    },
    "reasons": [
     "CTAS reports earnings on Dec 17 \u2014 earnings reactions are the most common cause of a sharp break below the band."
    ],
    "news": [
+    {
+     "title": "Cintas Fell 2% on the FTC\u2019s Suit. UniFirst Has a $310-a-Share Deal at Stake",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cintas-fell-2-ftc-suit-044147206.html",
+     "publisher": "TIKR"
+    },
     {
      "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-betting-against-warren-163218743.html",
@@ -476,11 +411,6 @@
      "title": "Is UniFirst (UNF) Trading At A Discount After The Deal Delay?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/unifirst-unf-trading-discount-deal-151520563.html",
      "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Cintas Falls 2% as FTC and Canada Move to Block $5.5 Billion UniFirst Deal",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cintas-falls-2-ftc-canada-145642779.html",
-     "publisher": "TIKR"
     }
    ],
    "sentiment": {
@@ -510,10 +440,10 @@
    "rsi_divergence": false,
    "macd_histogram": -0.31060982362687656,
    "macd_turning_up": false,
-   "volume_ratio": 0.8164565887100274,
+   "volume_ratio": 1.1830173124484749,
    "valuation": {
     "forward_pe": 37.286205,
-    "trailing_pe": 14.95574,
+    "trailing_pe": 15.101955,
     "peg_ratio": 4.28,
     "analyst_target": null,
     "analyst_upside_pct": null
@@ -527,10 +457,10 @@
     "shares": null
    },
    "hot_score": {
-    "total": 33.6,
+    "total": 36.3,
     "valuation": 4.0,
     "technical": 4.0,
-    "catalyst": 1.6,
+    "catalyst": 4.3,
     "sentiment": 24.0
    },
    "reasons": [
