@@ -1,135 +1,65 @@
 {
- "updated": "Dec 04, 2026 10:09 PM ET",
+ "updated": "Dec 08, 2026 02:18 AM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
-   "symbol": "DXCM",
-   "name": "DexCom, Inc.",
-   "close": 72.5199966430664,
-   "lower_band": 74.0494737075924,
-   "pct_below_band": 2.06547999323481,
-   "market_cap": 27046397952.0,
-   "chg_1d": 1.3698570240392005,
-   "chg_5d": -14.832653736329027,
-   "chg_1mo": -18.037981587188202,
-   "off_52w_high": -21.464154733447096,
-   "rsi": 35.160140799898016,
+   "symbol": "ROST",
+   "name": "Ross Stores, Inc.",
+   "close": 196.77000427246094,
+   "lower_band": 197.50906156452007,
+   "pct_below_band": 0.3741890555323724,
+   "market_cap": 63120097280.0,
+   "chg_1d": -4.028676074727655,
+   "chg_5d": -9.117357505522339,
+   "chg_1mo": -16.349952027217373,
+   "off_52w_high": -22.904827972290853,
+   "rsi": 30.269420708147365,
    "rsi_divergence": false,
-   "macd_histogram": -0.8761844747090795,
+   "macd_histogram": -2.459282386522313,
    "macd_turning_up": false,
-   "volume_ratio": 1.460127066851133,
+   "volume_ratio": 1.5947355538400707,
    "valuation": {
-    "forward_pe": 23.091496,
-    "trailing_pe": 28.55118,
-    "peg_ratio": 2.81,
-    "analyst_target": 97.73077,
-    "analyst_upside_pct": 34.76389206278871
+    "forward_pe": 21.839434,
+    "trailing_pe": 22.906868,
+    "peg_ratio": 1.74,
+    "analyst_target": 265.10526,
+    "analyst_upside_pct": 34.72849227208303
    },
    "short_interest": {
-    "pct_of_float": 5.32,
-    "days_to_cover": 3.56
+    "pct_of_float": 3.16,
+    "days_to_cover": 4.15
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 48.4,
-    "valuation": 15.0,
-    "technical": 5.3,
-    "catalyst": 8.2,
-    "sentiment": 20.0
+    "total": 46.8,
+    "valuation": 18.5,
+    "technical": 6.9,
+    "catalyst": 7.8,
+    "sentiment": 13.6
    },
    "reasons": [
-    "Sharp one-day drop of -15.9% on Dec 03 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling.",
-    "Down -18.0% over the past month \u2014 an extended downtrend; the band break continues an existing move rather than starting one."
+    "Down -9.1% over 5 sessions without a single large gap \u2014 suggests sustained selling pressure (sector rotation, macro, or sentiment shift).",
+    "Down -16.3% over the past month \u2014 an extended downtrend; the band break continues an existing move rather than starting one."
    ],
    "news": [
     {
-     "title": "DexCom Stock Crashed 16%. Is It Time to Buy the Dip?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/dexcom-stock-crashed-16-time-162737696.html",
-     "publisher": "24/7 Wall St."
+     "title": "5 Big Funds Bought Ross Stores Last Quarter, While 5 Sold. Who\u2019s Right?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-ross-153959572.html",
+     "publisher": "TIKR"
     },
     {
-     "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
-     "link": "https://finance.yahoo.com/news/qualcomm-downgraded-rivian-upgraded-wall-133405953.html",
-     "publisher": "The Fly"
+     "title": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/wealth-tax-debate-puts-amazon-150928610.html",
+     "publisher": "Simply Wall St."
     },
     {
-     "title": "Why Did DexCom Stock Fall So Hard?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-dexcom-stock-fall-134258343.html",
-     "publisher": "Trefis"
-    }
-   ],
-   "sentiment": {
-    "label": "Bullish",
-    "bullish_pct": 100.0,
-    "sample_size": 7
-   },
-   "earnings_surprise": {
-    "date": "2026-10-29",
-    "actual_eps": 0.73,
-    "estimate_eps": 0.67,
-    "surprise_pct": 8.955223880597005
-   }
-  },
-  {
-   "symbol": "SCHW",
-   "name": "Charles Schwab Corporation (The",
-   "close": 89.88999938964844,
-   "lower_band": 90.08111559938838,
-   "pct_below_band": 0.2121601275342588,
-   "market_cap": 155150827520.0,
-   "chg_1d": -0.7069473083819333,
-   "chg_5d": -4.433338589390945,
-   "chg_1mo": -3.727110693547653,
-   "off_52w_high": -20.906292844017383,
-   "rsi": 39.60060441811352,
-   "rsi_divergence": false,
-   "macd_histogram": -0.07456495965072801,
-   "macd_turning_up": false,
-   "volume_ratio": 1.102592077745833,
-   "valuation": {
-    "forward_pe": 11.529547,
-    "trailing_pe": 15.365812,
-    "peg_ratio": 0.92,
-    "analyst_target": 116.54545,
-    "analyst_upside_pct": 29.653410603339214
-   },
-   "short_interest": {
-    "pct_of_float": null,
-    "days_to_cover": 0.01
-   },
-   "insider": {
-    "recent_buys": 0,
-    "shares": null
-   },
-   "hot_score": {
-    "total": 42.8,
-    "valuation": 21.2,
-    "technical": 3.8,
-    "catalyst": 4.4,
-    "sentiment": 13.4
-   },
-   "reasons": [
-    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
-   ],
-   "news": [
-    {
-     "title": "Raymond James Picks 2 Stocks With Nearly 50% Upside",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-picks-2-stocks-193242718.html",
-     "publisher": "GuruFocus.com"
-    },
-    {
-     "title": "Boomers Tell Charles Schwab It Takes $943,000 Just to Feel Comfortable and $2.8 Million to Feel Wealthy. The Fed\u2019s New Data Shows What Retirees Actually Have",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/boomers-tell-charles-schwab-takes-091301809.html",
-     "publisher": "24/7 Wall St."
-    },
-    {
-     "title": "Schwab's Dividend ETF Is Up About 30% in 2026. History Says What Followed Its Other Best Years.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/schwabs-dividend-etf-30-2026-085802491.html",
-     "publisher": "Motley Fool"
+     "title": "13 Big Funds Bought TJX Companies Last Quarter, While 10 Sold. Who\u2019s Right?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/13-big-funds-bought-tjx-155722339.html",
+     "publisher": "TIKR"
     }
    ],
    "sentiment": {
@@ -138,152 +68,10 @@
     "sample_size": 30
    },
    "earnings_surprise": {
-    "date": "2026-10-15",
-    "actual_eps": 1.69,
-    "estimate_eps": 1.66,
-    "surprise_pct": 1.8072289156626522
-   }
-  },
-  {
-   "symbol": "MSFT",
-   "name": "Microsoft Corporation",
-   "close": 450.0,
-   "lower_band": 453.2532610261777,
-   "pct_below_band": 0.7177578863552442,
-   "market_cap": 3341787594752.0,
-   "chg_1d": -3.6629457489942063,
-   "chg_5d": -8.694330034058195,
-   "chg_1mo": -19.035622547076848,
-   "off_52w_high": -19.035622547076848,
-   "rsi": 27.05390436368461,
-   "rsi_divergence": false,
-   "macd_histogram": -4.922640623795623,
-   "macd_turning_up": false,
-   "volume_ratio": 1.0002090139531463,
-   "valuation": {
-    "forward_pe": 18.592152,
-    "trailing_pe": 23.486431,
-    "peg_ratio": 1.48,
-    "analyst_target": 636.17645,
-    "analyst_upside_pct": 41.37254444444445
-   },
-   "short_interest": {
-    "pct_of_float": 0.9,
-    "days_to_cover": 2.59
-   },
-   "insider": {
-    "recent_buys": 0,
-    "shares": null
-   },
-   "hot_score": {
-    "total": 42.6,
-    "valuation": 19.4,
-    "technical": 8.0,
-    "catalyst": 2.0,
-    "sentiment": 13.2
-   },
-   "reasons": [
-    "Down -8.7% over 5 sessions without a single large gap \u2014 suggests sustained selling pressure (sector rotation, macro, or sentiment shift).",
-    "Down -19.0% over the past month \u2014 an extended downtrend; the band break continues an existing move rather than starting one."
-   ],
-   "news": [
-    {
-     "title": "OpenAI's miss exposes the AI trade's concentration problem",
-     "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
-     "publisher": "Yahoo Finance Video"
-    },
-    {
-     "title": "Three money managers who won't touch crypto, and one who will",
-     "link": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
-     "publisher": "Yahoo Finance Video"
-    },
-    {
-     "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-     "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-     "publisher": "Yahoo Finance Video"
-    }
-   ],
-   "sentiment": {
-    "label": "Mixed",
-    "bullish_pct": 50.0,
-    "sample_size": 12
-   },
-   "earnings_surprise": {
-    "date": "2026-10-28",
-    "actual_eps": 4.89,
-    "estimate_eps": 4.72,
-    "surprise_pct": 3.601694915254236
-   }
-  },
-  {
-   "symbol": "CPRT",
-   "name": "Copart, Inc.",
-   "close": 28.3799991607666,
-   "lower_band": 28.622565787583895,
-   "pct_below_band": 0.8474663963302533,
-   "market_cap": 26290606080.0,
-   "chg_1d": 2.1966103455082653,
-   "chg_5d": -14.518076781351553,
-   "chg_1mo": -12.998160361598698,
-   "off_52w_high": -31.680311662780035,
-   "rsi": 37.1617232111988,
-   "rsi_divergence": false,
-   "macd_histogram": -0.5520558921631997,
-   "macd_turning_up": false,
-   "volume_ratio": 0.9747198738484666,
-   "valuation": {
-    "forward_pe": 16.055668,
-    "trailing_pe": 19.04698,
-    "peg_ratio": 2.62,
-    "analyst_target": 38.45455,
-    "analyst_upside_pct": 35.49877074401317
-   },
-   "short_interest": {
-    "pct_of_float": 5.34,
-    "days_to_cover": 3.33
-   },
-   "insider": {
-    "recent_buys": 0,
-    "shares": null
-   },
-   "hot_score": {
-    "total": 35.8,
-    "valuation": 15.6,
-    "technical": 4.6,
-    "catalyst": 4.6,
-    "sentiment": 11.0
-   },
-   "reasons": [
-    "CPRT reported earnings on Dec 01 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
-    "Sharp one-day drop of -6.4% on Dec 03 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
-   ],
-   "news": [
-    {
-     "title": "Musk Says Tesla\u2019s FSD Is \u201c7 Times Safer\u201d Than Human Drivers. That\u2019s a Long-Term Risk for Progressive and Allstate",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/musk-says-tesla-fsd-7-172427651.html",
-     "publisher": "TIKR"
-    },
-    {
-     "title": "Copart: 3 Key Takeaways for Long-Term Investors",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-3-key-takeaways-long-210444042.html",
-     "publisher": "Motley Fool"
-    },
-    {
-     "title": "Copart (CPRT) Appoints Sumedh Deo To Lead FP&A And Corporate Development",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/copart-cprt-appoints-sumedh-deo-021707648.html",
-     "publisher": "Simply Wall St."
-    }
-   ],
-   "sentiment": {
-    "label": "Mixed",
-    "bullish_pct": 50.0,
-    "sample_size": 2
-   },
-   "earnings_surprise": {
-    "date": "2026-12-01",
-    "actual_eps": 0.37,
-    "estimate_eps": 0.39,
-    "surprise_pct": -5.128205128205133
+    "date": "2026-11-19",
+    "actual_eps": 1.91,
+    "estimate_eps": 1.87,
+    "surprise_pct": 2.13903743315507
    }
   }
  ]
