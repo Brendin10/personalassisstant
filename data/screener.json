@@ -1,77 +1,217 @@
 {
- "updated": "Dec 08, 2026 02:18 AM ET",
+ "updated": "Dec 09, 2026 01:12 AM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
-   "symbol": "ROST",
-   "name": "Ross Stores, Inc.",
-   "close": 196.77000427246094,
-   "lower_band": 197.50906156452007,
-   "pct_below_band": 0.3741890555323724,
-   "market_cap": 63120097280.0,
-   "chg_1d": -4.028676074727655,
-   "chg_5d": -9.117357505522339,
-   "chg_1mo": -16.349952027217373,
-   "off_52w_high": -22.904827972290853,
-   "rsi": 30.269420708147365,
+   "symbol": "AZO",
+   "name": "AutoZone, Inc.",
+   "close": 3018.949951171875,
+   "lower_band": 3080.8085730528246,
+   "pct_below_band": 2.0078697008965043,
+   "market_cap": 48588009472.0,
+   "chg_1d": -6.737907344129623,
+   "chg_5d": -6.272606859228347,
+   "chg_1mo": -6.137396131976436,
+   "off_52w_high": -22.241511873815323,
+   "rsi": 36.87804227315621,
    "rsi_divergence": false,
-   "macd_histogram": -2.459282386522313,
+   "macd_histogram": -33.76350611038643,
    "macd_turning_up": false,
-   "volume_ratio": 1.5947355538400707,
+   "volume_ratio": 2.508499271491015,
    "valuation": {
-    "forward_pe": 21.839434,
-    "trailing_pe": 22.906868,
-    "peg_ratio": 1.74,
-    "analyst_target": 265.10526,
-    "analyst_upside_pct": 34.72849227208303
+    "forward_pe": 15.714597,
+    "trailing_pe": 19.789904,
+    "peg_ratio": 2.08,
+    "analyst_target": 3680.5833,
+    "analyst_upside_pct": 21.91600919290817
    },
    "short_interest": {
-    "pct_of_float": 3.16,
-    "days_to_cover": 4.15
+    "pct_of_float": 3.04,
+    "days_to_cover": 2.93
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 46.8,
-    "valuation": 18.5,
-    "technical": 6.9,
-    "catalyst": 7.8,
-    "sentiment": 13.6
+    "total": 53.7,
+    "valuation": 15.2,
+    "technical": 4.7,
+    "catalyst": 14.4,
+    "sentiment": 19.4
    },
    "reasons": [
-    "Down -9.1% over 5 sessions without a single large gap \u2014 suggests sustained selling pressure (sector rotation, macro, or sentiment shift).",
-    "Down -16.3% over the past month \u2014 an extended downtrend; the band break continues an existing move rather than starting one."
+    "AZO reported earnings on Dec 08 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
+    "Sharp one-day drop of -6.7% on Dec 08 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
    ],
    "news": [
     {
-     "title": "5 Big Funds Bought Ross Stores Last Quarter, While 5 Sold. Who\u2019s Right?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-ross-153959572.html",
-     "publisher": "TIKR"
+     "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-8-221103315.html",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/wealth-tax-debate-puts-amazon-150928610.html",
-     "publisher": "Simply Wall St."
+     "title": "AutoZone, Inc. Q1 2027 Earnings Call Summary",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/autozone-inc-q1-2027-earnings-214151865.html",
+     "publisher": "Moby"
     },
     {
-     "title": "13 Big Funds Bought TJX Companies Last Quarter, While 10 Sold. Who\u2019s Right?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/13-big-funds-bought-tjx-155722339.html",
-     "publisher": "TIKR"
+     "title": "AutoZone: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/autozone-3-key-takeaways-long-213042962.html",
+     "publisher": "Motley Fool"
     }
    ],
    "sentiment": {
-    "label": "No sentiment data",
-    "bullish_pct": null,
-    "sample_size": 30
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 1
    },
    "earnings_surprise": {
-    "date": "2026-11-19",
-    "actual_eps": 1.91,
-    "estimate_eps": 1.87,
-    "surprise_pct": 2.13903743315507
+    "date": "2026-12-08",
+    "actual_eps": 37.51,
+    "estimate_eps": 35.14,
+    "surprise_pct": 6.744450768355144
+   }
+  },
+  {
+   "symbol": "OTIS",
+   "name": "Otis Worldwide Corporation",
+   "close": 73.54000091552734,
+   "lower_band": 75.02349414681613,
+   "pct_below_band": 1.9773715529507192,
+   "market_cap": 27997452288.0,
+   "chg_1d": -5.414789819257438,
+   "chg_5d": -6.1630747247426125,
+   "chg_1mo": -6.864232816349092,
+   "off_52w_high": -21.448409786323985,
+   "rsi": 38.170853693871834,
+   "rsi_divergence": false,
+   "macd_histogram": -0.541193264062465,
+   "macd_turning_up": false,
+   "volume_ratio": 1.818172872227015,
+   "valuation": {
+    "forward_pe": 16.469366,
+    "trailing_pe": 18.293533,
+    "peg_ratio": 2.63,
+    "analyst_target": 88.30769,
+    "analyst_upside_pct": 20.081165217057517
+   },
+   "short_interest": {
+    "pct_of_float": 5.25,
+    "days_to_cover": 3.62
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 46.6,
+    "valuation": 12.8,
+    "technical": 4.3,
+    "catalyst": 10.8,
+    "sentiment": 18.7
+   },
+   "reasons": [
+    "Sharp one-day drop of -5.4% on Dec 08 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "Should Xylem Stock Holders Look At Otis Instead?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/xylem-stock-holders-look-otis-115546878.html",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Is Xylem Still The Best Way To Own Aging Infrastructure?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/xylem-still-best-way-own-114306618.html",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "4 Boring Dividend Stocks That Quietly Pay Shareholders Every 90 Days",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/4-boring-dividend-stocks-quietly-204616588.html",
+     "publisher": "24/7 Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 1.05,
+    "estimate_eps": 1.01,
+    "surprise_pct": 3.960396039603964
+   }
+  },
+  {
+   "symbol": "LUV",
+   "name": "Southwest Airlines Company",
+   "close": 44.11000061035156,
+   "lower_band": 44.157279790430344,
+   "pct_below_band": 0.1070699560823671,
+   "market_cap": 21596360704.0,
+   "chg_1d": -2.9696403460381937,
+   "chg_5d": -4.668251190928363,
+   "chg_1mo": -0.7649047171026546,
+   "off_52w_high": -19.507297035653014,
+   "rsi": 45.017291582997885,
+   "rsi_divergence": false,
+   "macd_histogram": -0.27262694135969034,
+   "macd_turning_up": false,
+   "volume_ratio": 0.7537833991805258,
+   "valuation": {
+    "forward_pe": 10.33234,
+    "trailing_pe": 21.517075,
+    "peg_ratio": 1.71,
+    "analyst_target": 50.59583,
+    "analyst_upside_pct": 14.703761731815446
+   },
+   "short_interest": {
+    "pct_of_float": 5.3,
+    "days_to_cover": 3.09
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 42.6,
+    "valuation": 14.4,
+    "technical": 3.7,
+    "catalyst": 3.3,
+    "sentiment": 21.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "3 Transport Stocks Investors Are Screening For Higher Oil Prices",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-transport-stocks-investors-screening-181422606.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Dave & Buster\u2019s Names Reid Grandle CFO",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dave-buster-names-reid-grandle-142049403.html",
+     "publisher": "FSR"
+    },
+    {
+     "title": "Funds Snap Up Industrial And Travel Stocks Amid Tech Sell-Off",
+     "link": "https://www.investors.com/research/southwest-stock-industrial-travel-stocks-itt-hilton/?src=A00220&yptr=yahoo",
+     "publisher": "Investor's Business Daily"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 83.3,
+    "sample_size": 6
+   },
+   "earnings_surprise": {
+    "date": "2026-10-21",
+    "actual_eps": 0.66,
+    "estimate_eps": 0.58,
+    "surprise_pct": 13.793103448275875
    }
   }
  ]
