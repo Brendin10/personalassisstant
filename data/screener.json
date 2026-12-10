@@ -1,121 +1,335 @@
 {
- "updated": "Dec 09, 2026 01:12 AM ET",
+ "updated": "Dec 10, 2026 04:59 AM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
-   "symbol": "AZO",
-   "name": "AutoZone, Inc.",
-   "close": 3018.949951171875,
-   "lower_band": 3080.8085730528246,
-   "pct_below_band": 2.0078697008965043,
-   "market_cap": 48588009472.0,
-   "chg_1d": -6.737907344129623,
-   "chg_5d": -6.272606859228347,
-   "chg_1mo": -6.137396131976436,
-   "off_52w_high": -22.241511873815323,
-   "rsi": 36.87804227315621,
+   "symbol": "LUV",
+   "name": "Southwest Airlines Company",
+   "close": 42.84000015258789,
+   "lower_band": 43.53913627537951,
+   "pct_below_band": 1.6057647959979597,
+   "market_cap": 20974565376.0,
+   "chg_1d": -2.879166719996895,
+   "chg_5d": -7.392992419010458,
+   "chg_1mo": -7.473000305587741,
+   "off_52w_high": -21.82481615142845,
+   "rsi": 40.52201075025544,
    "rsi_divergence": false,
-   "macd_histogram": -33.76350611038643,
+   "macd_histogram": -0.4438069504840578,
    "macd_turning_up": false,
-   "volume_ratio": 2.508499271491015,
+   "volume_ratio": 2.3142035304447877,
    "valuation": {
-    "forward_pe": 15.714597,
-    "trailing_pe": 19.789904,
-    "peg_ratio": 2.08,
-    "analyst_target": 3680.5833,
-    "analyst_upside_pct": 21.91600919290817
+    "forward_pe": 10.034855,
+    "trailing_pe": 20.897562,
+    "peg_ratio": 1.71,
+    "analyst_target": 50.59583,
+    "analyst_upside_pct": 18.10417791733736
    },
    "short_interest": {
-    "pct_of_float": 3.04,
-    "days_to_cover": 2.93
+    "pct_of_float": 5.11,
+    "days_to_cover": 3.74
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 53.7,
-    "valuation": 15.2,
-    "technical": 4.7,
-    "catalyst": 14.4,
-    "sentiment": 19.4
+    "total": 54.5,
+    "valuation": 15.3,
+    "technical": 3.7,
+    "catalyst": 14.3,
+    "sentiment": 21.2
    },
    "reasons": [
-    "AZO reported earnings on Dec 08 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
-    "Sharp one-day drop of -6.7% on Dec 08 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
     {
-     "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-8-221103315.html",
-     "publisher": "Motley Fool"
+     "title": "Dave & Buster\u2019s hires Southwest vet as CFO",
+     "link": "https://finance.yahoo.com/small-business/articles/dave-buster-hires-southwest-vet-211500071.html",
+     "publisher": "Restaurant Dive"
     },
     {
-     "title": "AutoZone, Inc. Q1 2027 Earnings Call Summary",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/autozone-inc-q1-2027-earnings-214151865.html",
+     "title": "Southwest To Open Biggest Airport Lounge In The Americas... THAT Southwest",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/southwest-open-biggest-airport-lounge-211136583.html",
      "publisher": "Moby"
     },
     {
-     "title": "AutoZone: 3 Key Takeaways for Long-Term Investors",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/autozone-3-key-takeaways-long-213042962.html",
-     "publisher": "Motley Fool"
+     "title": "Dave & Buster\u2019s hires Southwest exec as CFO",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dave-buster-hires-southwest-exec-150658716.html",
+     "publisher": "Nation's Restaurant News"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 83.3,
+    "sample_size": 6
+   },
+   "earnings_surprise": {
+    "date": "2026-10-21",
+    "actual_eps": 0.66,
+    "estimate_eps": 0.58,
+    "surprise_pct": 13.793103448275875
+   }
+  },
+  {
+   "symbol": "NTRS",
+   "name": "Northern Trust Corporation",
+   "close": 158.2899932861328,
+   "lower_band": 159.8397260118964,
+   "pct_below_band": 0.9695541680597277,
+   "market_cap": 28669136896.0,
+   "chg_1d": -6.486684414950705,
+   "chg_5d": -8.280222733402754,
+   "chg_1mo": -10.897833535323686,
+   "off_52w_high": -17.32908952997001,
+   "rsi": 34.81620251736358,
+   "rsi_divergence": false,
+   "macd_histogram": -0.746473072602006,
+   "macd_turning_up": false,
+   "volume_ratio": 1.8322263542224893,
+   "valuation": {
+    "forward_pe": 12.128191,
+    "trailing_pe": 12.414902,
+    "peg_ratio": 0.88,
+    "analyst_target": 180.75,
+    "analyst_upside_pct": 14.189151346584094
+   },
+   "short_interest": {
+    "pct_of_float": 2.9,
+    "days_to_cover": 4.45
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 54.5,
+    "valuation": 17.0,
+    "technical": 5.4,
+    "catalyst": 9.4,
+    "sentiment": 22.7
+   },
+   "reasons": [
+    "Sharp one-day drop of -6.5% on Dec 09 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "3 US Financial Stocks Retail Investors Are Watching for Higher Rates",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-financial-stocks-retail-200627911.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Is Northern Trust (NTRS) Reasonable After A 134% Three Year Run?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/northern-trust-ntrs-reasonable-134-111143520.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Northern Trust (NTRS) Heads To Goldman Conference, Is It Still Below Fair Value?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/northern-trust-ntrs-heads-goldman-091626636.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 85.7,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-21",
+    "actual_eps": 3.4,
+    "estimate_eps": 2.84,
+    "surprise_pct": 19.71830985915493
+   }
+  },
+  {
+   "symbol": "EVRG",
+   "name": "Evergy, Inc.",
+   "close": 85.45999908447266,
+   "lower_band": 85.66151147644351,
+   "pct_below_band": 0.23524262938818957,
+   "market_cap": 20040083456.0,
+   "chg_1d": -1.0536107828772567,
+   "chg_5d": -3.0846010561234594,
+   "chg_1mo": -2.875325424162356,
+   "off_52w_high": -3.7395806943831933,
+   "rsi": 42.33729198487971,
+   "rsi_divergence": false,
+   "macd_histogram": -0.3535895787006643,
+   "macd_turning_up": false,
+   "volume_ratio": 1.8236102246789914,
+   "valuation": {
+    "forward_pe": 18.670803,
+    "trailing_pe": 19.247747,
+    "peg_ratio": 6.08,
+    "analyst_target": 92.67857,
+    "analyst_upside_pct": 8.44672477516899
+   },
+   "short_interest": {
+    "pct_of_float": 8.47,
+    "days_to_cover": 6.85
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 45.4,
+    "valuation": 8.3,
+    "technical": 3.7,
+    "catalyst": 12.8,
+    "sentiment": 20.6
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Alliant Energy Expects Power Demand to Jump 60% by 2031. These 3 Midwest Utilities Stand Out",
+     "link": "https://finance.yahoo.com/energy/articles/alliant-energy-expects-power-demand-194746254.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "How Can PPL Capitalize on Economic Growth Across Its Territories?",
+     "link": "https://finance.yahoo.com/economy/articles/ppl-capitalize-economic-growth-across-161500897.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can PPL Protect Profitability Amid Increasing Operating Expenses?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-protect-profitability-amid-increasing-174600243.html",
+     "publisher": "Zacks"
     }
    ],
    "sentiment": {
     "label": "Bullish",
     "bullish_pct": 100.0,
-    "sample_size": 1
+    "sample_size": 2
    },
    "earnings_surprise": {
-    "date": "2026-12-08",
-    "actual_eps": 37.51,
-    "estimate_eps": 35.14,
-    "surprise_pct": 6.744450768355144
+    "date": "2026-11-05",
+    "actual_eps": 2.58,
+    "estimate_eps": 2.32,
+    "surprise_pct": 11.20689655172415
    }
   },
   {
-   "symbol": "OTIS",
-   "name": "Otis Worldwide Corporation",
-   "close": 73.54000091552734,
-   "lower_band": 75.02349414681613,
-   "pct_below_band": 1.9773715529507192,
-   "market_cap": 27997452288.0,
-   "chg_1d": -5.414789819257438,
-   "chg_5d": -6.1630747247426125,
-   "chg_1mo": -6.864232816349092,
-   "off_52w_high": -21.448409786323985,
-   "rsi": 38.170853693871834,
+   "symbol": "MTB",
+   "name": "M&T Bank Corporation",
+   "close": 200.52999877929688,
+   "lower_band": 200.8800909723113,
+   "pct_below_band": 0.17427918880357765,
+   "market_cap": 28762906624.0,
+   "chg_1d": -1.4546201945857318,
+   "chg_5d": -5.2942318045935295,
+   "chg_1mo": -9.967223712157292,
+   "off_52w_high": -21.0791445277402,
+   "rsi": 29.660344531186837,
    "rsi_divergence": false,
-   "macd_histogram": -0.541193264062465,
+   "macd_histogram": -1.130900514591005,
    "macd_turning_up": false,
-   "volume_ratio": 1.818172872227015,
+   "volume_ratio": 1.4193618551032863,
    "valuation": {
-    "forward_pe": 16.469366,
-    "trailing_pe": 18.293533,
-    "peg_ratio": 2.63,
-    "analyst_target": 88.30769,
-    "analyst_upside_pct": 20.081165217057517
+    "forward_pe": 9.505138,
+    "trailing_pe": 10.632555,
+    "peg_ratio": 1.66,
+    "analyst_target": 245.9762,
+    "analyst_upside_pct": 22.663043682916072
    },
    "short_interest": {
-    "pct_of_float": 5.25,
-    "days_to_cover": 3.62
+    "pct_of_float": 4.45,
+    "days_to_cover": 6.82
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 46.6,
-    "valuation": 12.8,
-    "technical": 4.3,
-    "catalyst": 10.8,
+    "total": 44.1,
+    "valuation": 16.8,
+    "technical": 7.1,
+    "catalyst": 7.3,
+    "sentiment": 12.9
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Want $7,100 In Passive Income? Invest $62,500 In Each of These 4 Big Bank Stocks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/want-7-100-passive-income-201732087.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "3 Regional Bank Stocks Facing The Fed\u2019s Higher For Longer Rate Test",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-regional-bank-stocks-facing-131215648.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Regional bank outlook: valuations, margins, and a top pick",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/regional-bank-outlook-valuations-margins-211922282.html",
+     "publisher": "Investing.com"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 50.0,
+    "sample_size": 2
+   },
+   "earnings_surprise": {
+    "date": "2026-10-16",
+    "actual_eps": 5.04,
+    "estimate_eps": 4.92,
+    "surprise_pct": 2.4390243902439046
+   }
+  },
+  {
+   "symbol": "OTIS",
+   "name": "Otis Worldwide Corporation",
+   "close": 73.76000213623047,
+   "lower_band": 74.31617767445395,
+   "pct_below_band": 0.7483909367080773,
+   "market_cap": 28081209344.0,
+   "chg_1d": 0.29915857759619247,
+   "chg_5d": -6.4908662467855756,
+   "chg_1mo": -6.3602827476785695,
+   "off_52w_high": -21.21341596636156,
+   "rsi": 39.13860810312222,
+   "rsi_divergence": false,
+   "macd_histogram": -0.7090438168458166,
+   "macd_turning_up": false,
+   "volume_ratio": 1.298753641459518,
+   "valuation": {
+    "forward_pe": 16.547728,
+    "trailing_pe": 19.410526,
+    "peg_ratio": 2.63,
+    "analyst_target": 88.30769,
+    "analyst_upside_pct": 19.723003582484687
+   },
+   "short_interest": {
+    "pct_of_float": 4.57,
+    "days_to_cover": 3.96
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 41.9,
+    "valuation": 12.7,
+    "technical": 4.0,
+    "catalyst": 6.5,
     "sentiment": 18.7
    },
    "reasons": [
     "Sharp one-day drop of -5.4% on Dec 08 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
    ],
    "news": [
+    {
+     "title": "Why Is Otis Stock Falling?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-otis-stock-falling-141028449.html",
+     "publisher": "Trefis"
+    },
     {
      "title": "Should Xylem Stock Holders Look At Otis Instead?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/xylem-stock-holders-look-otis-115546878.html",
@@ -125,11 +339,6 @@
      "title": "Is Xylem Still The Best Way To Own Aging Infrastructure?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/xylem-still-best-way-own-114306618.html",
      "publisher": "Trefis"
-    },
-    {
-     "title": "4 Boring Dividend Stocks That Quietly Pay Shareholders Every 90 Days",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/4-boring-dividend-stocks-quietly-204616588.html",
-     "publisher": "24/7 Wall St."
     }
    ],
    "sentiment": {
@@ -145,73 +354,213 @@
    }
   },
   {
-   "symbol": "LUV",
-   "name": "Southwest Airlines Company",
-   "close": 44.11000061035156,
-   "lower_band": 44.157279790430344,
-   "pct_below_band": 0.1070699560823671,
-   "market_cap": 21596360704.0,
-   "chg_1d": -2.9696403460381937,
-   "chg_5d": -4.668251190928363,
-   "chg_1mo": -0.7649047171026546,
-   "off_52w_high": -19.507297035653014,
-   "rsi": 45.017291582997885,
+   "symbol": "AEE",
+   "name": "Ameren Corporation",
+   "close": 110.55000305175781,
+   "lower_band": 110.90816858445369,
+   "pct_below_band": 0.3229388216100101,
+   "market_cap": 30615441408.0,
+   "chg_1d": -1.1357508911933878,
+   "chg_5d": -3.584511145196967,
+   "chg_1mo": -3.0433202012548954,
+   "off_52w_high": -6.5669342994481905,
+   "rsi": 42.514502402799124,
    "rsi_divergence": false,
-   "macd_histogram": -0.27262694135969034,
+   "macd_histogram": -0.5765968551683873,
    "macd_turning_up": false,
-   "volume_ratio": 0.7537833991805258,
+   "volume_ratio": 1.2652978920319116,
    "valuation": {
-    "forward_pe": 10.33234,
-    "trailing_pe": 21.517075,
-    "peg_ratio": 1.71,
-    "analyst_target": 50.59583,
-    "analyst_upside_pct": 14.703761731815446
+    "forward_pe": 18.978052,
+    "trailing_pe": 19.46303,
+    "peg_ratio": 2.31,
+    "analyst_target": 119.48333,
+    "analyst_upside_pct": 8.080802081986139
    },
    "short_interest": {
-    "pct_of_float": 5.3,
-    "days_to_cover": 3.09
+    "pct_of_float": 5.63,
+    "days_to_cover": 7.02
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 42.6,
-    "valuation": 14.4,
+    "total": 40.3,
+    "valuation": 10.5,
     "technical": 3.7,
-    "catalyst": 3.3,
-    "sentiment": 21.2
+    "catalyst": 6.9,
+    "sentiment": 19.2
    },
    "reasons": [
     "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
     {
-     "title": "3 Transport Stocks Investors Are Screening For Higher Oil Prices",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/3-transport-stocks-investors-screening-181422606.html",
-     "publisher": "Simply Wall St."
+     "title": "Ameren CEO Marty Lyons on Missouri\u2019s Power Growth Potential at EEI 2026",
+     "link": "https://finance.yahoo.com/video/ameren-ceo-marty-lyons-missouri-161428633.html",
+     "publisher": "NYSE"
     },
     {
-     "title": "Dave & Buster\u2019s Names Reid Grandle CFO",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/dave-buster-names-reid-grandle-142049403.html",
-     "publisher": "FSR"
+     "title": "Ameren Missouri submits proposals for new battery and solar projects",
+     "link": "https://finance.yahoo.com/news/ameren-missouri-submits-proposals-battery-114253882.html",
+     "publisher": "Power Technology"
     },
     {
-     "title": "Funds Snap Up Industrial And Travel Stocks Amid Tech Sell-Off",
-     "link": "https://www.investors.com/research/southwest-stock-industrial-travel-stocks-itt-hilton/?src=A00220&yptr=yahoo",
-     "publisher": "Investor's Business Daily"
+     "title": "How Many Shares of Ameren, Xcel Energy or AEP Pay $1,000 a Month in Dividends?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-ameren-xcel-energy-212528277.html",
+     "publisher": "TIKR"
     }
    ],
    "sentiment": {
     "label": "Bullish",
-    "bullish_pct": 83.3,
-    "sample_size": 6
+    "bullish_pct": 77.8,
+    "sample_size": 9
    },
    "earnings_surprise": {
-    "date": "2026-10-21",
-    "actual_eps": 0.66,
-    "estimate_eps": 0.58,
-    "surprise_pct": 13.793103448275875
+    "date": "2026-11-05",
+    "actual_eps": 2.42,
+    "estimate_eps": 2.29,
+    "surprise_pct": 5.676855895196502
+   }
+  },
+  {
+   "symbol": "GEHC",
+   "name": "GE HealthCare Technologies Inc.",
+   "close": 80.52999877929688,
+   "lower_band": 80.53761436222162,
+   "pct_below_band": 0.00945593308797451,
+   "market_cap": 36410658816.0,
+   "chg_1d": -2.671016608087662,
+   "chg_5d": -3.3485368767958046,
+   "chg_1mo": -4.165179163208943,
+   "off_52w_high": -8.654723872353731,
+   "rsi": 48.084842689768095,
+   "rsi_divergence": false,
+   "macd_histogram": -0.6141244527258136,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2468608023604755,
+   "valuation": {
+    "forward_pe": 14.642111,
+    "trailing_pe": 17.506521,
+    "peg_ratio": 29.16,
+    "analyst_target": 89.25857,
+    "analyst_upside_pct": 10.838906436128148
+   },
+   "short_interest": {
+    "pct_of_float": 4.57,
+    "days_to_cover": 4.8
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 39.5,
+    "valuation": 9.0,
+    "technical": 3.7,
+    "catalyst": 6.1,
+    "sentiment": 20.7
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html",
+     "publisher": "The Fly"
+    },
+    {
+     "title": "Citi\u2019s medtech reset: 2 upgrades, 2 downgrades and 2 top picks for 2027",
+     "link": "https://finance.yahoo.com/healthcare/articles/citi-medtech-reset-2-upgrades-135916397.html",
+     "publisher": "Investing.com"
+    },
+    {
+     "title": "Is IDEXX Stock Worth Keeping in Your Portfolio Now?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/idexx-stock-worth-keeping-portfolio-114700167.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 75.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 1.34,
+    "estimate_eps": 1.2,
+    "surprise_pct": 11.666666666666679
+   }
+  },
+  {
+   "symbol": "EXC",
+   "name": "Exelon Corporation",
+   "close": 45.15999984741211,
+   "lower_band": 45.17448828019366,
+   "pct_below_band": 0.03207215694770773,
+   "market_cap": 46735933440.0,
+   "chg_1d": -0.41896060220907305,
+   "chg_5d": -2.081524515840716,
+   "chg_1mo": -1.0733880878164181,
+   "off_52w_high": -10.200837094300619,
+   "rsi": 45.19275512979089,
+   "rsi_divergence": false,
+   "macd_histogram": -0.1948194682574903,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9855939301505383,
+   "valuation": {
+    "forward_pe": 14.935047,
+    "trailing_pe": 17.709805,
+    "peg_ratio": 2.1,
+    "analyst_target": 48.23529,
+    "analyst_upside_pct": 6.809765639899834
+   },
+   "short_interest": {
+    "pct_of_float": 4.31,
+    "days_to_cover": 4.41
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 38.9,
+    "valuation": 10.9,
+    "technical": 3.7,
+    "catalyst": 4.1,
+    "sentiment": 20.3
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Exelon: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-3-key-takeaways-long-034847368.html",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "3 US Grid Stocks Investors Are Watching As Permit Reform Gains Speed",
+     "link": "https://finance.yahoo.com/energy/articles/3-us-grid-stocks-investors-200908351.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "CenterPoint Targets 6% Annual Dividend Growth Through 2035. These 4 Utilities Stand Out",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/centerpoint-targets-6-annual-dividend-191704883.html",
+     "publisher": "24/7 Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 10
+   },
+   "earnings_surprise": {
+    "date": "2026-10-30",
+    "actual_eps": 0.87,
+    "estimate_eps": 0.79,
+    "surprise_pct": 10.126582278481006
    }
   }
  ]
