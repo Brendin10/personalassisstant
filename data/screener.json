@@ -1,30 +1,100 @@
 {
- "updated": "Dec 10, 2026 04:59 AM ET",
+ "updated": "Dec 11, 2026 06:12 AM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
+   "symbol": "RF",
+   "name": "Regions Financial Corporation",
+   "close": 25.0,
+   "lower_band": 25.222017072019092,
+   "pct_below_band": 0.8802510575785566,
+   "market_cap": 21221183488.0,
+   "chg_1d": -3.025603824167322,
+   "chg_5d": -5.660377358490565,
+   "chg_1mo": -12.891988378332364,
+   "off_52w_high": -22.839509806714954,
+   "rsi": 26.060032237610656,
+   "rsi_divergence": false,
+   "macd_histogram": -0.231725843791103,
+   "macd_turning_up": false,
+   "volume_ratio": 1.6900815490726642,
+   "valuation": {
+    "forward_pe": 8.774454,
+    "trailing_pe": 9.803922,
+    "peg_ratio": 1.06,
+    "analyst_target": 31.14524,
+    "analyst_upside_pct": 24.580960000000008
+   },
+   "short_interest": {
+    "pct_of_float": 10.16,
+    "days_to_cover": 6.26
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 60.9,
+    "valuation": 19.3,
+    "technical": 8.3,
+    "catalyst": 12.9,
+    "sentiment": 20.4
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "3 US Dividend Stocks Worth Watching As Higher Rates Test Bank Payouts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-dividend-stocks-worth-031502943.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "An $850,000 Portfolio in ONEOK, Regions Financial and WesBanco Pays $38,955 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/850-000-portfolio-oneok-regions-110533197.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "A $600,000 Portfolio in Kimberly-Clark, ONEOK and Regions Financial Pays $27,809 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/600-000-portfolio-kimberly-clark-232026108.html",
+     "publisher": "TIKR"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 66.7,
+    "sample_size": 3
+   },
+   "earnings_surprise": {
+    "date": "2026-10-16",
+    "actual_eps": 0.73,
+    "estimate_eps": 0.66,
+    "surprise_pct": 10.606060606060598
+   }
+  },
+  {
    "symbol": "LUV",
    "name": "Southwest Airlines Company",
-   "close": 42.84000015258789,
-   "lower_band": 43.53913627537951,
-   "pct_below_band": 1.6057647959979597,
-   "market_cap": 20974565376.0,
-   "chg_1d": -2.879166719996895,
-   "chg_5d": -7.392992419010458,
-   "chg_1mo": -7.473000305587741,
-   "off_52w_high": -21.82481615142845,
-   "rsi": 40.52201075025544,
+   "close": 40.939998626708984,
+   "lower_band": 42.452792181627586,
+   "pct_below_band": 3.5634724529928516,
+   "market_cap": 20044320768.0,
+   "chg_1d": -4.435110922295671,
+   "chg_5d": -13.133889881436811,
+   "chg_1mo": -11.614855577635929,
+   "off_52w_high": -25.291972268821162,
+   "rsi": 34.90617407398629,
    "rsi_divergence": false,
-   "macd_histogram": -0.4438069504840578,
+   "macd_histogram": -0.6556529080174247,
    "macd_turning_up": false,
-   "volume_ratio": 2.3142035304447877,
+   "volume_ratio": 2.2831504103946663,
    "valuation": {
-    "forward_pe": 10.034855,
-    "trailing_pe": 20.897562,
-    "peg_ratio": 1.71,
+    "forward_pe": 9.589798,
+    "trailing_pe": 19.970732,
+    "peg_ratio": 1.64,
     "analyst_target": 50.59583,
-    "analyst_upside_pct": 18.10417791733736
+    "analyst_upside_pct": 23.58532412600427
    },
    "short_interest": {
     "pct_of_float": 5.11,
@@ -35,35 +105,35 @@
     "shares": null
    },
    "hot_score": {
-    "total": 54.5,
-    "valuation": 15.3,
-    "technical": 3.7,
-    "catalyst": 14.3,
+    "total": 57.7,
+    "valuation": 17.1,
+    "technical": 5.4,
+    "catalyst": 14.1,
     "sentiment": 21.2
    },
    "reasons": [
-    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+    "Down -13.1% over 5 sessions without a single large gap \u2014 suggests sustained selling pressure (sector rotation, macro, or sentiment shift)."
    ],
    "news": [
     {
-     "title": "Dave & Buster\u2019s hires Southwest vet as CFO",
-     "link": "https://finance.yahoo.com/small-business/articles/dave-buster-hires-southwest-vet-211500071.html",
-     "publisher": "Restaurant Dive"
+     "title": "Dave & Buster\u2019s taps Southwest alum Reid Grandle as CFO",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dave-buster-taps-southwest-alum-220809196.html",
+     "publisher": "CFO Dive"
     },
     {
-     "title": "Southwest To Open Biggest Airport Lounge In The Americas... THAT Southwest",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/southwest-open-biggest-airport-lounge-211136583.html",
-     "publisher": "Moby"
+     "title": "10 Stocks to Double Your Money in 4 Years",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-double-money-4-192143333.html",
+     "publisher": "Insider Monkey"
     },
     {
-     "title": "Dave & Buster\u2019s hires Southwest exec as CFO",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/dave-buster-hires-southwest-exec-150658716.html",
-     "publisher": "Nation's Restaurant News"
+     "title": "Cards compete using lounges",
+     "link": "https://finance.yahoo.com/media-advertising/articles/cards-compete-using-lounges-144526740.html",
+     "publisher": "Payments Dive"
     }
    ],
    "sentiment": {
     "label": "Bullish",
-    "bullish_pct": 83.3,
+    "bullish_pct": 66.7,
     "sample_size": 6
    },
    "earnings_surprise": {
@@ -76,25 +146,25 @@
   {
    "symbol": "NTRS",
    "name": "Northern Trust Corporation",
-   "close": 158.2899932861328,
-   "lower_band": 159.8397260118964,
-   "pct_below_band": 0.9695541680597277,
-   "market_cap": 28669136896.0,
-   "chg_1d": -6.486684414950705,
-   "chg_5d": -8.280222733402754,
-   "chg_1mo": -10.897833535323686,
-   "off_52w_high": -17.32908952997001,
-   "rsi": 34.81620251736358,
+   "close": 155.89999389648438,
+   "lower_band": 157.8240800579251,
+   "pct_below_band": 1.2191334558924989,
+   "market_cap": 28236265472.0,
+   "chg_1d": -1.5098865948703133,
+   "chg_5d": -8.493280293134987,
+   "chg_1mo": -12.361574888196714,
+   "off_52w_high": -18.577326525014225,
+   "rsi": 32.6891913085924,
    "rsi_divergence": false,
-   "macd_histogram": -0.746473072602006,
+   "macd_histogram": -1.2423534599236596,
    "macd_turning_up": false,
-   "volume_ratio": 1.8322263542224893,
+   "volume_ratio": 1.713985940614836,
    "valuation": {
-    "forward_pe": 12.128191,
-    "trailing_pe": 12.414902,
-    "peg_ratio": 0.88,
+    "forward_pe": 11.945069,
+    "trailing_pe": 12.22745,
+    "peg_ratio": 0.87,
     "analyst_target": 180.75,
-    "analyst_upside_pct": 14.189151346584094
+    "analyst_upside_pct": 15.939709478125907
    },
    "short_interest": {
     "pct_of_float": 2.9,
@@ -105,16 +175,21 @@
     "shares": null
    },
    "hot_score": {
-    "total": 54.5,
-    "valuation": 17.0,
-    "technical": 5.4,
-    "catalyst": 9.4,
+    "total": 54.8,
+    "valuation": 17.5,
+    "technical": 6.1,
+    "catalyst": 8.5,
     "sentiment": 22.7
    },
    "reasons": [
     "Sharp one-day drop of -6.5% on Dec 09 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
    ],
    "news": [
+    {
+     "title": "What Explains The Move In Northern Trust Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/explains-move-northern-trust-stock-155154830.html",
+     "publisher": "Trefis"
+    },
     {
      "title": "3 US Financial Stocks Retail Investors Are Watching for Higher Rates",
      "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-financial-stocks-retail-200627911.html",
@@ -123,11 +198,6 @@
     {
      "title": "Is Northern Trust (NTRS) Reasonable After A 134% Three Year Run?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/northern-trust-ntrs-reasonable-134-111143520.html",
-     "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Northern Trust (NTRS) Heads To Goldman Conference, Is It Still Below Fair Value?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/northern-trust-ntrs-heads-goldman-091626636.html",
      "publisher": "Simply Wall St."
     }
    ],
@@ -144,51 +214,121 @@
    }
   },
   {
-   "symbol": "EVRG",
-   "name": "Evergy, Inc.",
-   "close": 85.45999908447266,
-   "lower_band": 85.66151147644351,
-   "pct_below_band": 0.23524262938818957,
-   "market_cap": 20040083456.0,
-   "chg_1d": -1.0536107828772567,
-   "chg_5d": -3.0846010561234594,
-   "chg_1mo": -2.875325424162356,
-   "off_52w_high": -3.7395806943831933,
-   "rsi": 42.33729198487971,
+   "symbol": "TPR",
+   "name": "Tapestry, Inc.",
+   "close": 119.97000122070312,
+   "lower_band": 120.11126951683201,
+   "pct_below_band": 0.11761452251496539,
+   "market_cap": 23576084480.0,
+   "chg_1d": -5.064494252416251,
+   "chg_5d": -9.07230635077404,
+   "chg_1mo": -11.539591844817142,
+   "off_52w_high": -27.1938329230184,
+   "rsi": 41.149866940479946,
    "rsi_divergence": false,
-   "macd_histogram": -0.3535895787006643,
+   "macd_histogram": -1.2432770171681309,
    "macd_turning_up": false,
-   "volume_ratio": 1.8236102246789914,
+   "volume_ratio": 0.8837530210987001,
    "valuation": {
-    "forward_pe": 18.670803,
-    "trailing_pe": 19.247747,
-    "peg_ratio": 6.08,
-    "analyst_target": 92.67857,
-    "analyst_upside_pct": 8.44672477516899
+    "forward_pe": 12.96226,
+    "trailing_pe": 15.420308,
+    "peg_ratio": 0.75,
+    "analyst_target": 164.25,
+    "analyst_upside_pct": 36.90922591376577
    },
    "short_interest": {
-    "pct_of_float": 8.47,
-    "days_to_cover": 6.85
+    "pct_of_float": 8.58,
+    "days_to_cover": 5.64
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 45.4,
-    "valuation": 8.3,
+    "total": 53.4,
+    "valuation": 21.8,
     "technical": 3.7,
-    "catalyst": 12.8,
-    "sentiment": 20.6
+    "catalyst": 6.0,
+    "sentiment": 21.9
+   },
+   "reasons": [
+    "Sharp one-day drop of -5.1% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "Wells Fargo\u2019s Top 5 Retail and Softlines Picks for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-top-5-retail-180847417.html",
+     "publisher": "Investing.com"
+    },
+    {
+     "title": "Tapestry (TPR) Upgraded to Strong Buy: What Does It Mean for the Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tapestry-tpr-upgraded-strong-buy-160004878.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Chewy's Q3 Earnings Rise as Sales Top Company Guidance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/chewys-q3-earnings-rise-sales-144900378.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-11-05",
+    "actual_eps": 1.82,
+    "estimate_eps": 1.56,
+    "surprise_pct": 16.666666666666664
+   }
+  },
+  {
+   "symbol": "PPL",
+   "name": "PPL Corporation",
+   "close": 33.720001220703125,
+   "lower_band": 34.25083107493478,
+   "pct_below_band": 1.549830580958146,
+   "market_cap": 25382658048.0,
+   "chg_1d": -2.936097894306977,
+   "chg_5d": -5.651931625343809,
+   "chg_1mo": -5.599103951992057,
+   "off_52w_high": -15.29766375912195,
+   "rsi": 32.25703997313741,
+   "rsi_divergence": false,
+   "macd_histogram": -0.15119011250257525,
+   "macd_turning_up": false,
+   "volume_ratio": 1.562297602643444,
+   "valuation": {
+    "forward_pe": 15.914293,
+    "trailing_pe": 19.604652,
+    "peg_ratio": 0.2,
+    "analyst_target": 40.38889,
+    "analyst_upside_pct": 19.777249519203366
+   },
+   "short_interest": {
+    "pct_of_float": 5.41,
+    "days_to_cover": 4.21
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 53.3,
+    "valuation": 19.8,
+    "technical": 6.2,
+    "catalyst": 9.0,
+    "sentiment": 18.2
    },
    "reasons": [
     "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
     {
-     "title": "Alliant Energy Expects Power Demand to Jump 60% by 2031. These 3 Midwest Utilities Stand Out",
-     "link": "https://finance.yahoo.com/energy/articles/alliant-energy-expects-power-demand-194746254.html",
-     "publisher": "24/7 Wall St."
+     "title": "Can LNT Protect Profitability Amid Increasing Operating Expenses?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/lnt-protect-profitability-amid-increasing-170500673.html",
+     "publisher": "Zacks"
     },
     {
      "title": "How Can PPL Capitalize on Economic Growth Across Its Territories?",
@@ -196,8 +336,569 @@
      "publisher": "Zacks"
     },
     {
-     "title": "Can PPL Protect Profitability Amid Increasing Operating Expenses?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-protect-profitability-amid-increasing-174600243.html",
+     "title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
+     "link": "https://finance.yahoo.com/energy/articles/ppl-utilities-disclose-19-cost-144040873.html",
+     "publisher": "Utility Dive"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-11-06",
+    "actual_eps": 0.54,
+    "estimate_eps": 0.53,
+    "surprise_pct": 1.8867924528301903
+   }
+  },
+  {
+   "symbol": "APO",
+   "name": "Apollo Global Management, Inc. ",
+   "close": 112.23999786376953,
+   "lower_band": 112.41228844825106,
+   "pct_below_band": 0.15326668183687409,
+   "market_cap": 66270150656.0,
+   "chg_1d": -5.767779960858277,
+   "chg_5d": -9.68780256983155,
+   "chg_1mo": -8.554668553647904,
+   "off_52w_high": -26.49639809631863,
+   "rsi": 38.8641486247558,
+   "rsi_divergence": false,
+   "macd_histogram": -0.7362870697526608,
+   "macd_turning_up": false,
+   "volume_ratio": 1.4439377686579595,
+   "valuation": {
+    "forward_pe": 10.595686,
+    "trailing_pe": null,
+    "peg_ratio": null,
+    "analyst_target": 146.33333,
+    "analyst_upside_pct": 30.37538558902235
+   },
+   "short_interest": {
+    "pct_of_float": 4.27,
+    "days_to_cover": 5.93
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 52.7,
+    "valuation": 25.0,
+    "technical": 4.0,
+    "catalyst": 7.4,
+    "sentiment": 16.3
+   },
+   "reasons": [
+    "Sharp one-day drop of -5.8% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/metlife-sinks-8-brighthouse-down-212035165.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/apollo-ceo-marc-rowan-spacex-152337788.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "The AI Boom Depends On Nvidia For More Than Just Chips. Apollo's CEO Warns Of Risks If The Company Steps Back.",
+     "link": "https://finance.yahoo.com/technology/ai/articles/ai-boom-depends-nvidia-more-111002065.html",
+     "publisher": "International Business Times"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 9
+   },
+   "earnings_surprise": {
+    "date": "2026-11-03",
+    "actual_eps": 2.07,
+    "estimate_eps": 2.2,
+    "surprise_pct": -5.909090909090924
+   }
+  },
+  {
+   "symbol": "PNC",
+   "name": "PNC Financial Services Group, I",
+   "close": 200.75,
+   "lower_band": 202.77185495043332,
+   "pct_below_band": 0.9971082776392001,
+   "market_cap": 79653183488.0,
+   "chg_1d": -3.4623693454702176,
+   "chg_5d": -6.357871337050824,
+   "chg_1mo": -13.207956181877634,
+   "off_52w_high": -21.878040609268478,
+   "rsi": 25.886462489062012,
+   "rsi_divergence": false,
+   "macd_histogram": -1.660214750112667,
+   "macd_turning_up": false,
+   "volume_ratio": 1.4805330447475713,
+   "valuation": {
+    "forward_pe": 9.401688,
+    "trailing_pe": 10.689563,
+    "peg_ratio": 1.5,
+    "analyst_target": 261.38095,
+    "analyst_upside_pct": 30.20221668742216
+   },
+   "short_interest": {
+    "pct_of_float": 1.93,
+    "days_to_cover": 4.94
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 52.1,
+    "valuation": 19.3,
+    "technical": 8.4,
+    "catalyst": 6.2,
+    "sentiment": 18.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Bank Stocks Enter Bear Market Territory",
+     "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/bank-stocks-enter-bear-market-territory-uPtr5E57oQ6aQbQtLMIA?siteid=yhoof2&yptr=yahoo",
+     "publisher": "The Wall Street Journal"
+    },
+    {
+     "title": "ADP Has Raised Its Dividend for 52 Straight Years. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/adp-raised-dividend-52-straight-181745111.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "A $600,000 Portfolio in PNC, Iron Mountain and Kinder Morgan Pays $22,358 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/600-000-portfolio-pnc-iron-195036856.html",
+     "publisher": "TIKR"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 60.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-10-15",
+    "actual_eps": 4.97,
+    "estimate_eps": 4.89,
+    "surprise_pct": 1.6359918200409014
+   }
+  },
+  {
+   "symbol": "USB",
+   "name": "U.S. Bancorp",
+   "close": 53.41999816894531,
+   "lower_band": 54.13544098654229,
+   "pct_below_band": 1.3215793656780852,
+   "market_cap": 83239510016.0,
+   "chg_1d": -3.521764133205618,
+   "chg_5d": -6.181946861011223,
+   "chg_1mo": -12.06584663548097,
+   "off_52w_high": -18.34301488210125,
+   "rsi": 28.01728148291822,
+   "rsi_divergence": false,
+   "macd_histogram": -0.4374261547656656,
+   "macd_turning_up": false,
+   "volume_ratio": 1.6292464680504668,
+   "valuation": {
+    "forward_pe": 9.112277,
+    "trailing_pe": 10.392996,
+    "peg_ratio": 17.22,
+    "analyst_target": 68.61364,
+    "analyst_upside_pct": 28.44186138495082
+   },
+   "short_interest": {
+    "pct_of_float": null,
+    "days_to_cover": null
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 51.9,
+    "valuation": 13.9,
+    "technical": 7.7,
+    "catalyst": 12.2,
+    "sentiment": 18.1
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Bank Stocks Enter Bear Market Territory",
+     "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/bank-stocks-enter-bear-market-territory-uPtr5E57oQ6aQbQtLMIA?siteid=yhoof2&yptr=yahoo",
+     "publisher": "The Wall Street Journal"
+    },
+    {
+     "title": "U.S. Bancorp vs. Associated Banc-Corp: Which Dividend Stock Pays You More in 10 Years?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/u-bancorp-vs-associated-banc-200721410.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "U.S. Bancorp or BOK Financial: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/u-bancorp-bok-financial-one-152243401.html",
+     "publisher": "TIKR"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 75.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-10-15",
+    "actual_eps": 1.34,
+    "estimate_eps": 1.32,
+    "surprise_pct": 1.5151515151515165
+   }
+  },
+  {
+   "symbol": "BNY",
+   "name": "The Bank of New York Mellon Cor",
+   "close": 139.85000610351562,
+   "lower_band": 140.0017689081948,
+   "pct_below_band": 0.10840063369391949,
+   "market_cap": 94104862720.0,
+   "chg_1d": -1.811406799787274,
+   "chg_5d": -5.5003710301398945,
+   "chg_1mo": -7.469891049176535,
+   "off_52w_high": -15.160149714605842,
+   "rsi": 37.97631943863324,
+   "rsi_divergence": true,
+   "macd_histogram": -0.7853382623008006,
+   "macd_turning_up": false,
+   "volume_ratio": 1.1029600871982659,
+   "valuation": {
+    "forward_pe": 13.437825,
+    "trailing_pe": 15.487266,
+    "peg_ratio": 0.88,
+    "analyst_target": 164.1,
+    "analyst_upside_pct": 17.34000202941339
+   },
+   "short_interest": {
+    "pct_of_float": 0.02,
+    "days_to_cover": 0.04
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 50.1,
+    "valuation": 17.9,
+    "technical": 11.0,
+    "catalyst": 2.2,
+    "sentiment": 19.0
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Can Normalized Rates and Rising Global Wealth Unlock Bank of New York Mellon\u2019s (BNY) Next Growth Phase?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/normalized-rates-rising-global-wealth-160018256.html",
+     "publisher": "Insider Monkey"
+    },
+    {
+     "title": "What Explains The Move In Northern Trust Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/explains-move-northern-trust-stock-155154830.html",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Nasdaq Plans Tokenized Stock Trading Platform for 2027 Launch",
+     "link": "https://finance.yahoo.com/markets/crypto/articles/nasdaq-plans-tokenized-stock-trading-154100834.html",
+     "publisher": "CryptoProwl"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 11
+   },
+   "earnings_surprise": {
+    "date": "2026-10-15",
+    "actual_eps": 2.37,
+    "estimate_eps": 2.26,
+    "surprise_pct": 4.867256637168156
+   }
+  },
+  {
+   "symbol": "FISV",
+   "name": "Fiserv, Inc.",
+   "close": 48.779998779296875,
+   "lower_band": 49.6349753586438,
+   "pct_below_band": 1.7225284654000195,
+   "market_cap": 25953286144.0,
+   "chg_1d": -5.428466367506058,
+   "chg_5d": -11.534277621964462,
+   "chg_1mo": -22.96273055212261,
+   "off_52w_high": -30.164638733142557,
+   "rsi": 32.44580944677914,
+   "rsi_divergence": false,
+   "macd_histogram": -1.3877857987052375,
+   "macd_turning_up": false,
+   "volume_ratio": 1.113425260594576,
+   "valuation": {
+    "forward_pe": 6.132332,
+    "trailing_pe": null,
+    "peg_ratio": null,
+    "analyst_target": 65.48552,
+    "analyst_upside_pct": 34.24666182606231
+   },
+   "short_interest": {
+    "pct_of_float": null,
+    "days_to_cover": null
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 48.6,
+    "valuation": 25.0,
+    "technical": 6.2,
+    "catalyst": 4.6,
+    "sentiment": 12.8
+   },
+   "reasons": [
+    "Sharp one-day drop of -5.4% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling.",
+    "Down -23.0% over the past month \u2014 an extended downtrend; the band break continues an existing move rather than starting one."
+   ],
+   "news": [
+    {
+     "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
+     "link": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Fiserv speeds up Walmart payments",
+     "link": "https://finance.yahoo.com/economy/policy/articles/fiserv-speeds-walmart-payments-155300969.html",
+     "publisher": "Payments Dive"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 50.0,
+    "sample_size": 10
+   },
+   "earnings_surprise": {
+    "date": "2026-11-03",
+    "actual_eps": 1.75,
+    "estimate_eps": 1.71,
+    "surprise_pct": 2.3391812865497097
+   }
+  },
+  {
+   "symbol": "RMD",
+   "name": "ResMed Inc.",
+   "close": 231.3300018310547,
+   "lower_band": 232.26630394382244,
+   "pct_below_band": 0.4031157756719671,
+   "market_cap": 32538200064.0,
+   "chg_1d": -2.87189670843373,
+   "chg_5d": -1.5617013484873654,
+   "chg_1mo": -1.1874754483145122,
+   "off_52w_high": -16.172630455849422,
+   "rsi": 41.448963591965345,
+   "rsi_divergence": false,
+   "macd_histogram": -0.6931914320526844,
+   "macd_turning_up": false,
+   "volume_ratio": 1.0407502386612508,
+   "valuation": {
+    "forward_pe": 17.467081,
+    "trailing_pe": 21.068308,
+    "peg_ratio": 0.83,
+    "analyst_target": 264.33472,
+    "analyst_upside_pct": 14.267374706134905
+   },
+   "short_interest": {
+    "pct_of_float": 8.29,
+    "days_to_cover": 7.95
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 47.8,
+    "valuation": 17.2,
+    "technical": 3.7,
+    "catalyst": 7.0,
+    "sentiment": 20.0
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "3 Cash Flow Stocks With Up To 48% Discount To Fair Value",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-cash-flow-stocks-48-081337251.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "ResMed (RMD) Margins Narrative Keeps Undervaluation In Focus",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/resmed-rmd-margins-narrative-keeps-101441320.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "ResMed (RMD) Stock May Be 34% Below Fair Value Following cMAP Commercialization Progress",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/resmed-rmd-stock-may-34-041506602.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 91.7,
+    "sample_size": 12
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 2.91,
+    "estimate_eps": 2.67,
+    "surprise_pct": 8.988764044943828
+   }
+  },
+  {
+   "symbol": "WFC",
+   "name": "Wells Fargo & Company",
+   "close": 76.80999755859375,
+   "lower_band": 76.85822621488175,
+   "pct_below_band": 0.06275015527051692,
+   "market_cap": 230572113920.0,
+   "chg_1d": -3.2254064500438995,
+   "chg_5d": -5.2430300123410545,
+   "chg_1mo": -10.436105824040865,
+   "off_52w_high": -20.313312537646343,
+   "rsi": 30.72200811585097,
+   "rsi_divergence": false,
+   "macd_histogram": -0.3596191768000362,
+   "macd_turning_up": false,
+   "volume_ratio": 1.4036574970651792,
+   "valuation": {
+    "forward_pe": 9.613013,
+    "trailing_pe": 10.772791,
+    "peg_ratio": 1.03,
+    "analyst_target": 96.8,
+    "analyst_upside_pct": 26.0252611336917
+   },
+   "short_interest": {
+    "pct_of_float": null,
+    "days_to_cover": null
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 47.8,
+    "valuation": 19.8,
+    "technical": 6.8,
+    "catalyst": 8.9,
+    "sentiment": 12.4
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Wells Fargo\u2019s Top 5 Retail and Softlines Picks for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-top-5-retail-180847417.html",
+     "publisher": "Investing.com"
+    },
+    {
+     "title": "CAT Stock In Focus: Wells Fargo Flags Monarch Project Financing Risks, Barclays Sees Potential Backlog Impact",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cat-stock-focus-wells-fargo-171734272.html",
+     "publisher": "Stocktwits"
+    },
+    {
+     "title": "Have Savings at Chase, Bank of America or Wells Fargo? Here\u2019s What It\u2019s Costing You to Keep It There",
+     "link": "https://finance.yahoo.com/markets/currencies/articles/savings-chase-bank-america-wells-170906190.html",
+     "publisher": "Investopedia"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 50.0,
+    "sample_size": 6
+   },
+   "earnings_surprise": {
+    "date": "2026-10-13",
+    "actual_eps": 1.87,
+    "estimate_eps": 1.86,
+    "surprise_pct": 0.5376344086021511
+   }
+  },
+  {
+   "symbol": "HIG",
+   "name": "The Hartford Insurance Group, I",
+   "close": 130.1699981689453,
+   "lower_band": 131.74494572839725,
+   "pct_below_band": 1.1954519778685269,
+   "market_cap": 34809200640.0,
+   "chg_1d": -2.3993379811032223,
+   "chg_5d": -2.966825127558481,
+   "chg_1mo": -5.537013580432692,
+   "off_52w_high": -10.646619499325672,
+   "rsi": 35.581348947421176,
+   "rsi_divergence": false,
+   "macd_histogram": -0.7801434006509824,
+   "macd_turning_up": false,
+   "volume_ratio": 1.3208201685714553,
+   "valuation": {
+    "forward_pe": 9.576182,
+    "trailing_pe": 8.712852,
+    "peg_ratio": 0.45,
+    "analyst_target": 145.38095,
+    "analyst_upside_pct": 11.685451367459244
+   },
+   "short_interest": {
+    "pct_of_float": null,
+    "days_to_cover": null
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 47.4,
+    "valuation": 14.2,
+    "technical": 5.1,
+    "catalyst": 7.7,
+    "sentiment": 20.4
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Can Commercial Insurance Growth Offset TRV's Personal Lines Weakness?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/commercial-insurance-growth-offset-trvs-144400992.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Want $3,000 In Passive Income? Invest $37,500 In Each of These 4 Insurance Dividend Stocks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/want-3-000-passive-income-141753576.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Can HIG's 2027 Pricing Actions Offset Rising Workers' Compensation Claims?",
+     "link": "https://finance.yahoo.com/healthcare/articles/higs-2027-pricing-actions-offset-134500296.html",
      "publisher": "Zacks"
     }
    ],
@@ -207,34 +908,174 @@
     "sample_size": 2
    },
    "earnings_surprise": {
-    "date": "2026-11-05",
-    "actual_eps": 2.58,
-    "estimate_eps": 2.32,
-    "surprise_pct": 11.20689655172415
+    "date": "2026-10-26",
+    "actual_eps": 3.5,
+    "estimate_eps": 3.17,
+    "surprise_pct": 10.410094637223978
+   }
+  },
+  {
+   "symbol": "AON",
+   "name": "Aon plc",
+   "close": 321.5,
+   "lower_band": 324.50417398988174,
+   "pct_below_band": 0.9257736049877152,
+   "market_cap": 68208533504.0,
+   "chg_1d": -3.4418523994418915,
+   "chg_5d": -3.9925927411050055,
+   "chg_1mo": -4.412200897743423,
+   "off_52w_high": -15.674345127977551,
+   "rsi": 40.91378997244062,
+   "rsi_divergence": false,
+   "macd_histogram": -2.9163088794135126,
+   "macd_turning_up": false,
+   "volume_ratio": 1.4916200847412588,
+   "valuation": {
+    "forward_pe": 15.898376,
+    "trailing_pe": 17.597153,
+    "peg_ratio": 0.52,
+    "analyst_target": 370.89474,
+    "analyst_upside_pct": 15.363838258164852
+   },
+   "short_interest": {
+    "pct_of_float": 1.87,
+    "days_to_cover": 3.42
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 46.7,
+    "valuation": 18.5,
+    "technical": 3.7,
+    "catalyst": 6.3,
+    "sentiment": 18.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Can Rising Risk Demand and Technology Investments Drive WTW's Growth?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/rising-risk-demand-technology-investments-163700063.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Aon (AON) Justify Its Valuation On Lower 2026 Guidance And The USI Deal?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/aon-aon-justify-valuation-lower-141535296.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Aon (AON) Stock Sees Modest Fair Value Lift As Analysts Draw Fresh Price Target Split",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/aon-aon-stock-sees-modest-071155923.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 8
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 3.36,
+    "estimate_eps": 3.3,
+    "surprise_pct": 1.81818181818182
+   }
+  },
+  {
+   "symbol": "MET",
+   "name": "MetLife, Inc.",
+   "close": 91.55999755859375,
+   "lower_band": 94.72638517974491,
+   "pct_below_band": 3.342667003647279,
+   "market_cap": 57540157440.0,
+   "chg_1d": -7.561842768697558,
+   "chg_5d": -7.961404836229158,
+   "chg_1mo": -10.62085574337589,
+   "off_52w_high": -11.596024110860991,
+   "rsi": 28.81125301156706,
+   "rsi_divergence": false,
+   "macd_histogram": -0.6235562478990377,
+   "macd_turning_up": false,
+   "volume_ratio": 1.7379154752381976,
+   "valuation": {
+    "forward_pe": 8.186058,
+    "trailing_pe": 11.968627,
+    "peg_ratio": 2.69,
+    "analyst_target": 111.70588,
+    "analyst_upside_pct": 22.002930295529886
+   },
+   "short_interest": {
+    "pct_of_float": 2.17,
+    "days_to_cover": 4.03
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 46.6,
+    "valuation": 13.1,
+    "technical": 7.4,
+    "catalyst": 8.3,
+    "sentiment": 17.8
+   },
+   "reasons": [
+    "Sharp one-day drop of -7.6% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "How Many Shares of Aflac, Unum or MetLife Pay $1,000 a Month in Dividends?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-aflac-unum-metlife-005021859.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/metlife-sinks-8-brighthouse-down-212035165.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "Veterinary Bills May Rise in 2027: 4 Pet Insurance Stocks to Watch",
+     "link": "https://finance.yahoo.com/healthcare/articles/veterinary-bills-may-rise-2027-160500487.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 60.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-11-04",
+    "actual_eps": 2.78,
+    "estimate_eps": 2.77,
+    "surprise_pct": 0.36101083032490205
    }
   },
   {
    "symbol": "MTB",
    "name": "M&T Bank Corporation",
-   "close": 200.52999877929688,
-   "lower_band": 200.8800909723113,
-   "pct_below_band": 0.17427918880357765,
-   "market_cap": 28762906624.0,
-   "chg_1d": -1.4546201945857318,
-   "chg_5d": -5.2942318045935295,
-   "chg_1mo": -9.967223712157292,
-   "off_52w_high": -21.0791445277402,
-   "rsi": 29.660344531186837,
+   "close": 195.00999450683594,
+   "lower_band": 197.9314293254103,
+   "pct_below_band": 1.4759832880160568,
+   "market_cap": 27971147776.0,
+   "chg_1d": -2.752707478214389,
+   "chg_5d": -6.411671988972256,
+   "chg_1mo": -11.604191121295159,
+   "off_52w_high": -23.25160481819587,
+   "rsi": 25.08642542630615,
    "rsi_divergence": false,
-   "macd_histogram": -1.130900514591005,
+   "macd_histogram": -1.510800408536145,
    "macd_turning_up": false,
-   "volume_ratio": 1.4193618551032863,
+   "volume_ratio": 1.3843299726761382,
    "valuation": {
-    "forward_pe": 9.505138,
-    "trailing_pe": 10.632555,
-    "peg_ratio": 1.66,
+    "forward_pe": 9.251861,
+    "trailing_pe": 10.18861,
+    "peg_ratio": 1.63,
     "analyst_target": 245.9762,
-    "analyst_upside_pct": 22.663043682916072
+    "analyst_upside_pct": 26.13517610830838
    },
    "short_interest": {
     "pct_of_float": 4.45,
@@ -245,10 +1086,10 @@
     "shares": null
    },
    "hot_score": {
-    "total": 44.1,
-    "valuation": 16.8,
-    "technical": 7.1,
-    "catalyst": 7.3,
+    "total": 46.4,
+    "valuation": 17.8,
+    "technical": 8.6,
+    "catalyst": 7.1,
     "sentiment": 12.9
    },
    "reasons": [
@@ -284,27 +1125,589 @@
    }
   },
   {
+   "symbol": "RJF",
+   "name": "Raymond James Financial, Inc.",
+   "close": 154.00999450683594,
+   "lower_band": 154.62318691970347,
+   "pct_below_band": 0.3965720957400569,
+   "market_cap": 29435650048.0,
+   "chg_1d": -2.857322424078279,
+   "chg_5d": -4.990753418919358,
+   "chg_1mo": -8.387369015717795,
+   "off_52w_high": -14.99613603449339,
+   "rsi": 35.9907460149317,
+   "rsi_divergence": false,
+   "macd_histogram": -0.7852508203602663,
+   "macd_turning_up": false,
+   "volume_ratio": 0.962625147917193,
+   "valuation": {
+    "forward_pe": 9.371066,
+    "trailing_pe": 12.93115,
+    "peg_ratio": 1.08,
+    "analyst_target": 180.85715,
+    "analyst_upside_pct": 17.432086520834478
+   },
+   "short_interest": {
+    "pct_of_float": 3.71,
+    "days_to_cover": 5.34
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 46.0,
+    "valuation": 17.2,
+    "technical": 5.0,
+    "catalyst": 3.5,
+    "sentiment": 20.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Raymond James Lures Teams of Combined $1.7B, Trailing Only LPL In 12-Month Net Additions",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-lures-teams-combined-192809452.html",
+     "publisher": "Wealth Management"
+    },
+    {
+     "title": "Charles Schwab Stock And Other Rate Sensitive Financials To Watch After The Fed",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-stock-other-rate-181233412.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Financial Services Roundup: Market Talk",
+     "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?siteid=yhoof2&yptr=yahoo",
+     "publisher": "The Wall Street Journal"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 3.59,
+    "estimate_eps": 3.27,
+    "surprise_pct": 9.785932721712532
+   }
+  },
+  {
+   "symbol": "ADBE",
+   "name": "Adobe Inc.",
+   "close": 204.02000427246094,
+   "lower_band": 204.07562239511384,
+   "pct_below_band": 0.027253682728071722,
+   "market_cap": 79402639360.0,
+   "chg_1d": -1.9605966897594196,
+   "chg_5d": -6.331203085580639,
+   "chg_1mo": -13.806503209599619,
+   "off_52w_high": -42.936255707481926,
+   "rsi": 30.99317482553859,
+   "rsi_divergence": false,
+   "macd_histogram": -1.6173816754935872,
+   "macd_turning_up": false,
+   "volume_ratio": 3.5813918834499634,
+   "valuation": {
+    "forward_pe": 6.60918,
+    "trailing_pe": 11.166666,
+    "peg_ratio": 1.46,
+    "analyst_target": 236.75063,
+    "analyst_upside_pct": 16.042851211702036
+   },
+   "short_interest": {
+    "pct_of_float": 5.12,
+    "days_to_cover": 4.44
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 45.9,
+    "valuation": 15.6,
+    "technical": 6.7,
+    "catalyst": 15.7,
+    "sentiment": 7.9
+   },
+   "reasons": [
+    "ADBE reported earnings on Dec 09 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
+    "Sharp one-day drop of -5.7% on Dec 09 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling.",
+    "Trading 43% below its 52-week high \u2014 deep drawdown territory, often reflecting a broken growth story or re-rating."
+   ],
+   "news": [
+    {
+     "title": "Nvidia\u2019s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+     "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-10-q-filing-no-092430073.html",
+     "publisher": "Stocktwits"
+    },
+    {
+     "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-roblox-ulta-085045989.html",
+     "publisher": "Stocktwits"
+    },
+    {
+     "title": "Adobe (ADBE) Stock Faces Q4 Results Reckoning On Slower ARR Growth",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-faces-q4-231941343.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bearish",
+    "bullish_pct": 27.3,
+    "sample_size": 11
+   },
+   "earnings_surprise": {
+    "date": "2026-12-09",
+    "actual_eps": 6.38,
+    "estimate_eps": 6.33,
+    "surprise_pct": 0.7898894154818297
+   }
+  },
+  {
+   "symbol": "XEL",
+   "name": "Xcel Energy Inc.",
+   "close": 77.9000015258789,
+   "lower_band": 78.584541535439,
+   "pct_below_band": 0.8710873616936359,
+   "market_cap": 50002018304.0,
+   "chg_1d": -1.7530576032270373,
+   "chg_5d": -5.472639164927118,
+   "chg_1mo": -2.7708451630049757,
+   "off_52w_high": -7.162438176539332,
+   "rsi": 38.60786683843546,
+   "rsi_divergence": false,
+   "macd_histogram": -0.48313385078867044,
+   "macd_turning_up": false,
+   "volume_ratio": 1.068448915246285,
+   "valuation": {
+    "forward_pe": 17.060698,
+    "trailing_pe": 18.158508,
+    "peg_ratio": 2.36,
+    "analyst_target": 90.92105,
+    "analyst_upside_pct": 16.71508115413247
+   },
+   "short_interest": {
+    "pct_of_float": 10.9,
+    "days_to_cover": 6.48
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 45.8,
+    "valuation": 12.8,
+    "technical": 4.1,
+    "catalyst": 8.8,
+    "sentiment": 20.1
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "A $2.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/2-2-billion-fund-bought-161324521.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "Xcel Energy Has Raised Its Dividend for 23 Straight Years. Here\u2019s How DTE Measures Up",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/xcel-energy-raised-dividend-23-174745616.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "How Many Shares of Southern Company, Duke Energy or Xcel Energy Pay $1,000 a Month in Dividends?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-southern-company-duke-145044389.html",
+     "publisher": "TIKR"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 1.52,
+    "estimate_eps": 1.39,
+    "surprise_pct": 9.35251798561152
+   }
+  },
+  {
+   "symbol": "TROW",
+   "name": "T. Rowe Price Group, Inc.",
+   "close": 97.44000244140625,
+   "lower_band": 98.64678127312115,
+   "pct_below_band": 1.223333205747198,
+   "market_cap": 20786479104.0,
+   "chg_1d": -3.933745294059643,
+   "chg_5d": -6.79165717614465,
+   "chg_1mo": -12.137059422250518,
+   "off_52w_high": -19.921102730913177,
+   "rsi": 33.06536877464197,
+   "rsi_divergence": false,
+   "macd_histogram": -0.719893067099134,
+   "macd_turning_up": false,
+   "volume_ratio": 1.0629222611819038,
+   "valuation": {
+    "forward_pe": 9.74213,
+    "trailing_pe": 9.862349,
+    "peg_ratio": 16.72,
+    "analyst_target": 103.78571,
+    "analyst_upside_pct": 6.512425492199281
+   },
+   "short_interest": {
+    "pct_of_float": 16.26,
+    "days_to_cover": 13.67
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 45.6,
+    "valuation": 7.8,
+    "technical": 6.0,
+    "catalyst": 12.1,
+    "sentiment": 19.7
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "T. Rowe Price (TROW) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-trow-registers-221502822.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "T. Rowe Price's Equity Assets Slip Below Where 2026 Began",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-prices-equity-assets-150213547.html",
+     "publisher": "GuruFocus.com"
+    },
+    {
+     "title": "Are these 3 Top-Ranked Mutual Funds In Your Retirement Portfolio?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-top-ranked-mutual-funds-120002598.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 16
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 2.86,
+    "estimate_eps": 2.65,
+    "surprise_pct": 7.924528301886791
+   }
+  },
+  {
+   "symbol": "FITB",
+   "name": "Fifth Third Bancorp",
+   "close": 47.04999923706055,
+   "lower_band": 47.37005559721071,
+   "pct_below_band": 0.6756512233627339,
+   "market_cap": 42516533248.0,
+   "chg_1d": -3.704464491773962,
+   "chg_5d": -5.465142044777361,
+   "chg_1mo": -13.175861912883125,
+   "off_52w_high": -20.751221014773748,
+   "rsi": 27.339226957909688,
+   "rsi_divergence": false,
+   "macd_histogram": -0.3637450749111957,
+   "macd_turning_up": false,
+   "volume_ratio": 1.209056995449398,
+   "valuation": {
+    "forward_pe": 9.505051,
+    "trailing_pe": 15.78859,
+    "peg_ratio": 9.38,
+    "analyst_target": 61.34524,
+    "analyst_upside_pct": 30.3830839420701
+   },
+   "short_interest": {
+    "pct_of_float": 0.01,
+    "days_to_cover": 0.01
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 45.4,
+    "valuation": 14.3,
+    "technical": 7.9,
+    "catalyst": 3.0,
+    "sentiment": 20.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "KeyCorp Stock And Other US Regional Banks Facing A Higher For Longer Rate Test",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/keycorp-stock-other-us-regional-111258892.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Why John Morgan spends $700M a year on advertising his law firm",
+     "link": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html",
+     "publisher": "Yahoo Finance Video"
+    },
+    {
+     "title": "How Many Shares of Fifth Third Bancorp, PNC or Prosperity Bancshares Pay $1,000 a Month in Dividends?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-fifth-third-bancorp-194537679.html",
+     "publisher": "TIKR"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 60.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-10-19",
+    "actual_eps": 0.9,
+    "estimate_eps": 0.82,
+    "surprise_pct": 9.756097560975618
+   }
+  },
+  {
+   "symbol": "AMP",
+   "name": "Ameriprise Financial, Inc.",
+   "close": 475.0299987792969,
+   "lower_band": 478.5244665598178,
+   "pct_below_band": 0.7302589574245154,
+   "market_cap": 41238528000.0,
+   "chg_1d": -3.0748841331448062,
+   "chg_5d": -4.813142891737043,
+   "chg_1mo": -8.641053406933308,
+   "off_52w_high": -16.76070567114234,
+   "rsi": 34.40590184975733,
+   "rsi_divergence": false,
+   "macd_histogram": -2.1688992723279195,
+   "macd_turning_up": false,
+   "volume_ratio": 1.1047998872036577,
+   "valuation": {
+    "forward_pe": 9.213838,
+    "trailing_pe": 10.6988735,
+    "peg_ratio": 0.58,
+    "analyst_target": 542.7273,
+    "analyst_upside_pct": 14.25116337803245
+   },
+   "short_interest": {
+    "pct_of_float": 4.51,
+    "days_to_cover": 5.16
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 45.3,
+    "valuation": 18.0,
+    "technical": 5.5,
+    "catalyst": 5.1,
+    "sentiment": 16.7
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "How Is Ameriprise Financial's Stock Performance Compared to Other Financial Service Stocks?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ameriprise-financials-stock-performance-compared-142350831.html",
+     "publisher": "Barchart"
+    },
+    {
+     "title": "3 Dividend Stocks For Reliable Passive Income In 2026",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-reliable-passive-171447006.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Review & Preview: Goodbye, November",
+     "link": "https://www.barrons.com/articles/stocks-today-indexes-rise-end-november-fe3a4117?siteid=yhoof2&yptr=yahoo",
+     "publisher": "Barrons.com"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 75.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 11.26,
+    "estimate_eps": 11.77,
+    "surprise_pct": -4.3330501274426485
+   }
+  },
+  {
+   "symbol": "KKR",
+   "name": "KKR & Co. Inc.",
+   "close": 87.9800033569336,
+   "lower_band": 88.98837534501124,
+   "pct_below_band": 1.13315023919489,
+   "market_cap": 80773955584.0,
+   "chg_1d": -5.285817703710749,
+   "chg_5d": -9.073996057725719,
+   "chg_1mo": -12.761522371752976,
+   "off_52w_high": -38.37640910268982,
+   "rsi": 35.50405082973721,
+   "rsi_divergence": false,
+   "macd_histogram": -0.5882820097496857,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2277479743338056,
+   "valuation": {
+    "forward_pe": 12.25367,
+    "trailing_pe": 25.800587,
+    "peg_ratio": 3.98,
+    "analyst_target": 121.76545,
+    "analyst_upside_pct": 38.40127910202429
+   },
+   "short_interest": {
+    "pct_of_float": 1.89,
+    "days_to_cover": 2.7
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 44.7,
+    "valuation": 14.3,
+    "technical": 5.2,
+    "catalyst": 4.3,
+    "sentiment": 20.9
+   },
+   "reasons": [
+    "Sharp one-day drop of -5.3% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "Market Chatter: TPG Said to Target IPO for Asia OneHealthcare Malaysia Assets",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-tpg-said-target-091453415.html",
+     "publisher": "MT Newswires"
+    },
+    {
+     "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html",
+     "publisher": "MT Newswires"
+    },
+    {
+     "title": "YouTube\u2019s audiobook launch heats up the race for multibillion-dollar market",
+     "link": "https://finance.yahoo.com/media-advertising/articles/youtube-audiobook-launch-heats-race-165912377.html",
+     "publisher": "Investing.com"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 2
+   },
+   "earnings_surprise": {
+    "date": "2026-11-09",
+    "actual_eps": 1.78,
+    "estimate_eps": 1.58,
+    "surprise_pct": 12.65822784810126
+   }
+  },
+  {
+   "symbol": "HBAN",
+   "name": "Huntington Bancshares Incorpora",
+   "close": 13.539999961853027,
+   "lower_band": 13.54729026074684,
+   "pct_below_band": 0.05381370557133292,
+   "market_cap": 27288342528.0,
+   "chg_1d": -3.4236838818706428,
+   "chg_5d": -5.578801828607305,
+   "chg_1mo": -14.520203084462068,
+   "off_52w_high": -29.735341773705514,
+   "rsi": 24.49389296011951,
+   "rsi_divergence": false,
+   "macd_histogram": -0.09932511863423121,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2864360019130403,
+   "valuation": {
+    "forward_pe": 7.7467933,
+    "trailing_pe": 11.09836,
+    "peg_ratio": 1.84,
+    "analyst_target": 18.52632,
+    "analyst_upside_pct": 36.82658827322896
+   },
+   "short_interest": {
+    "pct_of_float": 2.76,
+    "days_to_cover": 3.0
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 44.6,
+    "valuation": 18.2,
+    "technical": 8.8,
+    "catalyst": 5.3,
+    "sentiment": 12.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Market Chatter: Huntington Bancshares Investigating Cybersecurity Breach",
+     "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-huntington-bancshares-investigating-091021016.html",
+     "publisher": "MT Newswires"
+    },
+    {
+     "title": "Huntington shares fall overnight after report of alleged \u2019Tier-1\u2019 cyber breach",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/huntington-shares-fall-overnight-report-040254721.html",
+     "publisher": "Investing.com"
+    },
+    {
+     "title": "KeyCorp Stock And Other US Regional Banks Facing A Higher For Longer Rate Test",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/keycorp-stock-other-us-regional-111258892.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 45.5,
+    "sample_size": 11
+   },
+   "earnings_surprise": {
+    "date": "2026-10-22",
+    "actual_eps": 0.38,
+    "estimate_eps": 0.38,
+    "surprise_pct": 0.0
+   }
+  },
+  {
    "symbol": "OTIS",
    "name": "Otis Worldwide Corporation",
-   "close": 73.76000213623047,
-   "lower_band": 74.31617767445395,
-   "pct_below_band": 0.7483909367080773,
-   "market_cap": 28081209344.0,
-   "chg_1d": 0.29915857759619247,
-   "chg_5d": -6.4908662467855756,
-   "chg_1mo": -6.3602827476785695,
-   "off_52w_high": -21.21341596636156,
-   "rsi": 39.13860810312222,
+   "close": 71.72000122070312,
+   "lower_band": 73.15411856941611,
+   "pct_below_band": 1.9604054792241816,
+   "market_cap": 27304558592.0,
+   "chg_1d": -2.7657278422519305,
+   "chg_5d": -8.543735150067144,
+   "chg_1mo": -8.2042701370176,
+   "off_52w_high": -23.392438456939114,
+   "rsi": 33.84811276336484,
    "rsi_divergence": false,
-   "macd_histogram": -0.7090438168458166,
+   "macd_histogram": -0.9162562939230896,
    "macd_turning_up": false,
-   "volume_ratio": 1.298753641459518,
+   "volume_ratio": 1.2432368986768843,
    "valuation": {
-    "forward_pe": 16.547728,
-    "trailing_pe": 19.410526,
-    "peg_ratio": 2.63,
+    "forward_pe": 16.090061,
+    "trailing_pe": 17.796526,
+    "peg_ratio": 2.58,
     "analyst_target": 88.30769,
-    "analyst_upside_pct": 19.723003582484687
+    "analyst_upside_pct": 23.128400023658347
    },
    "short_interest": {
     "pct_of_float": 4.57,
@@ -315,16 +1718,21 @@
     "shares": null
    },
    "hot_score": {
-    "total": 41.9,
-    "valuation": 12.7,
-    "technical": 4.0,
-    "catalyst": 6.5,
+    "total": 44.4,
+    "valuation": 13.8,
+    "technical": 5.7,
+    "catalyst": 6.1,
     "sentiment": 18.7
    },
    "reasons": [
     "Sharp one-day drop of -5.4% on Dec 08 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
    ],
    "news": [
+    {
+     "title": "Is Otis Stock Underperforming the Dow?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/otis-stock-underperforming-dow-071625324.html",
+     "publisher": "Barchart"
+    },
     {
      "title": "Why Is Otis Stock Falling?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/why-otis-stock-falling-141028449.html",
@@ -333,11 +1741,6 @@
     {
      "title": "Should Xylem Stock Holders Look At Otis Instead?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/xylem-stock-holders-look-otis-115546878.html",
-     "publisher": "Trefis"
-    },
-    {
-     "title": "Is Xylem Still The Best Way To Own Aging Infrastructure?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/xylem-still-best-way-own-114306618.html",
      "publisher": "Trefis"
     }
    ],
@@ -354,27 +1757,1007 @@
    }
   },
   {
+   "symbol": "ACGL",
+   "name": "Arch Capital Group Ltd.",
+   "close": 102.33000183105469,
+   "lower_band": 102.52069893600662,
+   "pct_below_band": 0.18600839335963765,
+   "market_cap": 33311008768.0,
+   "chg_1d": -1.2639883889507209,
+   "chg_5d": -1.945188546784582,
+   "chg_1mo": -6.239689936483228,
+   "off_52w_high": -7.71935937028495,
+   "rsi": 36.815437087161214,
+   "rsi_divergence": false,
+   "macd_histogram": -0.9518947808730976,
+   "macd_turning_up": false,
+   "volume_ratio": 1.0064777763821349,
+   "valuation": {
+    "forward_pe": 10.253948,
+    "trailing_pe": 8.36713,
+    "peg_ratio": 0.43,
+    "analyst_target": 114.26316,
+    "analyst_upside_pct": 11.661446257615404
+   },
+   "short_interest": {
+    "pct_of_float": 3.15,
+    "days_to_cover": 4.7
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 44.2,
+    "valuation": 14.2,
+    "technical": 4.7,
+    "catalyst": 3.5,
+    "sentiment": 21.8
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Is Arch Capital Stock Outperforming the Nasdaq?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/arch-capital-stock-outperforming-nasdaq-163550015.html",
+     "publisher": "Barchart"
+    },
+    {
+     "title": "Arch Capital (ACGL) Upgraded to Buy: Here's What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/arch-capital-acgl-upgraded-buy-160006169.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ACGL vs. TKOMY: Which Stock Is the Better Value Option?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/acgl-vs-tkomy-stock-better-154002512.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 2
+   },
+   "earnings_surprise": {
+    "date": "2026-10-27",
+    "actual_eps": 2.67,
+    "estimate_eps": 2.3,
+    "surprise_pct": 16.086956521739136
+   }
+  },
+  {
+   "symbol": "CFG",
+   "name": "Citizens Financial Group, Inc.",
+   "close": 55.72999954223633,
+   "lower_band": 56.19578258407496,
+   "pct_below_band": 0.8288576480659775,
+   "market_cap": 23361738752.0,
+   "chg_1d": -3.7312141478418215,
+   "chg_5d": -7.101186892881151,
+   "chg_1mo": -14.0234498540328,
+   "off_52w_high": -25.42486680208935,
+   "rsi": 26.41663915304676,
+   "rsi_divergence": false,
+   "macd_histogram": -0.44645602731127676,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2484169114278785,
+   "valuation": {
+    "forward_pe": 8.576129,
+    "trailing_pe": 11.373469,
+    "peg_ratio": 24.24,
+    "analyst_target": 77.13889,
+    "analyst_upside_pct": 38.4153788509157
+   },
+   "short_interest": {
+    "pct_of_float": 0.01,
+    "days_to_cover": 0.01
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 43.9,
+    "valuation": 14.3,
+    "technical": 8.2,
+    "catalyst": 3.3,
+    "sentiment": 18.1
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "3 Bank Stocks Tied To Higher Rates That Could Test Deposit Cost Pressure",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-tied-higher-151225350.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Importance of Local Banking Highlighted by Citizens Bank Executive",
+     "link": "https://finance.yahoo.com/video/importance-local-banking-highlighted-citizens-213420741.html",
+     "publisher": "NYSE"
+    },
+    {
+     "title": "3 US Bank Stocks That Could Hold Up Better With The Dollar Near 5%",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-could-221323594.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 80.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-10-16",
+    "actual_eps": 1.41,
+    "estimate_eps": 1.39,
+    "surprise_pct": 1.4388489208633108
+   }
+  },
+  {
+   "symbol": "FE",
+   "name": "FirstEnergy Corp.",
+   "close": 45.56999969482422,
+   "lower_band": 46.095778953638124,
+   "pct_below_band": 1.1406234383037974,
+   "market_cap": 26668828672.0,
+   "chg_1d": -1.8311040664575895,
+   "chg_5d": -3.4329285421251687,
+   "chg_1mo": -1.95783101629593,
+   "off_52w_high": -12.213446679299045,
+   "rsi": 35.98780917328811,
+   "rsi_divergence": false,
+   "macd_histogram": -0.20245778205361073,
+   "macd_turning_up": false,
+   "volume_ratio": 1.4061279169978103,
+   "valuation": {
+    "forward_pe": 15.43694,
+    "trailing_pe": 22.121359,
+    "peg_ratio": 11.07,
+    "analyst_target": 51.53571,
+    "analyst_upside_pct": 13.091310829772418
+   },
+   "short_interest": {
+    "pct_of_float": 7.6,
+    "days_to_cover": 6.98
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 43.8,
+    "valuation": 9.6,
+    "technical": 5.0,
+    "catalyst": 9.2,
+    "sentiment": 20.0
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "FirstEnergy exec, member of public discuss company's rate hike request",
+     "link": "https://finance.yahoo.com/video/firstenergy-exec-member-public-discuss-105001413.html",
+     "publisher": "Akron Beacon Journal"
+    },
+    {
+     "title": "3 US Grid Stocks Investors Are Watching As Permit Reform Gains Speed",
+     "link": "https://finance.yahoo.com/energy/articles/3-us-grid-stocks-investors-200908351.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Can PPL Protect Profitability Amid Increasing Operating Expenses?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-protect-profitability-amid-increasing-174600243.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-27",
+    "actual_eps": 0.98,
+    "estimate_eps": 0.9,
+    "surprise_pct": 8.888888888888884
+   }
+  },
+  {
+   "symbol": "NEE",
+   "name": "NextEra Energy, Inc.",
+   "close": 82.43000030517578,
+   "lower_band": 82.56929233887875,
+   "pct_below_band": 0.16869713879984993,
+   "market_cap": 172880936960.0,
+   "chg_1d": -2.9207434341924077,
+   "chg_5d": -5.729645467001998,
+   "chg_1mo": -4.451137692491436,
+   "off_52w_high": -15.784631571087093,
+   "rsi": 38.933077959371,
+   "rsi_divergence": false,
+   "macd_histogram": -0.37621204277909714,
+   "macd_turning_up": false,
+   "volume_ratio": 1.1839166505664813,
+   "valuation": {
+    "forward_pe": 18.864342,
+    "trailing_pe": 14.852252,
+    "peg_ratio": 0.43,
+    "analyst_target": 94.57368,
+    "analyst_upside_pct": 14.732111670344983
+   },
+   "short_interest": {
+    "pct_of_float": null,
+    "days_to_cover": null
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 43.6,
+    "valuation": 15.1,
+    "technical": 4.0,
+    "catalyst": 5.6,
+    "sentiment": 18.8
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Dominion or Spire: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dominion-spire-only-pick-one-213653151.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "NextEra Energy (NEE) Expects Dominion Energy Transaction to Accelerate Its Long-Term Growth Trajectory",
+     "link": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-expects-dominion-160702692.html",
+     "publisher": "Insider Monkey"
+    },
+    {
+     "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
+     "link": "https://finance.yahoo.com/energy/articles/nuclear-developers-vying-build-york-144249175.html",
+     "publisher": "Utility Dive"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 6
+   },
+   "earnings_surprise": {
+    "date": "2026-10-21",
+    "actual_eps": 1.24,
+    "estimate_eps": 1.19,
+    "surprise_pct": 4.201680672268911
+   }
+  },
+  {
+   "symbol": "TEL",
+   "name": "TE Connectivity plc",
+   "close": 198.97000122070312,
+   "lower_band": 201.82354641086374,
+   "pct_below_band": 1.4138812050956093,
+   "market_cap": 57043726336.0,
+   "chg_1d": -5.261405021886645,
+   "chg_5d": -8.05877831259414,
+   "chg_1mo": -8.628762748036788,
+   "off_52w_high": -19.660018461372395,
+   "rsi": 38.10235812169324,
+   "rsi_divergence": false,
+   "macd_histogram": -1.0971658127584338,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9937865098993462,
+   "valuation": {
+    "forward_pe": 13.137018,
+    "trailing_pe": 17.973804,
+    "peg_ratio": 1.85,
+    "analyst_target": 258.3684,
+    "analyst_upside_pct": 29.852941858009284
+   },
+   "short_interest": {
+    "pct_of_float": 2.23,
+    "days_to_cover": 2.71
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 43.6,
+    "valuation": 18.1,
+    "technical": 4.3,
+    "catalyst": 2.8,
+    "sentiment": 18.3
+   },
+   "reasons": [
+    "Sharp one-day drop of -5.3% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "TE Connectivity (TEL) Stock May Be A Bargain As Cash Flow Builds",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/te-connectivity-tel-stock-may-210925508.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "TE Connectivity (TEL) Could Be 18% Undervalued On Its Current Growth Narrative",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/te-connectivity-tel-could-18-171138931.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "TE Connectivity Stock: Is TICKER Underperforming the Technology Sector?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/te-connectivity-stock-ticker-underperforming-133125560.html",
+     "publisher": "Barchart"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 8
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 3.14,
+    "estimate_eps": 3.07,
+    "surprise_pct": 2.2801302931596186
+   }
+  },
+  {
+   "symbol": "NI",
+   "name": "NiSource Inc",
+   "close": 43.880001068115234,
+   "lower_band": 43.93908014532814,
+   "pct_below_band": 0.13445679112421852,
+   "market_cap": 21047861248.0,
+   "chg_1d": -1.6364033450986692,
+   "chg_5d": -2.07543020904728,
+   "chg_1mo": -3.1132696376888425,
+   "off_52w_high": -10.594948184474651,
+   "rsi": 41.98590686400485,
+   "rsi_divergence": false,
+   "macd_histogram": -0.19945243154695946,
+   "macd_turning_up": false,
+   "volume_ratio": 1.0130140727052364,
+   "valuation": {
+    "forward_pe": 19.426588,
+    "trailing_pe": 22.502563,
+    "peg_ratio": 1.86,
+    "analyst_target": 48.40625,
+    "analyst_upside_pct": 10.31506112513223
+   },
+   "short_interest": {
+    "pct_of_float": 4.95,
+    "days_to_cover": 3.37
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 43.1,
+    "valuation": 12.7,
+    "technical": 3.7,
+    "catalyst": 4.7,
+    "sentiment": 22.1
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Want $4,400 In Passive Income? Invest $50,000 In Each of These 3 Midwest Utility Stocks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/want-4-400-passive-income-202133607.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "4 High-Yield Utility Stocks With Dividends Safe Enough for Retirees",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/4-high-yield-utility-stocks-144718158.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Eversource (ES) Down 0.1% Since Last Earnings Report: Can It Rebound?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/eversource-es-down-0-1-153015000.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 6
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 0.27,
+    "estimate_eps": 0.23,
+    "surprise_pct": 17.39130434782609
+   }
+  },
+  {
+   "symbol": "EBAY",
+   "name": "eBay Inc.",
+   "close": 101.41999816894531,
+   "lower_band": 101.83732191165467,
+   "pct_below_band": 0.409794498593935,
+   "market_cap": 44523380736.0,
+   "chg_1d": -4.841437017695638,
+   "chg_5d": -5.559178000403808,
+   "chg_1mo": -17.89183862915984,
+   "off_52w_high": -18.961248955339904,
+   "rsi": 28.026647701260785,
+   "rsi_divergence": false,
+   "macd_histogram": -1.1355647558459125,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2063447557210458,
+   "valuation": {
+    "forward_pe": 14.723217,
+    "trailing_pe": 23.586044,
+    "peg_ratio": 2.31,
+    "analyst_target": 127.25926,
+    "analyst_upside_pct": 25.477482052417
+   },
+   "short_interest": {
+    "pct_of_float": 3.25,
+    "days_to_cover": 3.16
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 41.9,
+    "valuation": 15.4,
+    "technical": 7.7,
+    "catalyst": 5.0,
+    "sentiment": 13.8
+   },
+   "reasons": [
+    "Down -17.9% over the past month \u2014 an extended downtrend; the band break continues an existing move rather than starting one."
+   ],
+   "news": [
+    {
+     "title": "Stock Futures Fall As AI Spending Concerns Rattle Markets \u2014 PANW, ORCL, GME, RBLX In Focus",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-fall-ai-spending-105638806.html",
+     "publisher": "Stocktwits"
+    },
+    {
+     "title": "GME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/gme-stock-plunges-overnight-gamestop-014046064.html",
+     "publisher": "Stocktwits"
+    },
+    {
+     "title": "GameStop Stock (GME) Looks Like an Even Better Buy After Q3 Collectibles Milestone",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-gme-looks-even-224109809.html",
+     "publisher": "TipRanks"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 57.1,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 1.51,
+    "estimate_eps": 1.42,
+    "surprise_pct": 6.33802816901409
+   }
+  },
+  {
+   "symbol": "EXC",
+   "name": "Exelon Corporation",
+   "close": 44.439998626708984,
+   "lower_band": 44.88123405572599,
+   "pct_below_band": 0.9831178627333499,
+   "market_cap": 45990809600.0,
+   "chg_1d": -1.594333975057316,
+   "chg_5d": -3.9342839620835846,
+   "chg_1mo": -2.394026316301001,
+   "off_52w_high": -11.63253565782325,
+   "rsi": 38.70933215113848,
+   "rsi_divergence": false,
+   "macd_histogram": -0.25511599049487876,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2123376893472977,
+   "valuation": {
+    "forward_pe": 14.696933,
+    "trailing_pe": 17.359375,
+    "peg_ratio": 2.1,
+    "analyst_target": 48.23529,
+    "analyst_upside_pct": 8.540259879778667
+   },
+   "short_interest": {
+    "pct_of_float": 4.31,
+    "days_to_cover": 4.41
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 41.5,
+    "valuation": 11.4,
+    "technical": 4.1,
+    "catalyst": 5.7,
+    "sentiment": 20.3
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Exelon Pairs A Fast-Growing Dividend With Stable Fundamentals",
+     "link": "https://www.investors.com/research/the-income-investor/exelon-exc-stock-dividend-fundamentals-utility/?src=A00220&yptr=yahoo",
+     "publisher": "Investor's Business Daily"
+    },
+    {
+     "title": "Exelon: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-3-key-takeaways-long-034847368.html",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "3 US Grid Stocks Investors Are Watching As Permit Reform Gains Speed",
+     "link": "https://finance.yahoo.com/energy/articles/3-us-grid-stocks-investors-200908351.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 8
+   },
+   "earnings_surprise": {
+    "date": "2026-10-30",
+    "actual_eps": 0.87,
+    "estimate_eps": 0.79,
+    "surprise_pct": 10.126582278481006
+   }
+  },
+  {
+   "symbol": "BLK",
+   "name": "BlackRock, Inc.",
+   "close": 1091.06005859375,
+   "lower_band": 1092.2955923199904,
+   "pct_below_band": 0.11311349555262755,
+   "market_cap": 168485224448.0,
+   "chg_1d": -4.251823218458628,
+   "chg_5d": -5.80993193902386,
+   "chg_1mo": -10.726176263275145,
+   "off_52w_high": -11.029021498453307,
+   "rsi": 35.84776749011638,
+   "rsi_divergence": false,
+   "macd_histogram": -7.386095131497396,
+   "macd_turning_up": false,
+   "volume_ratio": 1.0224622168258939,
+   "valuation": {
+    "forward_pe": 16.846148,
+    "trailing_pe": 24.841988,
+    "peg_ratio": 8.15,
+    "analyst_target": 1373.3889,
+    "analyst_upside_pct": 25.876562814529123
+   },
+   "short_interest": {
+    "pct_of_float": 1.53,
+    "days_to_cover": 3.41
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 41.4,
+    "valuation": 13.2,
+    "technical": 5.1,
+    "catalyst": 2.6,
+    "sentiment": 20.6
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "BlackRock (BLK) Shelved Bid For Asia Pacific Data Centers",
+     "link": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-shelved-bid-asia-071354597.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Affiliated Managers, BlackRock and Invesco",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-affiliated-062000711.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Fintech Plaid eyes IPO in early 2027 at $15 bln valuation, WSJ reports",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-plaid-eyes-ipo-early-033545266.html",
+     "publisher": "Investing.com"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 87.5,
+    "sample_size": 8
+   },
+   "earnings_surprise": {
+    "date": "2026-10-14",
+    "actual_eps": 15.93,
+    "estimate_eps": 14.3,
+    "surprise_pct": 11.398601398601391
+   }
+  },
+  {
+   "symbol": "PRU",
+   "name": "Prudential Financial, Inc.",
+   "close": 109.08000183105469,
+   "lower_band": 113.70649538654686,
+   "pct_below_band": 4.068803228667231,
+   "market_cap": 37414440960.0,
+   "chg_1d": -7.284317538184748,
+   "chg_5d": -8.62025691443823,
+   "chg_1mo": -11.532847419909608,
+   "off_52w_high": -13.85927173893986,
+   "rsi": 26.98870063087834,
+   "rsi_divergence": false,
+   "macd_histogram": -1.0793324360596273,
+   "macd_turning_up": false,
+   "volume_ratio": 1.6542139680219738,
+   "valuation": {
+    "forward_pe": 7.8896375,
+    "trailing_pe": 9.97075,
+    "peg_ratio": 1.34,
+    "analyst_target": 115.875,
+    "analyst_upside_pct": 6.229371154090679
+   },
+   "short_interest": {
+    "pct_of_float": 4.36,
+    "days_to_cover": 6.93
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 41.4,
+    "valuation": 13.3,
+    "technical": 8.0,
+    "catalyst": 9.0,
+    "sentiment": 11.1
+   },
+   "reasons": [
+    "Sharp one-day drop of -7.3% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Dividend Giants You Never Sell",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/20-years-wall-street-taught-162313779.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Prudential Now Yields Nearly 5%. These 3 Insurance Stocks Offer Growing Income",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/prudential-now-yields-nearly-5-134719935.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Can Changing Retirement Trends Strengthen VOYA's Growth Prospects?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/changing-retirement-trends-strengthen-voyas-145300016.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bearish",
+    "bullish_pct": 0.0,
+    "sample_size": 2
+   },
+   "earnings_surprise": {
+    "date": "2026-11-03",
+    "actual_eps": 3.77,
+    "estimate_eps": 3.32,
+    "surprise_pct": 13.554216867469885
+   }
+  },
+  {
+   "symbol": "AIG",
+   "name": "American International Group, I",
+   "close": 75.69000244140625,
+   "lower_band": 77.2188598027538,
+   "pct_below_band": 1.9799014971897129,
+   "market_cap": 39240638464.0,
+   "chg_1d": -3.9345074731559904,
+   "chg_5d": -4.86424740566056,
+   "chg_1mo": -8.053932553445842,
+   "off_52w_high": -12.58805215090959,
+   "rsi": 33.53292961678035,
+   "rsi_divergence": false,
+   "macd_histogram": -0.5823683161526293,
+   "macd_turning_up": false,
+   "volume_ratio": 1.1503193635861253,
+   "valuation": {
+    "forward_pe": 8.64992,
+    "trailing_pe": 12.938462,
+    "peg_ratio": 4.64,
+    "analyst_target": 89.1,
+    "analyst_upside_pct": 17.716999770180752
+   },
+   "short_interest": {
+    "pct_of_float": 2.68,
+    "days_to_cover": 3.3
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 41.1,
+    "valuation": 10.9,
+    "technical": 5.8,
+    "catalyst": 4.3,
+    "sentiment": 20.1
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "10 Stocks Billionaires Are Dumping",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-billionaires-dumping-191427897.html",
+     "publisher": "Insider Monkey"
+    },
+    {
+     "title": "The Dates That Matter Most For American Airlines Stock",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dates-matter-most-american-airlines-140816915.html",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Is American International Stock Underperforming the S&P 500?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/american-international-stock-underperforming-p-180105552.html",
+     "publisher": "Barchart"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 66.7,
+    "sample_size": 3
+   },
+   "earnings_surprise": {
+    "date": "2026-11-03",
+    "actual_eps": 2.06,
+    "estimate_eps": 1.88,
+    "surprise_pct": 9.574468085106393
+   }
+  },
+  {
+   "symbol": "GEHC",
+   "name": "GE HealthCare Technologies Inc.",
+   "close": 77.83999633789062,
+   "lower_band": 79.43241483491329,
+   "pct_below_band": 2.0047464254136464,
+   "market_cap": 35194404864.0,
+   "chg_1d": -3.340373130736729,
+   "chg_5d": -5.899425544968606,
+   "chg_1mo": -6.945612769882414,
+   "off_52w_high": -11.705996932318897,
+   "rsi": 40.83879144743154,
+   "rsi_divergence": false,
+   "macd_histogram": -0.8874904153758112,
+   "macd_turning_up": false,
+   "volume_ratio": 1.3146393610132636,
+   "valuation": {
+    "forward_pe": 14.15301,
+    "trailing_pe": 16.45666,
+    "peg_ratio": 29.21,
+    "analyst_target": 89.25857,
+    "analyst_upside_pct": 14.669288539715787
+   },
+   "short_interest": {
+    "pct_of_float": 4.57,
+    "days_to_cover": 4.8
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 41.0,
+    "valuation": 10.1,
+    "technical": 3.7,
+    "catalyst": 6.6,
+    "sentiment": 20.7
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Should Investors Add STERIS Stock to Their Portfolios Now?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-add-steris-stock-portfolios-163400791.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is ICON Stock Worth Keeping in Your Portfolio for Now?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/icon-stock-worth-keeping-portfolio-163400555.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html",
+     "publisher": "The Fly"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 66.7,
+    "sample_size": 3
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 1.34,
+    "estimate_eps": 1.2,
+    "surprise_pct": 11.666666666666679
+   }
+  },
+  {
+   "symbol": "AEP",
+   "name": "American Electric Power Company",
+   "close": 124.06999969482422,
+   "lower_band": 124.13994786883785,
+   "pct_below_band": 0.05634622473624445,
+   "market_cap": 67559383040.0,
+   "chg_1d": -2.819768564073466,
+   "chg_5d": -4.781276447444826,
+   "chg_1mo": -2.948996207025867,
+   "off_52w_high": -10.541497216252981,
+   "rsi": 39.6500908449755,
+   "rsi_divergence": false,
+   "macd_histogram": -0.35269772095400875,
+   "macd_turning_up": false,
+   "volume_ratio": 1.340786654928837,
+   "valuation": {
+    "forward_pe": 17.971,
+    "trailing_pe": 20.272877,
+    "peg_ratio": 4.07,
+    "analyst_target": 141.72726,
+    "analyst_upside_pct": 14.231692067870938
+   },
+   "short_interest": {
+    "pct_of_float": 4.7,
+    "days_to_cover": 6.58
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 40.7,
+    "valuation": 10.0,
+    "technical": 3.8,
+    "catalyst": 6.9,
+    "sentiment": 20.1
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "A $2.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/2-2-billion-fund-bought-161324521.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "3 Utility Stocks Tied To Grid Upgrades After Hawaii\u2019s $3 Billion Power Loan",
+     "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-tied-grid-042611947.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Can Hartlepool's Nuclear Milestone Unlock a New Market for X-Energy?",
+     "link": "https://finance.yahoo.com/energy/articles/hartlepools-nuclear-milestone-unlock-market-125200258.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 2.23,
+    "estimate_eps": 2.04,
+    "surprise_pct": 9.313725490196076
+   }
+  },
+  {
+   "symbol": "STE",
+   "name": "STERIS plc (Ireland)",
+   "close": 249.14999389648438,
+   "lower_band": 251.27536895458695,
+   "pct_below_band": 0.8458350163587647,
+   "market_cap": 24194213888.0,
+   "chg_1d": -3.0695667546473016,
+   "chg_5d": -2.671983846987469,
+   "chg_1mo": -3.0997205087339275,
+   "off_52w_high": -7.258514961110962,
+   "rsi": 46.07153013673415,
+   "rsi_divergence": false,
+   "macd_histogram": -1.9430176056669533,
+   "macd_turning_up": false,
+   "volume_ratio": 0.8170296542389566,
+   "valuation": {
+    "forward_pe": 20.003983,
+    "trailing_pe": 29.696064,
+    "peg_ratio": 1.28,
+    "analyst_target": 281.14285,
+    "analyst_upside_pct": 12.84080147993416
+   },
+   "short_interest": {
+    "pct_of_float": 2.14,
+    "days_to_cover": 2.27
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 40.6,
+    "valuation": 15.3,
+    "technical": 3.7,
+    "catalyst": 1.5,
+    "sentiment": 20.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Should Investors Add STERIS Stock to Their Portfolios Now?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-add-steris-stock-portfolios-163400791.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Steris Still The Best Way To Own Medical Procedures?",
+     "link": "https://finance.yahoo.com/healthcare/articles/steris-still-best-way-own-140159049.html",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Should Earnings Guidance Raise Require Action From STERIS (STE) Investors?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-guidance-raise-require-action-111031366.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 15
+   },
+   "earnings_surprise": {
+    "date": "2026-11-04",
+    "actual_eps": 2.94,
+    "estimate_eps": 2.68,
+    "surprise_pct": 9.701492537313424
+   }
+  },
+  {
    "symbol": "AEE",
    "name": "Ameren Corporation",
-   "close": 110.55000305175781,
-   "lower_band": 110.90816858445369,
-   "pct_below_band": 0.3229388216100101,
-   "market_cap": 30615441408.0,
-   "chg_1d": -1.1357508911933878,
-   "chg_5d": -3.584511145196967,
-   "chg_1mo": -3.0433202012548954,
-   "off_52w_high": -6.5669342994481905,
-   "rsi": 42.514502402799124,
+   "close": 109.12000274658203,
+   "lower_band": 110.0842570631624,
+   "pct_below_band": 0.8759238989341694,
+   "market_cap": 30219421696.0,
+   "chg_1d": -1.2935325786524676,
+   "chg_5d": -4.4817885267234185,
+   "chg_1mo": -4.011257517903211,
+   "off_52w_high": -7.775521443518585,
+   "rsi": 37.54465964078453,
    "rsi_divergence": false,
-   "macd_histogram": -0.5765968551683873,
+   "macd_histogram": -0.7457319952749792,
    "macd_turning_up": false,
-   "volume_ratio": 1.2652978920319116,
+   "volume_ratio": 1.1173558041697786,
    "valuation": {
-    "forward_pe": 18.978052,
-    "trailing_pe": 19.46303,
+    "forward_pe": 18.732565,
+    "trailing_pe": 18.977392,
     "peg_ratio": 2.31,
     "analyst_target": 119.48333,
-    "analyst_upside_pct": 8.080802081986139
+    "analyst_upside_pct": 9.497183827501843
    },
    "short_interest": {
     "pct_of_float": 5.63,
@@ -385,16 +2768,21 @@
     "shares": null
    },
    "hot_score": {
-    "total": 40.3,
-    "valuation": 10.5,
-    "technical": 3.7,
-    "catalyst": 6.9,
+    "total": 40.4,
+    "valuation": 10.9,
+    "technical": 4.5,
+    "catalyst": 5.9,
     "sentiment": 19.2
    },
    "reasons": [
     "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
+    {
+     "title": "Want $4,400 In Passive Income? Invest $50,000 In Each of These 3 Midwest Utility Stocks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/want-4-400-passive-income-202133607.html",
+     "publisher": "24/7 Wall St."
+    },
     {
      "title": "Ameren CEO Marty Lyons on Missouri\u2019s Power Growth Potential at EEI 2026",
      "link": "https://finance.yahoo.com/video/ameren-ceo-marty-lyons-missouri-161428633.html",
@@ -404,11 +2792,6 @@
      "title": "Ameren Missouri submits proposals for new battery and solar projects",
      "link": "https://finance.yahoo.com/news/ameren-missouri-submits-proposals-battery-114253882.html",
      "publisher": "Power Technology"
-    },
-    {
-     "title": "How Many Shares of Ameren, Xcel Energy or AEP Pay $1,000 a Month in Dividends?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-ameren-xcel-energy-212528277.html",
-     "publisher": "TIKR"
     }
    ],
    "sentiment": {
@@ -424,61 +2807,902 @@
    }
   },
   {
-   "symbol": "GEHC",
-   "name": "GE HealthCare Technologies Inc.",
-   "close": 80.52999877929688,
-   "lower_band": 80.53761436222162,
-   "pct_below_band": 0.00945593308797451,
-   "market_cap": 36410658816.0,
-   "chg_1d": -2.671016608087662,
-   "chg_5d": -3.3485368767958046,
-   "chg_1mo": -4.165179163208943,
-   "off_52w_high": -8.654723872353731,
-   "rsi": 48.084842689768095,
+   "symbol": "DOV",
+   "name": "Dover Corporation",
+   "close": 195.6300048828125,
+   "lower_band": 195.90146029208702,
+   "pct_below_band": 0.13856732301524757,
+   "market_cap": 26020294656.0,
+   "chg_1d": -5.774968941506553,
+   "chg_5d": -7.612748579545459,
+   "chg_1mo": -7.721695809994101,
+   "off_52w_high": -16.150183476950343,
+   "rsi": 38.17561149499628,
    "rsi_divergence": false,
-   "macd_histogram": -0.6141244527258136,
+   "macd_histogram": -0.9462882884123733,
    "macd_turning_up": false,
-   "volume_ratio": 1.2468608023604755,
+   "volume_ratio": 1.2389670864641762,
    "valuation": {
-    "forward_pe": 14.642111,
-    "trailing_pe": 17.506521,
-    "peg_ratio": 29.16,
-    "analyst_target": 89.25857,
-    "analyst_upside_pct": 10.838906436128148
+    "forward_pe": 16.563318,
+    "trailing_pe": 22.827307,
+    "peg_ratio": 4.22,
+    "analyst_target": 236.85,
+    "analyst_upside_pct": 21.070384955456788
    },
    "short_interest": {
-    "pct_of_float": 4.57,
-    "days_to_cover": 4.8
+    "pct_of_float": 4.79,
+    "days_to_cover": 4.55
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 39.5,
-    "valuation": 9.0,
-    "technical": 3.7,
-    "catalyst": 6.1,
-    "sentiment": 20.7
+    "total": 40.4,
+    "valuation": 11.9,
+    "technical": 4.3,
+    "catalyst": 6.2,
+    "sentiment": 18.0
+   },
+   "reasons": [
+    "Sharp one-day drop of -5.8% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
+   ],
+   "news": [
+    {
+     "title": "Dover (DOV) Stock May Trade At A Discount On Cash Flow",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dover-dov-stock-may-trade-141847822.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Morgan Stanley Names Industrials Its Top Sector for 2027. These 3 Dividend Stocks Stand Out",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-industrials-top-121729391.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "4 Industrial Dividend Kings That Have Raised Payouts Through Every Recession",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/4-industrial-dividend-kings-raised-134950283.html",
+     "publisher": "24/7 Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 3
+   },
+   "earnings_surprise": {
+    "date": "2026-10-22",
+    "actual_eps": 2.88,
+    "estimate_eps": 2.85,
+    "surprise_pct": 1.0526315789473615
+   }
+  },
+  {
+   "symbol": "UNP",
+   "name": "Union Pacific Corporation",
+   "close": 284.5799865722656,
+   "lower_band": 285.31269135583295,
+   "pct_below_band": 0.2568076379937555,
+   "market_cap": 169111781376.0,
+   "chg_1d": -2.890292296032082,
+   "chg_5d": -5.755731015576638,
+   "chg_1mo": -5.335642607095769,
+   "off_52w_high": -8.383236415639562,
+   "rsi": 37.15979549733346,
+   "rsi_divergence": false,
+   "macd_histogram": -1.408033842988609,
+   "macd_turning_up": false,
+   "volume_ratio": 1.0506548144127028,
+   "valuation": {
+    "forward_pe": 19.682322,
+    "trailing_pe": 22.931505,
+    "peg_ratio": 3.57,
+    "analyst_target": 332.66666,
+    "analyst_upside_pct": 16.897419248251786
+   },
+   "short_interest": {
+    "pct_of_float": 5.61,
+    "days_to_cover": 9.66
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 38.8,
+    "valuation": 10.7,
+    "technical": 4.6,
+    "catalyst": 5.3,
+    "sentiment": 18.1
    },
    "reasons": [
     "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
     {
-     "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html",
-     "publisher": "The Fly"
+     "title": "Union Pacific Corporation (UNP) is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/union-pacific-corporation-unp-among-230253107.html",
+     "publisher": "Insider Monkey"
     },
     {
-     "title": "Citi\u2019s medtech reset: 2 upgrades, 2 downgrades and 2 top picks for 2027",
-     "link": "https://finance.yahoo.com/healthcare/articles/citi-medtech-reset-2-upgrades-135916397.html",
+     "title": "Landstar Hikes Dividend and Buyback Limit, Revises Capital Policy",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/landstar-hikes-dividend-buyback-limit-154100357.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
+     "link": "https://finance.yahoo.com/economy/policy/articles/stb-slates-january-environmental-review-112500162.html",
+     "publisher": "FreightWaves"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 60.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-10-22",
+    "actual_eps": 3.53,
+    "estimate_eps": 3.48,
+    "surprise_pct": 1.4367816091953973
+   }
+  },
+  {
+   "symbol": "KDP",
+   "name": "Keurig Dr Pepper Inc.",
+   "close": 33.09000015258789,
+   "lower_band": 33.55306905589006,
+   "pct_below_band": 1.3801089328991893,
+   "market_cap": 47239778304.0,
+   "chg_1d": -3.1889998328140323,
+   "chg_5d": -5.430126992672268,
+   "chg_1mo": -11.97126890591459,
+   "off_52w_high": -13.490195679508787,
+   "rsi": 38.02329708947649,
+   "rsi_divergence": false,
+   "macd_histogram": -0.24729720376155917,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9725687089524143,
+   "valuation": {
+    "forward_pe": 13.114663,
+    "trailing_pe": 29.81081,
+    "peg_ratio": 6.08,
+    "analyst_target": 38.775,
+    "analyst_upside_pct": 17.18041650407034
+   },
+   "short_interest": {
+    "pct_of_float": 4.79,
+    "days_to_cover": 2.52
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 38.7,
+    "valuation": 10.8,
+    "technical": 4.3,
+    "catalyst": 4.3,
+    "sentiment": 19.4
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Coca-Cola Rises 8.8% in 3 Months: Should Investors Buy or Hold Now?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-rises-8-8-143000032.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Coca-Cola\u2019s CFO: Staff \u201cForgot That You Got to Grow Volume.\u201d Burry\u2019s Short Looks Smarter",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-cfo-staff-forgot-130759003.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "Keurig Dr Pepper (KDP) Adds Four Independent Directors In Boardroom Expansion",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/keurig-dr-pepper-kdp-adds-110938338.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 2
+   },
+   "earnings_surprise": {
+    "date": "2026-11-03",
+    "actual_eps": 0.66,
+    "estimate_eps": 0.62,
+    "surprise_pct": 6.451612903225811
+   }
+  },
+  {
+   "symbol": "PFG",
+   "name": "Principal Financial Group Inc",
+   "close": 98.11000061035156,
+   "lower_band": 102.41072257519673,
+   "pct_below_band": 4.1994840546968035,
+   "market_cap": 20836255744.0,
+   "chg_1d": -8.709407745450404,
+   "chg_5d": -10.360892328990378,
+   "chg_1mo": -15.415119909233955,
+   "off_52w_high": -17.213738214626428,
+   "rsi": 28.113406909045665,
+   "rsi_divergence": false,
+   "macd_histogram": -0.773440390924555,
+   "macd_turning_up": false,
+   "volume_ratio": 1.9202447601504407,
+   "valuation": {
+    "forward_pe": 9.7798605,
+    "trailing_pe": 10.92539,
+    "peg_ratio": 1.57,
+    "analyst_target": 109.61538,
+    "analyst_upside_pct": 11.727019995996724
+   },
+   "short_interest": {
+    "pct_of_float": 5.14,
+    "days_to_cover": 8.44
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 38.7,
+    "valuation": 14.0,
+    "technical": 7.6,
+    "catalyst": 11.4,
+    "sentiment": 5.6
+   },
+   "reasons": [
+    "Sharp one-day drop of -8.7% on Dec 10 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling.",
+    "Down -15.4% over the past month \u2014 an extended downtrend; the band break continues an existing move rather than starting one."
+   ],
+   "news": [
+    {
+     "title": "Principal Financial Group, American Express Reporting Outages",
+     "link": "https://www.barrons.com/articles/principal-financial-american-express-outages-fae5bb0b?siteid=yhoof2&yptr=yahoo",
+     "publisher": "Barrons.com"
+    },
+    {
+     "title": "9-Day-Long 401(K) Outage: 10 Things You Need to Know About the Principal Financial Outage Blocking Millions from Accessing Their 401(Ks)",
+     "link": "https://finance.yahoo.com/markets/options/articles/9-day-long-401-k-211955963.html",
+     "publisher": "Barchart"
+    },
+    {
+     "title": "Principal Financial Group Stock Is Down 8.3% What's Changed After Retirement System Outage",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/principal-financial-group-stock-down-201022609.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bearish",
+    "bullish_pct": 9.1,
+    "sample_size": 11
+   },
+   "earnings_surprise": {
+    "date": "2026-10-26",
+    "actual_eps": 2.22,
+    "estimate_eps": 2.43,
+    "surprise_pct": -8.641975308641973
+   }
+  },
+  {
+   "symbol": "CSX",
+   "name": "CSX Corporation",
+   "close": 48.209999084472656,
+   "lower_band": 48.66682797716727,
+   "pct_below_band": 0.9386863941675927,
+   "market_cap": 88870232064.0,
+   "chg_1d": -2.997991258740318,
+   "chg_5d": -8.485195889917163,
+   "chg_1mo": -5.618642607090074,
+   "off_52w_high": -9.430773062059593,
+   "rsi": 35.903222320669045,
+   "rsi_divergence": false,
+   "macd_histogram": -0.3330524613491014,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2277146145017714,
+   "valuation": {
+    "forward_pe": 20.570652,
+    "trailing_pe": 24.723076,
+    "peg_ratio": 7.0,
+    "analyst_target": 53.50304,
+    "analyst_upside_pct": 10.979135067505341
+   },
+   "short_interest": {
+    "pct_of_float": 2.11,
+    "days_to_cover": 3.37
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 38.2,
+    "valuation": 9.0,
+    "technical": 5.0,
+    "catalyst": 4.5,
+    "sentiment": 19.6
+   },
+   "reasons": [
+    "Down -8.5% over 5 sessions without a single large gap \u2014 suggests sustained selling pressure (sector rotation, macro, or sentiment shift)."
+   ],
+   "news": [
+    {
+     "title": "Deutsche Bank downgrades 2 transportation stocks ahead of 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-downgrades-2-transportation-143948055.html",
      "publisher": "Investing.com"
     },
     {
-     "title": "Is IDEXX Stock Worth Keeping in Your Portfolio Now?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/idexx-stock-worth-keeping-portfolio-114700167.html",
+     "title": "Why You Should See CSX Stock Differently Now?",
+     "link": "https://finance.yahoo.com/news/why-see-csx-stock-differently-125054853.html",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Jefferies cuts CSX, Canadian Pacific Kansas City to Hold, upgrades Landstar",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cuts-csx-canadian-pacific-163225678.html",
+     "publisher": "Investing.com"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-21",
+    "actual_eps": 0.57,
+    "estimate_eps": 0.53,
+    "surprise_pct": 7.547169811320741
+   }
+  },
+  {
+   "symbol": "AFL",
+   "name": "AFLAC Incorporated",
+   "close": 119.7699966430664,
+   "lower_band": 121.64663744147326,
+   "pct_below_band": 1.5426984566751751,
+   "market_cap": 59239088128.0,
+   "chg_1d": -3.8223738720712275,
+   "chg_5d": -3.0280992862738887,
+   "chg_1mo": -5.424828474172894,
+   "off_52w_high": -7.549213568743873,
+   "rsi": 35.28857682741993,
+   "rsi_divergence": false,
+   "macd_histogram": -0.7109411429976682,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9021103670237761,
+   "valuation": {
+    "forward_pe": 15.454153,
+    "trailing_pe": 17.48467,
+    "peg_ratio": 8.77,
+    "analyst_target": 121.26667,
+    "analyst_upside_pct": 1.249622943043005
+   },
+   "short_interest": {
+    "pct_of_float": 2.17,
+    "days_to_cover": 4.41
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 37.7,
+    "valuation": 6.3,
+    "technical": 5.2,
+    "catalyst": 2.1,
+    "sentiment": 24.0
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "How Many Shares of Aflac, Unum or MetLife Pay $1,000 a Month in Dividends?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-aflac-unum-metlife-005021859.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "Prudential Now Yields Nearly 5%. These 3 Insurance Stocks Offer Growing Income",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/prudential-now-yields-nearly-5-134719935.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Here's Why Investors Should Stay Neutral on Aflac Stock for Now",
+     "link": "https://finance.yahoo.com/news/heres-why-investors-stay-neutral-164300974.html",
      "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 83.3,
+    "sample_size": 6
+   },
+   "earnings_surprise": {
+    "date": "2026-11-04",
+    "actual_eps": 2.43,
+    "estimate_eps": 1.8,
+    "surprise_pct": 35.0
+   }
+  },
+  {
+   "symbol": "KMB",
+   "name": "Kimberly-Clark Corporation",
+   "close": 103.7699966430664,
+   "lower_band": 104.73330162957092,
+   "pct_below_band": 0.9197695207887217,
+   "market_cap": 63681085440.0,
+   "chg_1d": -2.9642843893488147,
+   "chg_5d": -5.2847764189030695,
+   "chg_1mo": -6.3109474163485775,
+   "off_52w_high": -9.560747276401182,
+   "rsi": 39.25283729222859,
+   "rsi_divergence": false,
+   "macd_histogram": -0.5162465878182949,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2362188044333104,
+   "valuation": {
+    "forward_pe": 14.586812,
+    "trailing_pe": 20.032818,
+    "peg_ratio": 81.62,
+    "analyst_target": 118.11765,
+    "analyst_upside_pct": 13.82639859407979
+   },
+   "short_interest": {
+    "pct_of_float": 3.58,
+    "days_to_cover": 2.58
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 37.6,
+    "valuation": 9.8,
+    "technical": 3.9,
+    "catalyst": 5.4,
+    "sentiment": 18.4
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Retirees: 4 High-Yield Consumer Staples Stocks That Are Perfect Picks for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/retirees-4-high-yield-consumer-160248038.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "A Retired Nurse\u2019s $1,800 Pension and $2,100 Social Security Leave Her $1,500 Short Each Month. Here\u2019s the Dividend Portfolio That Closes the Gap",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/retired-nurse-1-800-pension-154436899.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "4 High-Yield Consumer Staples Stocks That Are Perfect Picks for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/4-high-yield-consumer-staples-133055633.html",
+     "publisher": "24/7 Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-11-05",
+    "actual_eps": 1.7,
+    "estimate_eps": 1.66,
+    "surprise_pct": 2.40963855421687
+   }
+  },
+  {
+   "symbol": "L",
+   "name": "Loews Corporation",
+   "close": 107.30999755859375,
+   "lower_band": 107.46774112210117,
+   "pct_below_band": 0.14678224540720639,
+   "market_cap": 21700788224.0,
+   "chg_1d": -1.6226661558021882,
+   "chg_5d": -0.7583461718790541,
+   "chg_1mo": -3.2633216772948392,
+   "off_52w_high": -10.12563133398684,
+   "rsi": 37.40111892684618,
+   "rsi_divergence": false,
+   "macd_histogram": -0.26498477940083476,
+   "macd_turning_up": false,
+   "volume_ratio": 1.234984984984985,
+   "valuation": {
+    "forward_pe": 37.003445,
+    "trailing_pe": 14.842323,
+    "peg_ratio": 4.27,
+    "analyst_target": null,
+    "analyst_upside_pct": null
+   },
+   "short_interest": {
+    "pct_of_float": 2.58,
+    "days_to_cover": 4.71
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 37.3,
+    "valuation": 4.0,
+    "technical": 4.5,
+    "catalyst": 4.8,
+    "sentiment": 24.0
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Your $1 Million In Berkshire Vs. An Index Fund",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/1-million-berkshire-vs-index-192856941.html",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Loews (L) Stock Looks Fairly Valued As Excess Returns Stay Close",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/loews-l-stock-looks-fairly-151616438.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Loews Shares Rise 3.8% Following Third-Quarter Earnings Beat Despite Lower Net Income",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/loews-shares-rise-3-8-114055529.html",
+     "publisher": "InvestorsHub"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 87.5,
+    "sample_size": 8
+   },
+   "earnings_surprise": {
+    "date": "2020-02-10",
+    "actual_eps": 1.11,
+    "estimate_eps": 0.73,
+    "surprise_pct": 52.054794520547965
+   }
+  },
+  {
+   "symbol": "MDLZ",
+   "name": "Mondelez International, Inc.",
+   "close": 65.33999633789062,
+   "lower_band": 65.48538190615531,
+   "pct_below_band": 0.2220122476693085,
+   "market_cap": 82709872640.0,
+   "chg_1d": -1.744366409187026,
+   "chg_5d": -1.6852283509039334,
+   "chg_1mo": -1.8034333650823409,
+   "off_52w_high": -3.6425325315324275,
+   "rsi": 45.24169993790668,
+   "rsi_divergence": false,
+   "macd_histogram": -0.27702126424392826,
+   "macd_turning_up": false,
+   "volume_ratio": 1.1647130933195127,
+   "valuation": {
+    "forward_pe": 19.430004,
+    "trailing_pe": 20.418749,
+    "peg_ratio": 110.42,
+    "analyst_target": 70.90909,
+    "analyst_upside_pct": 8.523253710193224
+   },
+   "short_interest": {
+    "pct_of_float": 2.97,
+    "days_to_cover": 3.75
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 36.8,
+    "valuation": 8.4,
+    "technical": 3.7,
+    "catalyst": 4.5,
+    "sentiment": 20.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Joyride pushes back against Mondelez in trademark battle",
+     "link": "https://finance.yahoo.com/small-business/articles/joyride-pushes-back-against-mondelez-094146683.html",
+     "publisher": "Just Food"
+    },
+    {
+     "title": "Why Is Hain Celestial (HAIN) Down 45.8% Since Last Earnings Report?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-hain-celestial-hain-down-153008550.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is PepsiCo's Premium Snack Strategy Losing Its Growth Momentum?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-premium-snack-strategy-losing-140500646.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 66.7,
+    "sample_size": 3
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 0.78,
+    "estimate_eps": 0.71,
+    "surprise_pct": 9.859154929577475
+   }
+  },
+  {
+   "symbol": "ALL",
+   "name": "Allstate Corporation (The)",
+   "close": 260.5299987792969,
+   "lower_band": 260.93135897871514,
+   "pct_below_band": 0.15381830723190446,
+   "market_cap": 64468017152.0,
+   "chg_1d": -1.7387099699957664,
+   "chg_5d": -0.8863983497333638,
+   "chg_1mo": -0.22594835666485125,
+   "off_52w_high": -5.299693703823182,
+   "rsi": 46.494600213083636,
+   "rsi_divergence": false,
+   "macd_histogram": -1.3052990435245628,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9470842954273616,
+   "valuation": {
+    "forward_pe": 9.097897,
+    "trailing_pe": 5.9346237,
+    "peg_ratio": 0.36,
+    "analyst_target": 279.5909,
+    "analyst_upside_pct": 7.316202091894297
+   },
+   "short_interest": {
+    "pct_of_float": 0.04,
+    "days_to_cover": 0.05
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 36.3,
+    "valuation": 13.0,
+    "technical": 3.7,
+    "catalyst": 1.1,
+    "sentiment": 18.5
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Allstate (ALL) Stock Moves -1.74%: What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/allstate-stock-moves-1-74-215003189.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Allstate\u2019s website is down again, while agents complain of continued outages",
+     "link": "https://finance.yahoo.com/technology/articles/allstate-website-down-again-while-191810120.html",
+     "publisher": "TechCrunch"
+    },
+    {
+     "title": "Can Aviloo Partnership Strengthen Assurant's EV Protection Business?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/aviloo-partnership-strengthen-assurants-ev-150300396.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 50.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-11-04",
+    "actual_eps": 9.76,
+    "estimate_eps": 6.96,
+    "surprise_pct": 40.22988505747126
+   }
+  },
+  {
+   "symbol": "BAC",
+   "name": "Bank of America Corporation",
+   "close": 45.31999969482422,
+   "lower_band": 45.3713480045684,
+   "pct_below_band": 0.11317342773022217,
+   "market_cap": 312717475840.0,
+   "chg_1d": -2.4117118109487246,
+   "chg_5d": -4.569387043476381,
+   "chg_1mo": -10.576165307963038,
+   "off_52w_high": -30.072517509584717,
+   "rsi": 25.749449022414964,
+   "rsi_divergence": false,
+   "macd_histogram": -0.1545089741750174,
+   "macd_turning_up": false,
+   "volume_ratio": 1.3653073474736237,
+   "valuation": {
+    "forward_pe": 8.76255,
+    "trailing_pe": 10.842106,
+    "peg_ratio": 2.39,
+    "analyst_target": 61.58696,
+    "analyst_upside_pct": 35.89355784358832
+   },
+   "short_interest": {
+    "pct_of_float": null,
+    "days_to_cover": null
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 36.3,
+    "valuation": 16.4,
+    "technical": 8.4,
+    "catalyst": 8.3,
+    "sentiment": 3.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-just-dropped-11-month-045954423.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "Bank of America warns Nike stock has 30% more downside",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-warns-nike-stock-041700111.html",
+     "publisher": "TheStreet"
+    },
+    {
+     "title": "SOFI Stock On Track To Post 2nd Week Of Decline \u2013 Here\u2019s Why This Analyst Softened Its Bearish Stance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-stock-track-post-2nd-034945018.html",
+     "publisher": "Stocktwits"
+    }
+   ],
+   "sentiment": {
+    "label": "Bearish",
+    "bullish_pct": 30.0,
+    "sample_size": 10
+   },
+   "earnings_surprise": {
+    "date": "2026-10-14",
+    "actual_eps": 0.91,
+    "estimate_eps": 1.11,
+    "surprise_pct": -18.018018018018022
+   }
+  },
+  {
+   "symbol": "ISRG",
+   "name": "Intuitive Surgical, Inc.",
+   "close": 395.6400146484375,
+   "lower_band": 397.66256820870854,
+   "pct_below_band": 0.5086104959241529,
+   "market_cap": 137146122240.0,
+   "chg_1d": -4.117487830096156,
+   "chg_5d": -5.575175501566232,
+   "chg_1mo": -12.087812830768419,
+   "off_52w_high": -33.26473291030998,
+   "rsi": 36.45876301113976,
+   "rsi_divergence": false,
+   "macd_histogram": -2.344358306734522,
+   "macd_turning_up": false,
+   "volume_ratio": 1.060882014921012,
+   "valuation": {
+    "forward_pe": 31.728542,
+    "trailing_pe": 47.840385,
+    "peg_ratio": 4.14,
+    "analyst_target": 487.71805,
+    "analyst_upside_pct": 23.27318570983834
+   },
+   "short_interest": {
+    "pct_of_float": 2.13,
+    "days_to_cover": 2.92
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 36.2,
+    "valuation": 12.5,
+    "technical": 4.8,
+    "catalyst": 3.2,
+    "sentiment": 15.7
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Ecolab Stock Gains 17.5% in 6 Months: What's Driving the Rally?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ecolab-stock-gains-17-5-144700489.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Waters Gains FDA Clearance for Pediatric Blood Culture Testing",
+     "link": "https://finance.yahoo.com/healthcare/articles/waters-gains-fda-clearance-pediatric-144300436.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Intuitive Surgical (ISRG) Faces A Valuation Test After Instrument Price Cuts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-isrg-faces-valuation-042846459.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 57.1,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-20",
+    "actual_eps": 3.0,
+    "estimate_eps": 2.64,
+    "surprise_pct": 13.63636363636363
+   }
+  },
+  {
+   "symbol": "TFC",
+   "name": "Truist Financial Corporation",
+   "close": 42.93000030517578,
+   "lower_band": 43.595441396310235,
+   "pct_below_band": 1.526400627728877,
+   "market_cap": 51451109376.0,
+   "chg_1d": -3.4195735245768244,
+   "chg_5d": -7.478450660756519,
+   "chg_1mo": -14.584158896035982,
+   "off_52w_high": -23.078302725645894,
+   "rsi": 26.026150011380253,
+   "rsi_divergence": false,
+   "macd_histogram": -0.4501077938964032,
+   "macd_turning_up": false,
+   "volume_ratio": 1.113160793707917,
+   "valuation": {
+    "forward_pe": 8.784297,
+    "trailing_pe": 11.23822,
+    "peg_ratio": 4.57,
+    "analyst_target": 52.91579,
+    "analyst_upside_pct": 23.260632713343597
+   },
+   "short_interest": {
+    "pct_of_float": 2.4,
+    "days_to_cover": 4.04
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 36.1,
+    "valuation": 12.5,
+    "technical": 8.3,
+    "catalyst": 3.8,
+    "sentiment": 11.5
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Cloudflare Is Up 55% in a Year. Truist Sees Another 21%",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-55-truist-sees-another-082527957.html",
+     "publisher": "TIKR"
+    },
+    {
+     "title": "NuScale Power (SMR) Stock Gets Fair Value Trim As Analysts Weigh Execution Risk",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/nuscale-power-smr-stock-gets-012020751.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Bank Stocks Enter Bear Market Territory",
+     "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/bank-stocks-enter-bear-market-territory-uPtr5E57oQ6aQbQtLMIA?siteid=yhoof2&yptr=yahoo",
+     "publisher": "The Wall Street Journal"
     }
    ],
    "sentiment": {
@@ -487,80 +3711,850 @@
     "sample_size": 4
    },
    "earnings_surprise": {
-    "date": "2026-10-28",
-    "actual_eps": 1.34,
-    "estimate_eps": 1.2,
-    "surprise_pct": 11.666666666666679
+    "date": "2026-10-16",
+    "actual_eps": 0.56,
+    "estimate_eps": 1.21,
+    "surprise_pct": -53.71900826446281
    }
   },
   {
-   "symbol": "EXC",
-   "name": "Exelon Corporation",
-   "close": 45.15999984741211,
-   "lower_band": 45.17448828019366,
-   "pct_below_band": 0.03207215694770773,
-   "market_cap": 46735933440.0,
-   "chg_1d": -0.41896060220907305,
-   "chg_5d": -2.081524515840716,
-   "chg_1mo": -1.0733880878164181,
-   "off_52w_high": -10.200837094300619,
-   "rsi": 45.19275512979089,
+   "symbol": "WRB",
+   "name": "W.R. Berkley Corporation",
+   "close": 75.63999938964844,
+   "lower_band": 75.66146350590995,
+   "pct_below_band": 0.028368624220222453,
+   "market_cap": 28101453824.0,
+   "chg_1d": -1.1241838043811292,
+   "chg_5d": -1.2919194822565094,
+   "chg_1mo": -1.5488772784660432,
+   "off_52w_high": -4.663470026498063,
+   "rsi": 44.71850048028804,
    "rsi_divergence": false,
-   "macd_histogram": -0.1948194682574903,
+   "macd_histogram": -0.42167848464746305,
    "macd_turning_up": false,
-   "volume_ratio": 0.9855939301505383,
+   "volume_ratio": 1.0775302751963656,
    "valuation": {
-    "forward_pe": 14.935047,
-    "trailing_pe": 17.709805,
-    "peg_ratio": 2.1,
-    "analyst_target": 48.23529,
-    "analyst_upside_pct": 6.809765639899834
+    "forward_pe": 15.593916,
+    "trailing_pe": 15.991543,
+    "peg_ratio": 1.17,
+    "analyst_target": 70.88235,
+    "analyst_upside_pct": -6.28985910634412
    },
    "short_interest": {
-    "pct_of_float": 4.31,
-    "days_to_cover": 4.41
+    "pct_of_float": 0.01,
+    "days_to_cover": 0.02
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 38.9,
-    "valuation": 10.9,
+    "total": 35.8,
+    "valuation": 12.1,
     "technical": 3.7,
-    "catalyst": 4.1,
-    "sentiment": 20.3
+    "catalyst": 2.0,
+    "sentiment": 18.0
    },
    "reasons": [
     "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
     {
-     "title": "Exelon: 3 Key Takeaways for Long-Term Investors",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-3-key-takeaways-long-034847368.html",
+     "title": "Can PLMR Sustain Underwriting Profitability Amid Rapid Business Expansion?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/plmr-sustain-underwriting-profitability-amid-144100136.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "TRV Stock Outperforms Industry: A Signal for Investors to Hold Tight?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/trv-stock-outperforms-industry-signal-150300271.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SIGI Near 52-Week High: Time to Buy the Stock for Solid Returns?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sigi-near-52-week-high-122200090.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-10-19",
+    "actual_eps": 1.17,
+    "estimate_eps": 1.16,
+    "surprise_pct": 0.8620689655172422
+   }
+  },
+  {
+   "symbol": "BDX",
+   "name": "Becton, Dickinson and Company",
+   "close": 205.3000030517578,
+   "lower_band": 208.71342152635597,
+   "pct_below_band": 1.6354571017212323,
+   "market_cap": 55657414656.0,
+   "chg_1d": -2.9360274296056588,
+   "chg_5d": -4.564890427819234,
+   "chg_1mo": -3.4382190572449733,
+   "off_52w_high": -7.204846341363325,
+   "rsi": 41.400935021634275,
+   "rsi_divergence": false,
+   "macd_histogram": -1.9020818284741825,
+   "macd_turning_up": false,
+   "volume_ratio": 1.1477878811899127,
+   "valuation": {
+    "forward_pe": 14.384477,
+    "trailing_pe": 40.573124,
+    "peg_ratio": 7.22,
+    "analyst_target": 228.46667,
+    "analyst_upside_pct": 11.284299368666684
+   },
+   "short_interest": {
+    "pct_of_float": 3.03,
+    "days_to_cover": 3.32
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 35.5,
+    "valuation": 9.1,
+    "technical": 3.7,
+    "catalyst": 4.5,
+    "sentiment": 18.2
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "3 Dividend Stocks Turning Syringes, Heart Devices and Diagnostic Tests Into Retirement Income",
+     "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-stocks-turning-syringes-184717349.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Want Income for Life? These 3 Healthcare Stocks Have Raised Their Payouts Through Every Kind of Market",
+     "link": "https://finance.yahoo.com/healthcare/articles/want-income-life-3-healthcare-135502836.html",
      "publisher": "Motley Fool"
     },
     {
-     "title": "3 US Grid Stocks Investors Are Watching As Permit Reform Gains Speed",
-     "link": "https://finance.yahoo.com/energy/articles/3-us-grid-stocks-investors-200908351.html",
-     "publisher": "Simply Wall St."
+     "title": "Is Becton, Dickinson and Company Stock Outperforming the S&P 500?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/becton-dickinson-company-stock-outperforming-154000243.html",
+     "publisher": "Barchart"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 4
+   },
+   "earnings_surprise": {
+    "date": "2026-11-05",
+    "actual_eps": 4.15,
+    "estimate_eps": 4.07,
+    "surprise_pct": 1.9656019656019672
+   }
+  },
+  {
+   "symbol": "CINF",
+   "name": "Cincinnati Financial Corporatio",
+   "close": 180.66000366210938,
+   "lower_band": 183.2607054655703,
+   "pct_below_band": 1.419126810002124,
+   "market_cap": 27733174272.0,
+   "chg_1d": -2.6249097985392433,
+   "chg_5d": -3.1677136892850344,
+   "chg_1mo": -4.860706597085929,
+   "off_52w_high": -6.451942714433711,
+   "rsi": 39.686431072249135,
+   "rsi_divergence": false,
+   "macd_histogram": -1.4088678226430429,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9349153626843061,
+   "valuation": {
+    "forward_pe": 19.58043,
+    "trailing_pe": 10.602113,
+    "peg_ratio": 5.86,
+    "analyst_target": 192.83333,
+    "analyst_upside_pct": 6.738252015459123
+   },
+   "short_interest": {
+    "pct_of_float": 2.98,
+    "days_to_cover": 6.03
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 35.2,
+    "valuation": 4.5,
+    "technical": 3.8,
+    "catalyst": 2.9,
+    "sentiment": 24.0
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Want $3,000 In Passive Income? Invest $37,500 In Each of These 4 Insurance Dividend Stocks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/want-3-000-passive-income-141753576.html",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "CenterPoint Targets 6% Annual Dividend Growth Through 2035. These 4 Utilities Stand Out",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/centerpoint-targets-6-annual-dividend-191704883.html",
+     "title": "CINF's Underwriting Discipline to Aid Profitability Despite Cat Losses",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cinfs-underwriting-discipline-aid-profitability-153000151.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "4 Overlooked Dividend Kings Quietly Paying Retirees Dependable Passive Income",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/4-overlooked-dividend-kings-quietly-140209877.html",
      "publisher": "24/7 Wall St."
     }
    ],
    "sentiment": {
     "label": "Bullish",
     "bullish_pct": 100.0,
-    "sample_size": 10
+    "sample_size": 6
    },
    "earnings_surprise": {
-    "date": "2026-10-30",
-    "actual_eps": 0.87,
-    "estimate_eps": 0.79,
-    "surprise_pct": 10.126582278481006
+    "date": "2026-10-26",
+    "actual_eps": 2.86,
+    "estimate_eps": 2.11,
+    "surprise_pct": 35.54502369668246
+   }
+  },
+  {
+   "symbol": "JNJ",
+   "name": "Johnson & Johnson",
+   "close": 257.19000244140625,
+   "lower_band": 257.8372964468331,
+   "pct_below_band": 0.25104746844113124,
+   "market_cap": 619136155648.0,
+   "chg_1d": -3.52238900286459,
+   "chg_5d": -2.7195711886733864,
+   "chg_1mo": -8.401594287502368,
+   "off_52w_high": -9.994749801782588,
+   "rsi": 36.23290084035819,
+   "rsi_divergence": false,
+   "macd_histogram": -1.5462681766527988,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9906458148218358,
+   "valuation": {
+    "forward_pe": 22.77963,
+    "trailing_pe": 39.027313,
+    "peg_ratio": 7.6,
+    "analyst_target": 284.66544,
+    "analyst_upside_pct": 10.682933744616797
+   },
+   "short_interest": {
+    "pct_of_float": 1.07,
+    "days_to_cover": 2.74
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 34.4,
+    "valuation": 9.0,
+    "technical": 4.9,
+    "catalyst": 2.1,
+    "sentiment": 18.4
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "3 Things a 70-Year-Old Up $113,000 on Johnson & Johnson Should Weigh After Its 2027 Forecast Fell Short",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-things-70-old-113-024700484.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Johnson & Johnson (JNJ) Dips More Than Broader Market: What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-dips-more-214502427.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "3 Stocks I\u2019d Buy in a Market Crash",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-d-buy-market-183331662.html",
+     "publisher": "TIKR"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 88.2,
+    "sample_size": 17
+   },
+   "earnings_surprise": {
+    "date": "2026-10-13",
+    "actual_eps": 2.59,
+    "estimate_eps": 2.52,
+    "surprise_pct": 2.7777777777777715
+   }
+  },
+  {
+   "symbol": "VLTO",
+   "name": "Veralto Corp",
+   "close": 115.5199966430664,
+   "lower_band": 115.71661266776042,
+   "pct_below_band": 0.16991166623458206,
+   "market_cap": 28087742464.0,
+   "chg_1d": -2.358212300820628,
+   "chg_5d": -3.5243037380911724,
+   "chg_1mo": -2.275613283343303,
+   "off_52w_high": -3.9973448971949765,
+   "rsi": 47.847774375278284,
+   "rsi_divergence": false,
+   "macd_histogram": -0.8835049978820777,
+   "macd_turning_up": false,
+   "volume_ratio": 0.984949439523399,
+   "valuation": {
+    "forward_pe": 23.800106,
+    "trailing_pe": 28.736319,
+    "peg_ratio": 6.02,
+    "analyst_target": 124.86667,
+    "analyst_upside_pct": 8.090957088419026
+   },
+   "short_interest": {
+    "pct_of_float": 1.91,
+    "days_to_cover": 1.72
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 34.3,
+    "valuation": 8.2,
+    "technical": 3.7,
+    "catalyst": 2.6,
+    "sentiment": 19.8
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "TransUnion Stock Rises 11.5% in Six Months: Here's What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/transunion-stock-rises-11-5-131800979.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "OMC Shares Rise 21.2% in Three Months: Here's What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/omc-shares-rise-21-2-114500954.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Insperity Stock Rises 48% in Six Months: Here's What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/insperity-stock-rises-48-six-130100976.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 1.18,
+    "estimate_eps": 1.09,
+    "surprise_pct": 8.256880733944941
+   }
+  },
+  {
+   "symbol": "CB",
+   "name": "Chubb Limited",
+   "close": 366.3399963378906,
+   "lower_band": 366.67915667473886,
+   "pct_below_band": 0.09249512296361273,
+   "market_cap": 139970904064.0,
+   "chg_1d": -1.553262080817952,
+   "chg_5d": -2.014068761237886,
+   "chg_1mo": -0.7504508476067318,
+   "off_52w_high": -3.918380845897518,
+   "rsi": 44.85339647015288,
+   "rsi_divergence": false,
+   "macd_histogram": -1.5589037336318121,
+   "macd_turning_up": false,
+   "volume_ratio": 0.8922229641491707,
+   "valuation": {
+    "forward_pe": 12.43306,
+    "trailing_pe": 13.060249,
+    "peg_ratio": 1.72,
+    "analyst_target": 377.69565,
+    "analyst_upside_pct": 3.0997580869208674
+   },
+   "short_interest": {
+    "pct_of_float": 0.86,
+    "days_to_cover": 2.09
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 31.4,
+    "valuation": 11.1,
+    "technical": 3.7,
+    "catalyst": 1.2,
+    "sentiment": 15.4
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Chubb (CB) Stock Could Be 44% Undervalued After Dividend News",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/chubb-cb-stock-could-44-021455013.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Veterinary Bills May Rise in 2027: 4 Pet Insurance Stocks to Watch",
+     "link": "https://finance.yahoo.com/healthcare/articles/veterinary-bills-may-rise-2027-160500487.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Chubb (CB) Stock Sinks As Market Gains: What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/chubb-cb-stock-sinks-market-214504851.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 50.0,
+    "sample_size": 2
+   },
+   "earnings_surprise": {
+    "date": "2026-10-20",
+    "actual_eps": 7.66,
+    "estimate_eps": 6.8,
+    "surprise_pct": 12.647058823529417
+   }
+  },
+  {
+   "symbol": "PEP",
+   "name": "Pepsico, Inc.",
+   "close": 134.1699981689453,
+   "lower_band": 134.7308496429249,
+   "pct_below_band": 0.4162754673231947,
+   "market_cap": 182838968320.0,
+   "chg_1d": -1.6781536217593929,
+   "chg_5d": -3.8276801291315166,
+   "chg_1mo": -6.573360073313584,
+   "off_52w_high": -21.303305856057953,
+   "rsi": 36.71354663088976,
+   "rsi_divergence": false,
+   "macd_histogram": -1.1414309013750292,
+   "macd_turning_up": false,
+   "volume_ratio": 1.2859398404922877,
+   "valuation": {
+    "forward_pe": 15.6169615,
+    "trailing_pe": 16.87673,
+    "peg_ratio": 2.77,
+    "analyst_target": 141.36365,
+    "analyst_upside_pct": 5.361594938681091
+   },
+   "short_interest": {
+    "pct_of_float": 2.41,
+    "days_to_cover": 2.97
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 30.8,
+    "valuation": 8.3,
+    "technical": 4.8,
+    "catalyst": 5.1,
+    "sentiment": 12.7
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Better Dividend Stock to Buy With $5,000 Before the End of 2026: Altria or PepsiCo?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-buy-5-013502385.html",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "PepsiCo (PEP) Stock Moves -1.71%: What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-stock-moves-1-215005334.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PepsiCo puts food, beverage supply chain combination on ice",
+     "link": "https://finance.yahoo.com/small-business/articles/pepsico-puts-food-beverage-supply-213000572.html",
+     "publisher": "Supply Chain Dive"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 57.1,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-08",
+    "actual_eps": 2.34,
+    "estimate_eps": 2.3,
+    "surprise_pct": 1.7391304347826104
+   }
+  },
+  {
+   "symbol": "COST",
+   "name": "Costco Wholesale Corporation",
+   "close": 1066.3199462890625,
+   "lower_band": 1070.6069223364862,
+   "pct_below_band": 0.40042483921809313,
+   "market_cap": 472517672960.0,
+   "chg_1d": -1.3808142160404602,
+   "chg_5d": -2.6423007521981345,
+   "chg_1mo": 0.016876924058073506,
+   "off_52w_high": -4.25773020283966,
+   "rsi": 47.674767459240876,
+   "rsi_divergence": false,
+   "macd_histogram": -6.755525030002865,
+   "macd_turning_up": false,
+   "volume_ratio": 1.0663492462261461,
+   "valuation": {
+    "forward_pe": 42.554752,
+    "trailing_pe": 51.36416,
+    "peg_ratio": 4.07,
+    "analyst_target": 1104.1945,
+    "analyst_upside_pct": 3.551893954787788
+   },
+   "short_interest": {
+    "pct_of_float": 2.0,
+    "days_to_cover": 3.23
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 29.8,
+    "valuation": 7.0,
+    "technical": 3.7,
+    "catalyst": 3.2,
+    "sentiment": 15.9
+   },
+   "reasons": [
+    "COST reported earnings on Dec 10 \u2014 earnings reactions are the most common cause of a sharp break below the band."
+   ],
+   "news": [
+    {
+     "title": "Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions",
+     "link": "https://finance.yahoo.com/markets/article/costco-earnings-beat-expectations-boosted-by-gas-sales-and-customers-stocking-up-on-emergency-provisions-234109918.html",
+     "publisher": "Yahoo Finance"
+    },
+    {
+     "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
+     "publisher": "Investing.com"
+    },
+    {
+     "title": "Mama's Creations (MAMA) Stock Fair Value Falls After Weak Q3 Prompts Analyst Cuts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/mamas-creations-mama-stock-fair-081152221.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 42.9,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-12-10",
+    "actual_eps": 5.66,
+    "estimate_eps": 4.94,
+    "surprise_pct": 14.574898785425095
+   }
+  },
+  {
+   "symbol": "VICI",
+   "name": "VICI Properties Inc.",
+   "close": 23.8799991607666,
+   "lower_band": 23.886873046969036,
+   "pct_below_band": 0.028776835665842382,
+   "market_cap": 26293921792.0,
+   "chg_1d": -1.8092127449790163,
+   "chg_5d": -2.2513349878782285,
+   "chg_1mo": -4.441779193749451,
+   "off_52w_high": -21.343877863347394,
+   "rsi": 40.8567958238242,
+   "rsi_divergence": false,
+   "macd_histogram": -0.09592601389715553,
+   "macd_turning_up": false,
+   "volume_ratio": 0.7858957755441334,
+   "valuation": {
+    "forward_pe": 8.040403,
+    "trailing_pe": 11.158877,
+    "peg_ratio": 3.6,
+    "analyst_target": 29.53125,
+    "analyst_upside_pct": 23.665205351087536
+   },
+   "short_interest": {
+    "pct_of_float": 3.2,
+    "days_to_cover": 3.12
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 29.7,
+    "valuation": 12.6,
+    "technical": 3.7,
+    "catalyst": 2.0,
+    "sentiment": 11.5
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Put $100,000 Into These 5 Dividend Stocks to Collect Over $6,500 a Year for Life",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/put-100-000-5-dividend-140412728.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Casino Floors, Movie Theaters and Ski Slopes Pay Rent to These Landlords: $90,000 Across These 3 Entertainment REITs Pays More Than $6,500 a Year",
+     "link": "https://finance.yahoo.com/real-estate/articles/casino-floors-movie-theaters-ski-202907005.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "4 High-Yield REITs Wall Street Is Quietly Buying for 2027",
+     "link": "https://finance.yahoo.com/real-estate/articles/4-high-yield-reits-wall-131213177.html",
+     "publisher": "24/7 Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 12
+   },
+   "earnings_surprise": {
+    "date": "2026-10-28",
+    "actual_eps": 0.31,
+    "estimate_eps": 0.72,
+    "surprise_pct": -56.94444444444444
+   }
+  },
+  {
+   "symbol": "SYK",
+   "name": "Stryker Corporation",
+   "close": 294.9700012207031,
+   "lower_band": 297.5609804115505,
+   "pct_below_band": 0.8707388943482507,
+   "market_cap": 112292429824.0,
+   "chg_1d": -3.5573008552205576,
+   "chg_5d": -5.955680866981405,
+   "chg_1mo": -9.04129222351827,
+   "off_52w_high": -23.870849190657207,
+   "rsi": 37.21590637773315,
+   "rsi_divergence": false,
+   "macd_histogram": -3.3565414066950527,
+   "macd_turning_up": false,
+   "volume_ratio": 0.9035940303966654,
+   "valuation": {
+    "forward_pe": 18.121134,
+    "trailing_pe": 32.23716,
+    "peg_ratio": 2.46,
+    "analyst_target": 340.2168,
+    "analyst_upside_pct": 15.339457772670983
+   },
+   "short_interest": {
+    "pct_of_float": 2.21,
+    "days_to_cover": 2.52
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 26.3,
+    "valuation": 12.1,
+    "technical": 4.6,
+    "catalyst": 2.1,
+    "sentiment": 7.5
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Stryker (SYK) Wins FDA Clearance For Amplified IVL In Peripheral Artery Treatment",
+     "link": "https://finance.yahoo.com/healthcare/articles/stryker-syk-wins-fda-clearance-043141609.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Stryker snags FDA clearance for peripheral IVL system",
+     "link": "https://finance.yahoo.com/news/stryker-snags-fda-clearance-peripheral-161108648.html",
+     "publisher": "Medical Device Network"
+    },
+    {
+     "title": "ISRG's Instrument Price Cuts: Margin Risk or Growth Catalyst?",
+     "link": "https://finance.yahoo.com/healthcare/articles/isrgs-instrument-price-cuts-margin-143400657.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bearish",
+    "bullish_pct": 33.3,
+    "sample_size": 3
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 3.52,
+    "estimate_eps": 3.55,
+    "surprise_pct": -0.8450704225352058
+   }
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "close": 341.42999267578125,
+   "lower_band": 342.5540198757902,
+   "pct_below_band": 0.32813137046720287,
+   "market_cap": 4961722695680.0,
+   "chg_1d": -3.0771841700855007,
+   "chg_5d": -1.562638988715137,
+   "chg_1mo": -2.0315103989710703,
+   "off_52w_high": -4.772135734190153,
+   "rsi": 42.8184554912175,
+   "rsi_divergence": false,
+   "macd_histogram": -1.1061341788324626,
+   "macd_turning_up": false,
+   "volume_ratio": 0.973572681180512,
+   "valuation": {
+    "forward_pe": 32.292816,
+    "trailing_pe": 38.02116,
+    "peg_ratio": 3.94,
+    "analyst_target": 349.41104,
+    "analyst_upside_pct": 2.3375355110637486
+   },
+   "short_interest": {
+    "pct_of_float": 1.14,
+    "days_to_cover": 3.23
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 26.1,
+    "valuation": 6.6,
+    "technical": 3.7,
+    "catalyst": 2.0,
+    "sentiment": 13.8
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+     "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+     "publisher": "Yahoo Finance"
+    },
+    {
+     "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
+     "publisher": "Investing.com"
+    },
+    {
+     "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/does-board-refresh-change-bull-071704768.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 57.1,
+    "sample_size": 14
+   },
+   "earnings_surprise": {
+    "date": "2026-11-02",
+    "actual_eps": 2.1,
+    "estimate_eps": 1.98,
+    "surprise_pct": 6.060606060606066
+   }
+  },
+  {
+   "symbol": "ES",
+   "name": "Eversource Energy (D/B/A)",
+   "close": 70.36000061035156,
+   "lower_band": 70.38435840185329,
+   "pct_below_band": 0.034606824662178036,
+   "market_cap": 26502836224.0,
+   "chg_1d": -1.1520085576124828,
+   "chg_5d": -2.1010186148939347,
+   "chg_1mo": 1.062909845699278,
+   "off_52w_high": -7.676156074528806,
+   "rsi": 46.231896370155425,
+   "rsi_divergence": false,
+   "macd_histogram": -0.32564739570609036,
+   "macd_turning_up": false,
+   "volume_ratio": 1.12962866235958,
+   "valuation": {
+    "forward_pe": 14.321335,
+    "trailing_pe": 18.564644,
+    "peg_ratio": 9.73,
+    "analyst_target": 72.6,
+    "analyst_upside_pct": 3.1836261657434806
+   },
+   "short_interest": {
+    "pct_of_float": 3.48,
+    "days_to_cover": 3.03
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 22.9,
+    "valuation": 6.9,
+    "technical": 3.7,
+    "catalyst": 4.6,
+    "sentiment": 7.8
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "2 Utility Dividend Stocks That Could Add $15,000 a Year to Your Social Security Income",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/2-utility-dividend-stocks-could-161711969.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "5 High Dividend Stocks Picked By Billionaire Ray Dalio",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/5-high-dividend-stocks-picked-021600494.html",
+     "publisher": "Insider Monkey"
+    },
+    {
+     "title": "Eversource (ES) Down 0.1% Since Last Earnings Report: Can It Rebound?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/eversource-es-down-0-1-153015000.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bearish",
+    "bullish_pct": 40.0,
+    "sample_size": 5
+   },
+   "earnings_surprise": {
+    "date": "2026-11-04",
+    "actual_eps": 0.92,
+    "estimate_eps": 0.92,
+    "surprise_pct": 0.0
    }
   }
  ]
