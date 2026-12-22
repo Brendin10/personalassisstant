@@ -1,78 +1,146 @@
 {
- "updated": "Dec 18, 2026 07:54 PM ET",
+ "updated": "Dec 21, 2026 09:53 PM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
-   "symbol": "NKE",
-   "name": "Nike, Inc.",
-   "close": 31.75,
-   "lower_band": 32.10254644341847,
-   "pct_below_band": 1.0981884070780499,
-   "market_cap": 47158554624.0,
-   "chg_1d": -6.645099773798869,
-   "chg_5d": -7.055034713633601,
-   "chg_1mo": -12.558527129787633,
-   "off_52w_high": -52.111616080599546,
-   "rsi": 34.19350780096201,
+   "symbol": "STZ",
+   "name": "Constellation Brands, Inc.",
+   "close": 132.9499969482422,
+   "lower_band": 133.39624140999004,
+   "pct_below_band": 0.3345255136359736,
+   "market_cap": 22498359296.0,
+   "chg_1d": -2.6364013350853477,
+   "chg_5d": -5.035716465541295,
+   "chg_1mo": -6.002549028999892,
+   "off_52w_high": -20.236379415464224,
+   "rsi": 35.66808152171494,
    "rsi_divergence": false,
-   "macd_histogram": -0.1913881070085901,
+   "macd_histogram": -1.4858866981622154,
    "macd_turning_up": false,
-   "volume_ratio": 2.987592597865927,
+   "volume_ratio": 0.9897922432889796,
    "valuation": {
-    "forward_pe": 23.988335,
-    "trailing_pe": 15.264423,
-    "peg_ratio": 6.13,
-    "analyst_target": 36.10526,
-    "analyst_upside_pct": 13.717354330708664
+    "forward_pe": 10.966105,
+    "trailing_pe": 11.902417,
+    "peg_ratio": 0.5,
+    "analyst_target": 155.65218,
+    "analyst_upside_pct": 17.075730404563917
    },
    "short_interest": {
-    "pct_of_float": 8.99,
-    "days_to_cover": 3.3
+    "pct_of_float": 6.21,
+    "days_to_cover": 4.08
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 37.9,
-    "valuation": 6.5,
-    "technical": 5.6,
-    "catalyst": 18.1,
-    "sentiment": 7.8
+    "total": 48.6,
+    "valuation": 19.1,
+    "technical": 5.1,
+    "catalyst": 5.3,
+    "sentiment": 19.1
    },
    "reasons": [
-    "NKE reported earnings on Dec 17 \u2014 earnings reactions are the most common cause of a sharp break below the band.",
-    "Sharp one-day drop of -6.6% on Dec 18 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling.",
-    "Trading 52% below its 52-week high \u2014 deep drawdown territory, often reflecting a broken growth story or re-rating."
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
    ],
    "news": [
     {
-     "title": "How Nike lost its edge \u2014 and its customers",
-     "link": "https://finance.yahoo.com/video/how-nike-lost-its-edge--and-its-customers-184644360.html",
-     "publisher": "Yahoo Finance Video"
+     "title": "Which Dates Could Move Constellation Brands Stock Most?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dates-could-move-constellation-brands-134008656.html",
+     "publisher": "Trefis"
     },
     {
-     "title": "Analyst says Nike has a major problem: 'Big is the enemy of cool'",
-     "link": "https://finance.yahoo.com/markets/stocks/article/analyst-says-nike-has-a-major-problem-big-is-the-enemy-of-cool-180715462.html",
-     "publisher": "Yahoo Finance"
+     "title": "What to Expect From Constellation Brands Stock in 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/expect-constellation-brands-stock-2027-183502132.html",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "Nike's earnings disaster shows its turnaround is going nowhere",
-     "link": "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html",
-     "publisher": "Yahoo Finance"
+     "title": "Constellation Brands (STZ) Leans Into Moderation On A 9% Undervalued View",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/constellation-brands-stz-leans-moderation-031339296.html",
+     "publisher": "Simply Wall St."
     }
    ],
    "sentiment": {
-    "label": "Bearish",
-    "bullish_pct": 28.6,
-    "sample_size": 14
+    "label": "Bullish",
+    "bullish_pct": 85.7,
+    "sample_size": 7
    },
    "earnings_surprise": {
-    "date": "2026-12-17",
-    "actual_eps": 0.37,
-    "estimate_eps": 0.37,
-    "surprise_pct": 0.0
+    "date": "2026-10-06",
+    "actual_eps": 3.74,
+    "estimate_eps": 3.55,
+    "surprise_pct": 5.3521126760563495
+   }
+  },
+  {
+   "symbol": "YUM",
+   "name": "Yum! Brands, Inc.",
+   "close": 162.0500030517578,
+   "lower_band": 162.19456693038762,
+   "pct_below_band": 0.08912991437737611,
+   "market_cap": 43471314944.0,
+   "chg_1d": -2.173251420085298,
+   "chg_5d": -4.956009940317996,
+   "chg_1mo": 1.707149431647692,
+   "off_52w_high": -4.956009940317996,
+   "rsi": 45.209568090128755,
+   "rsi_divergence": false,
+   "macd_histogram": -1.0420472812750066,
+   "macd_turning_up": false,
+   "volume_ratio": 1.1207601169952441,
+   "valuation": {
+    "forward_pe": 24.129915,
+    "trailing_pe": 13.058018,
+    "peg_ratio": 0.69,
+    "analyst_target": 176.35217,
+    "analyst_upside_pct": 8.82577394563464
+   },
+   "short_interest": {
+    "pct_of_float": 6.43,
+    "days_to_cover": 6.54
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 42.1,
+    "valuation": 12.8,
+    "technical": 3.7,
+    "catalyst": 6.4,
+    "sentiment": 19.3
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "This Dividend King Giant Struggled in 2026: Now It Looks Poised to Outperform in 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dividend-king-giant-struggled-2026-163213608.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Here\u2019s What $100,000 in Each of 3 Restaurant Dividend Stocks Pays Retirees Every Year",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/100-000-3-restaurant-dividend-210759639.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Starbucks Stock Up 20% in a Year: Should Investors Buy, Hold or Sell?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-stock-20-investors-buy-151900724.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "sentiment": {
+    "label": "Bullish",
+    "bullish_pct": 100.0,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-11-03",
+    "actual_eps": 1.56,
+    "estimate_eps": 1.47,
+    "surprise_pct": 6.122448979591842
    }
   }
  ]
