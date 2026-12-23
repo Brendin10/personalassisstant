@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026 09:53 PM ET",
+ "updated": "Dec 22, 2026 08:48 PM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
@@ -7,22 +7,22 @@
    "symbol": "STZ",
    "name": "Constellation Brands, Inc.",
    "close": 132.9499969482422,
-   "lower_band": 133.39624140999004,
-   "pct_below_band": 0.3345255136359736,
-   "market_cap": 22498359296.0,
+   "lower_band": 133.39624140999007,
+   "pct_below_band": 0.3345255136359948,
+   "market_cap": 22493284352.0,
    "chg_1d": -2.6364013350853477,
    "chg_5d": -5.035716465541295,
    "chg_1mo": -6.002549028999892,
    "off_52w_high": -20.236379415464224,
-   "rsi": 35.66808152171494,
+   "rsi": 35.66808155438535,
    "rsi_divergence": false,
-   "macd_histogram": -1.4858866981622154,
+   "macd_histogram": -1.485886703366682,
    "macd_turning_up": false,
-   "volume_ratio": 0.9897922432889796,
+   "volume_ratio": 0.6519572339207831,
    "valuation": {
-    "forward_pe": 10.966105,
-    "trailing_pe": 11.902417,
-    "peg_ratio": 0.5,
+    "forward_pe": 10.963632,
+    "trailing_pe": 11.931777,
+    "peg_ratio": 0.49,
     "analyst_target": 155.65218,
     "analyst_upside_pct": 17.075730404563917
    },
@@ -35,10 +35,10 @@
     "shares": null
    },
    "hot_score": {
-    "total": 48.6,
+    "total": 47.2,
     "valuation": 19.1,
     "technical": 5.1,
-    "catalyst": 5.3,
+    "catalyst": 3.9,
     "sentiment": 19.1
    },
    "reasons": [
@@ -77,22 +77,22 @@
    "symbol": "YUM",
    "name": "Yum! Brands, Inc.",
    "close": 162.0500030517578,
-   "lower_band": 162.19456693038762,
-   "pct_below_band": 0.08912991437737611,
-   "market_cap": 43471314944.0,
+   "lower_band": 162.1945669303876,
+   "pct_below_band": 0.0891299143773586,
+   "market_cap": 44072214528.0,
    "chg_1d": -2.173251420085298,
    "chg_5d": -4.956009940317996,
    "chg_1mo": 1.707149431647692,
    "off_52w_high": -4.956009940317996,
-   "rsi": 45.209568090128755,
+   "rsi": 45.20956810332315,
    "rsi_divergence": false,
-   "macd_histogram": -1.0420472812750066,
+   "macd_histogram": -1.0420472828094094,
    "macd_turning_up": false,
-   "volume_ratio": 1.1207601169952441,
+   "volume_ratio": 1.1091491340880093,
    "valuation": {
-    "forward_pe": 24.129915,
-    "trailing_pe": 13.058018,
-    "peg_ratio": 0.69,
+    "forward_pe": 24.463459,
+    "trailing_pe": 13.227858,
+    "peg_ratio": 0.68,
     "analyst_target": 176.35217,
     "analyst_upside_pct": 8.82577394563464
    },
@@ -106,9 +106,9 @@
    },
    "hot_score": {
     "total": 42.1,
-    "valuation": 12.8,
+    "valuation": 12.9,
     "technical": 3.7,
-    "catalyst": 6.4,
+    "catalyst": 6.3,
     "sentiment": 19.3
    },
    "reasons": [
@@ -134,7 +134,7 @@
    "sentiment": {
     "label": "Bullish",
     "bullish_pct": 100.0,
-    "sample_size": 7
+    "sample_size": 6
    },
    "earnings_surprise": {
     "date": "2026-11-03",
