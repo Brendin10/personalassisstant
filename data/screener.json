@@ -1,146 +1,76 @@
 {
- "updated": "Dec 22, 2026 08:48 PM ET",
+ "updated": "Dec 23, 2026 08:58 PM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
-   "symbol": "STZ",
-   "name": "Constellation Brands, Inc.",
-   "close": 132.9499969482422,
-   "lower_band": 133.39624140999007,
-   "pct_below_band": 0.3345255136359948,
-   "market_cap": 22493284352.0,
-   "chg_1d": -2.6364013350853477,
-   "chg_5d": -5.035716465541295,
-   "chg_1mo": -6.002549028999892,
-   "off_52w_high": -20.236379415464224,
-   "rsi": 35.66808155438535,
+   "symbol": "CDNS",
+   "name": "Cadence Design Systems, Inc.",
+   "close": 277.7099914550781,
+   "lower_band": 282.2456307377018,
+   "pct_below_band": 1.6069829923563106,
+   "market_cap": 76463939584.0,
+   "chg_1d": -13.864337861512988,
+   "chg_5d": -8.12215229185732,
+   "chg_1mo": -1.3743857169317253,
+   "off_52w_high": -33.30531912741673,
+   "rsi": 37.766229817010576,
    "rsi_divergence": false,
-   "macd_histogram": -1.485886703366682,
+   "macd_histogram": 0.512368070947252,
    "macd_turning_up": false,
-   "volume_ratio": 0.6519572339207831,
+   "volume_ratio": 0.9541889279973957,
    "valuation": {
-    "forward_pe": 10.963632,
-    "trailing_pe": 11.931777,
-    "peg_ratio": 0.49,
-    "analyst_target": 155.65218,
-    "analyst_upside_pct": 17.075730404563917
+    "forward_pe": 28.266932,
+    "trailing_pe": 64.360275,
+    "peg_ratio": 4.22,
+    "analyst_target": 409.28458,
+    "analyst_upside_pct": 47.37841366654796
    },
    "short_interest": {
-    "pct_of_float": 6.21,
-    "days_to_cover": 4.08
+    "pct_of_float": 2.67,
+    "days_to_cover": 3.47
    },
    "insider": {
     "recent_buys": 0,
     "shares": null
    },
    "hot_score": {
-    "total": 47.2,
-    "valuation": 19.1,
-    "technical": 5.1,
-    "catalyst": 3.9,
-    "sentiment": 19.1
+    "total": 30.0,
+    "valuation": 14.3,
+    "technical": 4.4,
+    "catalyst": 2.8,
+    "sentiment": 8.5
    },
    "reasons": [
-    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+    "Sharp one-day drop of -13.9% on Dec 22 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
    ],
    "news": [
     {
-     "title": "Which Dates Could Move Constellation Brands Stock Most?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/dates-could-move-constellation-brands-134008656.html",
+     "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cadence-stock-just-had-worst-152353819.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
      "publisher": "Trefis"
     },
     {
-     "title": "What to Expect From Constellation Brands Stock in 2027",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/expect-constellation-brands-stock-2027-183502132.html",
-     "publisher": "Motley Fool"
-    },
-    {
-     "title": "Constellation Brands (STZ) Leans Into Moderation On A 9% Undervalued View",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/constellation-brands-stz-leans-moderation-031339296.html",
+     "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html",
      "publisher": "Simply Wall St."
     }
    ],
    "sentiment": {
-    "label": "Bullish",
-    "bullish_pct": 85.7,
-    "sample_size": 7
+    "label": "Bearish",
+    "bullish_pct": 40.0,
+    "sample_size": 5
    },
    "earnings_surprise": {
-    "date": "2026-10-06",
-    "actual_eps": 3.74,
-    "estimate_eps": 3.55,
-    "surprise_pct": 5.3521126760563495
-   }
-  },
-  {
-   "symbol": "YUM",
-   "name": "Yum! Brands, Inc.",
-   "close": 162.0500030517578,
-   "lower_band": 162.1945669303876,
-   "pct_below_band": 0.0891299143773586,
-   "market_cap": 44072214528.0,
-   "chg_1d": -2.173251420085298,
-   "chg_5d": -4.956009940317996,
-   "chg_1mo": 1.707149431647692,
-   "off_52w_high": -4.956009940317996,
-   "rsi": 45.20956810332315,
-   "rsi_divergence": false,
-   "macd_histogram": -1.0420472828094094,
-   "macd_turning_up": false,
-   "volume_ratio": 1.1091491340880093,
-   "valuation": {
-    "forward_pe": 24.463459,
-    "trailing_pe": 13.227858,
-    "peg_ratio": 0.68,
-    "analyst_target": 176.35217,
-    "analyst_upside_pct": 8.82577394563464
-   },
-   "short_interest": {
-    "pct_of_float": 6.43,
-    "days_to_cover": 6.54
-   },
-   "insider": {
-    "recent_buys": 0,
-    "shares": null
-   },
-   "hot_score": {
-    "total": 42.1,
-    "valuation": 12.9,
-    "technical": 3.7,
-    "catalyst": 6.3,
-    "sentiment": 19.3
-   },
-   "reasons": [
-    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
-   ],
-   "news": [
-    {
-     "title": "This Dividend King Giant Struggled in 2026: Now It Looks Poised to Outperform in 2027",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/dividend-king-giant-struggled-2026-163213608.html",
-     "publisher": "24/7 Wall St."
-    },
-    {
-     "title": "Here\u2019s What $100,000 in Each of 3 Restaurant Dividend Stocks Pays Retirees Every Year",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/100-000-3-restaurant-dividend-210759639.html",
-     "publisher": "24/7 Wall St."
-    },
-    {
-     "title": "Starbucks Stock Up 20% in a Year: Should Investors Buy, Hold or Sell?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-stock-20-investors-buy-151900724.html",
-     "publisher": "Zacks"
-    }
-   ],
-   "sentiment": {
-    "label": "Bullish",
-    "bullish_pct": 100.0,
-    "sample_size": 6
-   },
-   "earnings_surprise": {
-    "date": "2026-11-03",
-    "actual_eps": 1.56,
-    "estimate_eps": 1.47,
-    "surprise_pct": 6.122448979591842
+    "date": "2026-10-26",
+    "actual_eps": 2.11,
+    "estimate_eps": 2.05,
+    "surprise_pct": 2.926829268292686
    }
   }
  ]
