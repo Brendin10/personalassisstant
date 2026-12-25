@@ -1,30 +1,30 @@
 {
- "updated": "Dec 23, 2026 08:58 PM ET",
+ "updated": "Dec 24, 2026 08:54 PM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": [
   {
    "symbol": "CDNS",
    "name": "Cadence Design Systems, Inc.",
-   "close": 277.7099914550781,
-   "lower_band": 282.2456307377018,
-   "pct_below_band": 1.6069829923563106,
-   "market_cap": 76463939584.0,
-   "chg_1d": -13.864337861512988,
-   "chg_5d": -8.12215229185732,
-   "chg_1mo": -1.3743857169317253,
-   "off_52w_high": -33.30531912741673,
-   "rsi": 37.766229817010576,
+   "close": 278.67999267578125,
+   "lower_band": 278.8497571760932,
+   "pct_below_band": 0.06088027546846163,
+   "market_cap": 76721856512.0,
+   "chg_1d": 0.34928567590266635,
+   "chg_5d": -9.292717927812511,
+   "chg_1mo": -8.36813592819875,
+   "off_52w_high": -33.07236416053979,
+   "rsi": 38.244207052227104,
    "rsi_divergence": false,
-   "macd_histogram": 0.512368070947252,
+   "macd_histogram": -1.2288009664442971,
    "macd_turning_up": false,
-   "volume_ratio": 0.9541889279973957,
+   "volume_ratio": 0.4458171581277221,
    "valuation": {
-    "forward_pe": 28.266932,
-    "trailing_pe": 64.360275,
+    "forward_pe": 28.362278,
+    "trailing_pe": 55.590454,
     "peg_ratio": 4.22,
     "analyst_target": 409.28458,
-    "analyst_upside_pct": 47.37841366654796
+    "analyst_upside_pct": 46.865433743629126
    },
    "short_interest": {
     "pct_of_float": 2.67,
@@ -35,35 +35,35 @@
     "shares": null
    },
    "hot_score": {
-    "total": 30.0,
+    "total": 38.7,
     "valuation": 14.3,
-    "technical": 4.4,
-    "catalyst": 2.8,
-    "sentiment": 8.5
+    "technical": 4.3,
+    "catalyst": 1.7,
+    "sentiment": 18.5
    },
    "reasons": [
     "Sharp one-day drop of -13.9% on Dec 22 \u2014 points to a specific catalyst (news, guidance, downgrade) rather than gradual selling."
    ],
    "news": [
     {
-     "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cadence-stock-just-had-worst-152353819.html",
-     "publisher": "24/7 Wall St."
+     "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is The Next Catalyst",
+     "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-calls-chip-selloff-232717806.html",
+     "publisher": "Stocktwits"
     },
     {
-     "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
+     "title": "What Next For Synopsys Stock After The Drop?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/next-synopsys-stock-drop-143243484.html",
      "publisher": "Trefis"
     },
     {
-     "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html",
-     "publisher": "Simply Wall St."
+     "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html",
+     "publisher": "Zacks"
     }
    ],
    "sentiment": {
-    "label": "Bearish",
-    "bullish_pct": 40.0,
+    "label": "Bullish",
+    "bullish_pct": 60.0,
     "sample_size": 5
    },
    "earnings_surprise": {
