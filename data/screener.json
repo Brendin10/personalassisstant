@@ -1,5 +1,5 @@
 {
- "updated": "Dec 28, 2026 11:02 PM ET",
+ "updated": "Dec 29, 2026 09:17 PM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
  "results": []
