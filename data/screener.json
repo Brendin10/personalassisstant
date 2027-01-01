@@ -1,6 +1,77 @@
 {
- "updated": "Dec 30, 2026 08:59 PM ET",
+ "updated": "Dec 31, 2026 09:12 PM ET",
  "criteria": "close < lower BB(20,2), market cap > $20B",
  "universe_size": 503,
- "results": []
+ "results": [
+  {
+   "symbol": "RKT",
+   "name": "Rocket Companies, Inc.",
+   "close": 14.609999656677246,
+   "lower_band": 14.75035937000136,
+   "pct_below_band": 0.9515680927040465,
+   "market_cap": 40808951808.0,
+   "chg_1d": -4.007888302558127,
+   "chg_5d": -6.8239835948557985,
+   "chg_1mo": 0.0,
+   "off_52w_high": -37.67065134896497,
+   "rsi": 45.432109045831055,
+   "rsi_divergence": false,
+   "macd_histogram": -0.1417225325309185,
+   "macd_turning_up": false,
+   "volume_ratio": 0.46899092190846625,
+   "valuation": {
+    "forward_pe": 22.152044,
+    "trailing_pe": null,
+    "peg_ratio": 0.04,
+    "analyst_target": 16.56154,
+    "analyst_upside_pct": 13.357565976607244
+   },
+   "short_interest": {
+    "pct_of_float": 10.48,
+    "days_to_cover": 3.84
+   },
+   "insider": {
+    "recent_buys": 0,
+    "shares": null
+   },
+   "hot_score": {
+    "total": 44.4,
+    "valuation": 18.1,
+    "technical": 3.7,
+    "catalyst": 6.6,
+    "sentiment": 16.1
+   },
+   "reasons": [
+    "No single obvious catalyst in the price action \u2014 likely broad market or sector weakness. Check the headlines below."
+   ],
+   "news": [
+    {
+     "title": "Stock Market Today, Dec. 28: UWM Holdings Rises but Remains Down 90% Since Its IPO. Could Lower Mortgage Rates Spark a Comeback?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-225752557.html",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "Mortgage Rates Hit 7.21%, and Rocket Companies Stock Is Down 19% in 2026",
+     "link": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-hit-7-21-172830768.html",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "What Is JPMorgan Looking Toward at Rocket Companies (RKT)?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-looking-toward-rocket-companies-213027472.html",
+     "publisher": "Insider Monkey"
+    }
+   ],
+   "sentiment": {
+    "label": "Mixed",
+    "bullish_pct": 57.1,
+    "sample_size": 7
+   },
+   "earnings_surprise": {
+    "date": "2026-10-29",
+    "actual_eps": 0.15,
+    "estimate_eps": 0.13,
+    "surprise_pct": 15.384615384615378
+   }
+  }
+ ]
 }
